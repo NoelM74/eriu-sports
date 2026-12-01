@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Lexend } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/layout/Navbar";
+import ChristmasBanner from "@/components/layout/ChristmasBanner";
 import Footer from "@/components/layout/Footer";
 import CookieConsent from "@/components/layout/CookieConsent";
 import { CartProvider } from "@/lib/cart-context";
@@ -130,6 +131,7 @@ export default function RootLayout({
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: ldJson(storeJsonLd) }} />
         <CurrencyProvider>
           <CartProvider>
+            <ChristmasBanner />
             <Navbar />
             <main>{children}</main>
             <Footer />
