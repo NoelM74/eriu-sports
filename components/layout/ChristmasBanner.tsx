@@ -3,27 +3,41 @@
 import Link from "next/link";
 import { useSyncExternalStore } from "react";
 
-/**
- * Last day for Christmas orders (user, 1 December 2026): Friday 4 December.
- * The banner shows until midnight at the end of that day, Irish time (Ireland is on UTC in winter),
- * then hides itself. Pages are cached, so the check runs in the browser, not at build time.
- */
-const DEADLINE = Date.parse("2026-12-05T00:00:00Z");
+import { christmasPhase, type ChristmasPhase } from "@/lib/christmas";
 
+// Pages are cached, so the browser picks the message for today, not the build.
 const subscribe = () => () => {};
-const isOpen = () => Date.now() < DEADLINE;
-// The build runs before the deadline, so the cached HTML includes the banner; the browser hides it afterwards.
-const isOpenOnServer = () => true;
+const clientPhase = () => christmasPhase(Date.now());
 
-export default function ChristmasBanner() {
-  const open = useSyncExternalStore(subscribe, isOpen, isOpenOnServer);
-  if (!open) return null;
+/**
+ * `built` is the phase when the page was rendered (the layout passes it in), so the first browser render
+ * matches the cached HTML; React then switches to today's phase straight after.
+ */
+export default function ChristmasBanner({ built }: { built: ChristmasPhase }) {
+  const current = useSyncExternalStore(subscribe, clientPhase, () => built);
+  if (current === "off") return null;
+
+  const late = current === "too-late";
   return (
-    <div className="bg-[#0A7A44] text-white text-center text-xs sm:text-sm font-semibold py-2 px-3">
-      <span className="sm:hidden">Order by Fri 4 Dec for Christmas delivery to Ireland &amp; UK.</span>
-      <span className="hidden sm:inline">
-        Christmas orders: order by Friday 4 December for delivery to Ireland and the UK before Christmas.
-      </span>{" "}
+    <div
+      className={`${late ? "bg-[#B42318]" : "bg-[#0A7A44]"} text-white text-center text-xs sm:text-sm font-semibold py-2 px-3`}
+    >
+      {late ? (
+        <>
+          <span className="sm:hidden">Christmas cut-off was Fri 4 Dec. New orders may arrive after Christmas.</span>
+          <span className="hidden sm:inline">
+            The last day to order for Christmas delivery to Ireland and the UK was Friday 4 December. Orders placed now may
+            arrive after Christmas.
+          </span>
+        </>
+      ) : (
+        <>
+          <span className="sm:hidden">Order by Fri 4 Dec for Christmas delivery to Ireland &amp; UK.</span>
+          <span className="hidden sm:inline">
+            Christmas orders: order by Friday 4 December for delivery to Ireland and the UK before Christmas.
+          </span>
+        </>
+      )}{" "}
       <Link href="/shipping-returns" className="underline underline-offset-2 whitespace-nowrap hover:text-white/80">
         Delivery details
       </Link>

@@ -3,6 +3,7 @@ import { Lexend } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/layout/Navbar";
 import ChristmasBanner from "@/components/layout/ChristmasBanner";
+import { christmasPhase } from "@/lib/christmas";
 import Footer from "@/components/layout/Footer";
 import CookieConsent from "@/components/layout/CookieConsent";
 import { CartProvider } from "@/lib/cart-context";
@@ -120,6 +121,9 @@ const storeJsonLd = [
   },
 ];
 
+// Which Christmas banner the cached HTML carries; the browser switches to today's straight after loading.
+const BUILT_PHASE = christmasPhase(Date.now());
+
 export default function RootLayout({
   children,
 }: {
@@ -131,7 +135,7 @@ export default function RootLayout({
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: ldJson(storeJsonLd) }} />
         <CurrencyProvider>
           <CartProvider>
-            <ChristmasBanner />
+            <ChristmasBanner built={BUILT_PHASE} />
             <Navbar />
             <main>{children}</main>
             <Footer />
