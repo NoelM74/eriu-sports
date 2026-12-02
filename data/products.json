@@ -1121,6 +1121,9 @@
       "fit": "Player fit, snug through the body. Go up a size for a looser fit",
       "condition": "New"
     },
+    "soldOut": [
+      "S"
+    ],
     "sizeGuide": {
       "size": "M",
       "rows": [
