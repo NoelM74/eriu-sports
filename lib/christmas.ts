@@ -5,7 +5,8 @@
  * 12th expecting it for Christmas); after Christmas Day it hides itself.
  * Times are midnight Irish time (Ireland is on UTC in winter).
  */
-const CUT_OFF = Date.parse('2026-12-05T00:00:00Z');
+// Brought forward to the afternoon of 4 December (user, 4 December 2026: "implement the christmas order cut off now").
+const CUT_OFF = Date.parse('2026-12-04T12:00:00Z');
 const HIDE_AFTER = Date.parse('2026-12-26T00:00:00Z');
 
 export type ChristmasPhase = 'order-by' | 'too-late' | 'off';

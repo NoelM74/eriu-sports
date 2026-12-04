@@ -45,7 +45,7 @@ export default function ShippingReturnsPage() {
               We deliver to any country, for the same price.
             </Card>
             <Card title="How long it takes">
-              Orders to Ireland and the UK usually arrive 10–16 days from the day you order. Busy times like Christmas, or courier delays, can add a few days. Delivery times to other countries vary. For Christmas 2026, the last day to order for delivery to Ireland and the UK before Christmas is Friday 4 December. Orders placed after that may arrive after Christmas.
+              Orders to Ireland and the UK usually arrive 10–16 days from the day you order. Busy times like Christmas, or courier delays, can add a few days. Delivery times to other countries vary. For Christmas 2026, the last day to order for delivery to Ireland and the UK before Christmas was Friday 4 December. Orders placed now may arrive after Christmas.
               Email us before you order and we&apos;ll give you an idea for your country.
             </Card>
             <Card title="Tracking">
