@@ -37,33 +37,6 @@ function CheckoutForm({ amount, onSuccess }: { amount: number; onSuccess: OnSucc
   const [message, setMessage] = useState<string | null>(null);
   const [isLoading, setIsLoading] = useState(false);
 
-  useEffect(() => {
-    if (!stripe) return;
-
-    const clientSecret = new URLSearchParams(window.location.search).get(
-      "payment_intent_client_secret"
-    );
-    if (!clientSecret) return;
-
-    // Back from a bank check (3D Secure) that needed a redirect.
-    stripe.retrievePaymentIntent(clientSecret).then(({ paymentIntent }) => {
-      switch (paymentIntent?.status) {
-        case "succeeded":
-        case "processing":
-          confirmOrder(paymentIntent.id)
-            .then((r) => onSuccess(r.reference, r.status))
-            .catch((err: Error) => setMessage(err.message));
-          break;
-        case "requires_payment_method":
-          setMessage("Your payment was not successful, please try again.");
-          break;
-        default:
-          setMessage("Something went wrong.");
-          break;
-      }
-    });
-  }, [stripe, onSuccess]);
-
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!stripe || !elements) return;

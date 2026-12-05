@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { useCart } from "@/lib/cart-context";
@@ -104,6 +104,81 @@ export default function CheckoutPage() {
     country: "IE",
   });
   const [errors, setErrors] = useState<FormErrors>({});
+  // Set while we check a payment the customer came back to us from (Revolut Pay, a bank app, 3D Secure).
+  const [returnCheck, setReturnCheck] = useState<"checking" | string | null>(null);
+
+  // Keep the newsletter choice across a redirect to a bank or wallet app.
+  useEffect(() => {
+    try {
+      sessionStorage.setItem("eriu-newsletter", newsletter && validateEmail(fields.email) ? fields.email.trim() : "");
+    } catch {
+      /* private mode */
+    }
+  }, [newsletter, fields.email]);
+
+  // Back from a payment that left the site (Revolut Pay, iDEAL, a bank check): Stripe adds
+  // ?payment_intent=pi_…&redirect_status=… to /checkout. The form state is gone by now, so
+  // confirm the order here; the server checks the payment with Stripe and sends the emails.
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const id = params.get("payment_intent");
+    if (!id) return;
+    window.history.replaceState(null, "", "/checkout");
+    if (params.get("redirect_status") === "failed") {
+      setReturnCheck("Your payment didn't go through, so you haven't been charged. Please try again or choose another way to pay.");
+      return;
+    }
+    setReturnCheck("checking");
+    fetch("/api/stripe/confirm-order", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ paymentIntentId: id }),
+    })
+      .then(async (res) => {
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok) throw new Error(data.error || "We couldn't confirm your payment. Please email us before trying again.");
+        if (data.reference) setOrderRef(data.reference);
+        setPaymentPending(data.status === "PENDING");
+        let signup = "";
+        try {
+          signup = sessionStorage.getItem("eriu-newsletter") || "";
+        } catch {
+          /* private mode */
+        }
+        if (signup) {
+          fetch("/api/subscribe", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ email: signup }),
+          }).catch(() => {});
+        }
+        clearCart();
+        setReturnCheck(null);
+        setIsSuccess(true);
+      })
+      .catch((err: Error) => setReturnCheck(err.message));
+  }, [clearCart]);
+
+  if (returnCheck && !isSuccess) {
+    return (
+      <div className="min-h-[60vh] flex flex-col items-center justify-center px-4 text-center">
+        {returnCheck === "checking" ? (
+          <p className="text-lg text-gray-600">Confirming your payment…</p>
+        ) : (
+          <>
+            <p className="text-red-700 bg-red-50 border border-red-200 p-4 mb-6 max-w-md">{returnCheck}</p>
+            <button
+              type="button"
+              onClick={() => setReturnCheck(null)}
+              className="bg-[#0F2131] text-white px-8 py-4 uppercase font-bold tracking-widest hover:bg-[#0A7A44] transition-colors"
+            >
+              Back to checkout
+            </button>
+          </>
+        )}
+      </div>
+    );
+  }
 
   if (items.length === 0 && !isSuccess) {
     return (
