@@ -10,8 +10,8 @@
 - Weight: a football shirt weighs between 150g and 240g (about 5 to 8.5oz), depending on the size.
 - Washing: machine wash warm, inside out, with no fabric softener or bleach. Take it out of the machine straight away and line dry; don't tumble dry. Touch up inside out with a cool iron, and don't dry clean.
 - Returns: 30 days, unworn with tags on. The buyer pays return postage unless the item is faulty or not as described.
-- Out of stock: if a shirt sells out after an order, we email the buyer and refund that item in full, plus any delivery charge paid, through PayPal within 14 days. The rest of the order still ships at no extra cost. No substitutes without the buyer's say-so.
-- Payment: PayPal. Contact: noel@eriusports.com
+- Out of stock: if a shirt sells out after an order, we email the buyer and refund that item in full, plus any delivery charge paid, the way they paid, within 14 days. The rest of the order still ships at no extra cost. No substitutes without the buyer's say-so.
+- Payment: debit or credit card (through Stripe) or PayPal. Contact: noel@eriusports.com
 
 ## Shop
 

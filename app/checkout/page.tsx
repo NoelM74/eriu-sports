@@ -156,13 +156,12 @@ export default function CheckoutPage() {
           </p>
         )}
         <p className="text-gray-600 mb-8 max-w-md text-center text-lg">
-          Thanks for your order. Orders to Ireland and the UK usually arrive within 10–16 days. Busy times like Christmas can add a few days, and times to other countries vary. PayPal will email you a
-          receipt. Please keep your order reference handy.
+          Thanks for your order. Orders to Ireland and the UK usually arrive within 10–16 days. Busy times like Christmas can add a few days, and times to other countries vary. We&apos;ll email you a
+          confirmation. Please keep your order reference handy.
         </p>
         {paymentPending && (
           <p className="text-amber-700 bg-amber-50 border border-amber-200 p-4 mb-8 max-w-md text-center text-sm">
-            PayPal is still processing your payment. We&apos;ll send your order as soon as it clears, and PayPal will email you
-            when it does.
+            Your payment is still processing. We&apos;ll send your order as soon as it clears.
           </p>
         )}
         <Link

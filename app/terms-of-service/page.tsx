@@ -42,7 +42,7 @@ export default function TermsOfServicePage() {
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="mb-10">
           <h1 className="text-4xl font-extrabold text-[#0F2131] uppercase tracking-tight mb-3">Terms &amp; Conditions</h1>
-          <p className="text-gray-600">Last updated: 16 November 2026</p>
+          <p className="text-gray-600">Last updated: 5 December 2026</p>
         </div>
 
         <p className="text-gray-700 leading-relaxed">
@@ -84,8 +84,8 @@ export default function TermsOfServicePage() {
             charged in euro. We are not registered for VAT, so no VAT is added to our prices.
           </p>
           <p>
-            Payment is taken through PayPal, which also accepts debit and credit cards. We don&apos;t see or store your
-            card details.
+            You can pay by debit or credit card, taken securely through Stripe, or through PayPal. We don&apos;t see
+            or store your card details.
           </p>
           <p>
             If a product is listed at the wrong price by mistake, we&apos;ll contact you before sending it. You can pay the
@@ -109,7 +109,7 @@ export default function TermsOfServicePage() {
             the rest at no extra cost, even if the refund takes your order below the free delivery amount.
           </p>
           <p>
-            Refunds go back to the way you paid, through PayPal, without delay and within 14 days at the latest. A
+            Refunds go back to the way you paid, by card or through PayPal, without delay and within 14 days at the latest. A
             refund to a PayPal balance usually shows straight away; a refund to a card can take a few working days to
             appear, depending on your bank.
           </p>
