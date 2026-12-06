@@ -47,5 +47,7 @@ export const PLAYER_BIOS: Record<string, string> = {
     "Chelsea's big-game striker. He won four league titles with the club and scored the equaliser and winning penalty in the 2012 Champions League final.",
   'eidur-gudjohnsen':
     'The Icelandic forward won two league titles with Chelsea before joining Barcelona in 2006.',
+  'diego-maradona':
+    "Argentina's 1986 World Cup-winning captain, who led Napoli to their first two Serie A titles, in 1987 and 1990.",
   'lionel-messi': "Barcelona's all-time top scorer, who came through the club's academy.",
 };
