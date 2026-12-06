@@ -97,7 +97,7 @@ export default function SendTrackingPage() {
               autoComplete="off"
               autoCapitalize="characters"
               className="w-full border border-gray-300 rounded-md px-4 py-3 text-lg font-mono"
-              placeholder="e.g. LP123456789CN"
+              placeholder="e.g. YT2533421272061553"
             />
           </div>
           <div>
@@ -110,7 +110,7 @@ export default function SendTrackingPage() {
               value={link}
               onChange={(e) => setLink(e.target.value)}
               className="w-full border border-gray-300 rounded-md px-4 py-3"
-              placeholder="Leave blank to use 17track"
+              placeholder="Leave blank to use Yuntrack"
             />
           </div>
           {error && <p className="text-red-700 bg-red-50 border border-red-200 p-3 text-sm">{error}</p>}

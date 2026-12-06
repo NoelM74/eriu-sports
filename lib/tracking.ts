@@ -67,9 +67,9 @@ export async function verifyToken(token: string): Promise<TrackingOrder | null> 
   return o && o.r && o.e ? o : null;
 }
 
-/** A public tracker that reads most postal and courier numbers. */
+/** Every order ships with YunExpress (user, 6 December 2026), so link to its tracker, Yuntrack. */
 export function defaultTrackingUrl(tracking: string): string {
-  return `https://t.17track.net/en#nums=${encodeURIComponent(tracking)}`;
+  return `https://www.yuntrack.com/parcelTracking?id=${encodeURIComponent(tracking)}`;
 }
 
 function esc(s: string): string {
