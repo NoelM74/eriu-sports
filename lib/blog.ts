@@ -50,6 +50,251 @@ export interface BlogPost {
 
 export const POSTS: BlogPost[] = [
   {
+    slug: "beer-sponsors-football-shirts",
+    title: "Beer on the Front: The Lager and Cider Shirts of the 90s",
+    seoTitle: "Beer Sponsor Football Shirts: Carlsberg, Holsten, Brown Ale",
+    description:
+      "Carlsberg at Liverpool, Holsten at Spurs, Coors at Chelsea and the Newcastle Brown Ale star. The beer and cider sponsors on 90s football shirts, with the dates behind each one.",
+    category: "Premier League Classics",
+    datePublished: "2026-12-06",
+    heroImage: "/images/blog/cover-beer-sponsors-football-shirts.webp",
+    heroAlt: "Chelsea Coors, Liverpool Carlsberg and Spurs Holsten shirts from the mid-90s",
+    heroFit: "cover",
+    intro:
+      "For a good stretch of the 90s, the name across a British football shirt was often a pint. Fans still search for these shirts by the sponsor as much as by the club. Here are the beer and cider fronts we stock, and how long each one lasted.",
+    sections: [
+      {
+        heading: "Carlsberg, Liverpool (1992 to 2010)",
+        paragraphs: [
+          "Carlsberg went on the front of Liverpool's shirt in 1992 and stayed until 2010. The club calls it the longest shirt deal of the Premier League era.",
+          "That run covers the Fowler and McManaman years and Istanbul in 2005. We stock shirts from most of those seasons.",
+          "In France the logo had to come off. The Loi Évin bans alcohol advertising in French sport, so Liverpool couldn't wear Carlsberg for their 2009 Champions League game in Lyon.",
+        ],
+      },
+      {
+        heading: "Holsten, Spurs (1983 to 1995, then 1999 to 2002)",
+        paragraphs: [
+          "Holsten, the Hamburg brewery, first went on the Spurs shirt in 1983. It stayed until 1995, then came back for a second spell from 1999 to 2002.",
+          "Our white 1991-93 home has Holsten in navy, from Gary Lineker's last season at the club. The navy 1994-95 away has a purple pattern sweeping across one side, from the season Jürgen Klinsmann was Footballer of the Year.",
+        ],
+      },
+      {
+        heading: "Coors, Chelsea (until 1997)",
+        paragraphs: [
+          "Coors was on Chelsea's shirt in the mid-90s, the years Ruud Gullit arrived as a player and became player-manager. Sources differ on whether it started in 1994 or 1995.",
+          "The deal ended in 1997 after a row over money, and Autoglass took over. The Coors shirts are from the season that finished with the 1997 FA Cup win, when Roberto Di Matteo scored inside the first minute against Middlesbrough.",
+          "We have the royal blue 1995-97 home, plain or printed Gullit 4 or Vialli 9, and the yellow 1996-97 away.",
+        ],
+      },
+      {
+        heading: "Newcastle Brown Ale (until 2000)",
+        paragraphs: [
+          "Newcastle wore brewery names on the front right up to 2000, when the telecoms company NTL took over. The one fans remember is the blue star of Newcastle Brown Ale.",
+          "Our 1999-00 away is one of the last shirts to carry it: white, with teal raglan sleeves and black trim. Bobby Robson took over that September, and in his first home game Newcastle beat Sheffield Wednesday 8-0, with Alan Shearer scoring five.",
+        ],
+      },
+      {
+        heading: "Strongbow, Leeds (from 2000)",
+        paragraphs: [
+          "Leeds swapped Packard Bell for Strongbow in 2000. Cider rather than lager, but it belongs here.",
+          "That first Strongbow season, David O'Leary's side reached the Champions League semi-finals, with the Irish pair Gary Kelly and Ian Harte at full-back.",
+        ],
+      },
+      {
+        heading: "Guinness, Cork City (1988-89)",
+        paragraphs: [
+          "Closer to home, Cork City wore Guinness in 1988-89: white, with green and red chevrons across the chest. That season they reached their first FAI Cup final and took Derry City to a replay.",
+          "We've told that story in full in our Cork City post.",
+        ],
+      },
+      {
+        heading: "Where the beer went",
+        paragraphs: [
+          "Carlsberg is still Liverpool's official beer, with a deal running to 2034, but it hasn't been on the front of the shirt since 2010.",
+          "Every shirt here has the sponsor on the front, as in the photos. Plain shirts are €25 and named ones €35, in sizes S to 2XL.",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "When did Carlsberg sponsor Liverpool's shirt?", a: "From 1992 to 2010. Standard Chartered replaced it, and Carlsberg stayed on as the club's official beer." },
+      { q: "When was Holsten on the Spurs shirt?", a: "From 1983 to 1995, and again from 1999 to 2002." },
+      { q: "Why did Liverpool play without Carlsberg in France?", a: "France's Loi Évin bans alcohol advertising in sport, so the logo couldn't be shown there." },
+      { q: "Which Newcastle shirt has the Brown Ale star?", a: "Newcastle had brewery sponsors until 2000, when NTL took over. Our 1999-00 away shirt has the Brown Ale star on the chest." },
+    ],
+    products: [
+      "liverpool-1995-96-home-shirt",
+      "tottenham-hotspur-1991-93-home-shirt",
+      "chelsea-1995-97-home-shirt",
+      "newcastle-united-1999-00-away-shirt",
+      "leeds-united-2000-01-home-shirt",
+      "liverpool-away-1995-96-carlsberg",
+      "tottenham-hotspur-1994-95-away-shirt",
+      "cork-city-1988-89-retro-jersey",
+    ],
+    cta: { label: "Shop Premier League classics", href: "/collections/premier-league-classics" },
+  },
+  {
+    slug: "retro-football-shirt-size-guide",
+    title: "Retro Football Shirt Sizes: How 90s Shirts Fit",
+    seoTitle: "Retro Football Shirt Size Guide: S to 2XL in cm and Inches",
+    description:
+      "How retro football shirts fit, with chest and length for S to 2XL in cm and inches. Why 90s shirts feel boxier, how to measure a shirt you own, and when to size up.",
+    category: "Guides",
+    datePublished: "2026-12-06",
+    heroImage: "/images/blog/cover-retro-football-shirt-size-guide.webp",
+    heroAlt: "Manchester City 1997-98 away shirt with arrows across the chest and down the length",
+    heroFit: "cover",
+    intro:
+      "Ordering a retro shirt online, the size is the part people worry about. Most of that comes down to the cut. A shirt from 1995 isn't shaped like one from last season, and the label alone won't tell you that.",
+    sections: [
+      {
+        heading: "How retro shirts fit",
+        paragraphs: [
+          "Every listing on our site tells you the cut. Most say one of these:",
+        ],
+        bullets: [
+          "Classic 90s cut, a little boxier than a modern shirt",
+          "Relaxed early-2000s cut",
+          "Regular fit, true to size",
+        ],
+      },
+      {
+        heading: "Boxier doesn't mean smaller",
+        paragraphs: [
+          "A 90s cut hangs straight from the shoulders instead of following your shape. It feels roomier, not tighter.",
+          "Take your usual size unless the chest figures below say otherwise.",
+        ],
+      },
+      {
+        heading: "Chest and length, S to 2XL",
+        paragraphs: [
+          "These are the shirt's own measurements, all the way round the chest. Halve the chest figure to compare with a shirt laid flat.",
+        ],
+        bullets: [
+          "Small: chest 100 cm (39.4 in), length 72 cm (28.3 in)",
+          "Medium: chest 106 cm (41.7 in), length 74 cm (29.1 in)",
+          "Large: chest 112 cm (44.1 in), length 76 cm (29.9 in)",
+          "XL: chest 118 cm (46.5 in), length 78 cm (30.7 in)",
+          "2XL: chest 124 cm (48.8 in), length 80 cm (31.5 in)",
+        ],
+      },
+      {
+        heading: "Measure a shirt you already own",
+        paragraphs: [
+          "Pick a football shirt or t-shirt that fits the way you like. Lay it flat, measure straight across the chest just under the arms, and double it.",
+          "Compare that with the chest figures above. A difference of 2 or 3 cm is normal. Our size guide page also has the waist, the shoulder, and a height and weight guide.",
+        ],
+      },
+      {
+        heading: "Between two sizes",
+        paragraphs: [
+          "Go up one if you want room to wear it over a t-shirt or a hoodie. Stay with the smaller one if you like it closer to the body.",
+        ],
+      },
+      {
+        heading: "Women's and kids' sizes",
+        paragraphs: [
+          "Our football shirts come in men's sizes, S to 2XL. Go by the chest measurement of a top you own rather than the size on its label.",
+          "Kids kits come in ages 2 to 13. Go by your child's height rather than age. The kids chart is on the size guide page.",
+        ],
+      },
+      {
+        heading: "If it doesn't fit",
+        paragraphs: [
+          "You have 30 days to send a shirt back unworn with the tags on. Return postage is yours to pay unless the shirt is faulty or not as described, and we refund within 14 days of it arriving back.",
+          "Easier still, email noel@eriusports.com before you order with your height and weight, or your chest measurement, and the shirt you like. We'll tell you which size to go for.",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Do retro football shirts run small?", a: "Ours don't. Most are a regular fit, and the 90s shirts are a little boxier than a modern shirt. The chest measurement is the best guide." },
+      { q: "How big is a 2XL retro football shirt?", a: "124 cm (48.8 in) round the chest, or 62 cm laid flat, and 80 cm long." },
+      { q: "Should I size up in a retro football shirt?", a: "Only if you're between sizes or want a looser fit, for example to wear it over a hoodie." },
+      { q: "Do you sell women's retro football shirts?", a: "Our football shirts come in men's sizes. Compare the chest measurement with a top you own to pick yours." },
+    ],
+    products: [
+      "ireland-1990-italia-90-world",
+      "manchester-united-98-99-treble-season",
+      "ireland-1992-94-home-retro-jersey",
+      "manchester-city-1997-98-away-shirt",
+    ],
+    cta: { label: "See the full size guide", href: "/size-guide" },
+  },
+  {
+    slug: "retro-replica-football-shirts-explained",
+    title: "Retro Replica Football Shirts: What You're Buying",
+    seoTitle: "What Is a Retro Replica Football Shirt? Original vs Remake",
+    description:
+      "Original vintage, licensed remake or fan replica: what each kind of retro football shirt is, how to tell them apart, and exactly what we sell at Ériu Sports.",
+    category: "Guides",
+    datePublished: "2026-12-06",
+    heroImage: "/images/blog/cover-retro-replica-football-shirts-explained.webp",
+    heroAlt: "Ireland 1990 home replica jersey in green with white stripes on the sleeves",
+    heroFit: "cover",
+    intro:
+      "Search for a retro football shirt and the prices range a long way for what looks like the same shirt. Usually they aren't the same thing. Here's how the different kinds compare, and where ours fit.",
+    sections: [
+      {
+        heading: "Original vintage",
+        paragraphs: [
+          "An original was made at the time by the club's kit maker and sold that season. Today it's second-hand.",
+          "Condition and rarity set the price, and you're limited to the sizes that have survived.",
+        ],
+      },
+      {
+        heading: "Licensed remakes",
+        paragraphs: [
+          "Some clubs and federations license new versions of their old shirts. They're made now and sold with the club's approval, through club shops and sports retailers.",
+          "Details can differ from the original, so check the photos if the sponsor or the collar matters to you.",
+        ],
+      },
+      {
+        heading: "Fan replicas",
+        paragraphs: [
+          "A fan replica is a new shirt made to the original design by an independent maker. It isn't made or licensed by anyone behind the original shirt, and it doesn't claim to be.",
+          "That's what we sell. Every shirt on Ériu Sports is a new fan replica. We have no link to any club, county board, federation or brand, and our Terms say so.",
+        ],
+      },
+      {
+        heading: "Why people buy fan replicas",
+        paragraphs: [
+          "Price, mostly. Our retro shirts are €25 plain and €35 with a name and number, while an original of a famous shirt can cost several times that.",
+          "They're new, so you get a clean shirt in the size you want, S to 2XL. You can wash it and wear it to a match without worrying about a 30-year-old shirt.",
+        ],
+      },
+      {
+        heading: "What to check on any listing",
+        paragraphs: ["Wherever you buy, a few questions tell you what you're getting."],
+        bullets: [
+          "Does the listing say whether the shirt is original, licensed or a fan replica? It should.",
+          "Is a \"vintage\" shirt on sale new, in every size, at a new-shirt price? Then it's a remake, whatever the title says.",
+          "Buying an original? Ask to see the tags inside the collar and the care label.",
+        ],
+      },
+      {
+        heading: "How we describe our shirts",
+        paragraphs: [
+          "We write each listing from the photos. If a detail isn't visible, we leave it out.",
+          "Competition sleeve badges vary from batch to batch, so we don't list them. If a name and number is a fan-style print, meaning the player never wore that number on that shirt, the listing says so.",
+          "Delivery is tracked and sent duties paid, so there's nothing to pay when it arrives. You have 30 days to return a shirt unworn with the tags on.",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Are Ériu Sports shirts official?", a: "No. They're fan replicas, with no link to any club, federation or brand." },
+      { q: "Are your retro shirts original vintage?", a: "No. Every shirt is new, made to the original design." },
+      { q: "What's the difference between a replica and an original retro shirt?", a: "An original was made at the time by the club's kit maker and is now second-hand. A replica is a new shirt made to the same design." },
+      { q: "How do I wash a replica football shirt?", a: "Machine wash warm, inside out, with no fabric softener or bleach. Take it out of the machine straight away and line dry; don't tumble dry. Touch up inside out with a cool iron, and don't dry clean." },
+    ],
+    products: [
+      "ireland-1990-italia-90-world",
+      "manchester-united-98-99-treble-season",
+      "ireland-1992-94-home-retro-jersey",
+      "liverpool-1995-96-home-shirt",
+    ],
+    cta: { label: "Shop all retro shirts", href: "/catalog?category=football" },
+  },
+  {
     slug: "ireland-usa-94-world-cup-shirts",
     title: "Ireland 1992–94 and USA 94: The Shirts That Beat Italy",
     seoTitle: "Ireland USA 94 Jersey & 1992-94 Shirts: Houghton v Italy",
