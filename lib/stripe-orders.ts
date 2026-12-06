@@ -15,12 +15,17 @@ import { notifyOrder, type OrderItem, type OrderRecord } from './order-notify';
 /* eslint-disable @typescript-eslint/no-explicit-any */
 type PaymentIntent = any;
 
-export async function stripe(path: string, init: { method?: string; params?: URLSearchParams } = {}): Promise<Response> {
+export async function stripe(
+  path: string,
+  init: { method?: string; params?: URLSearchParams; idempotencyKey?: string } = {}
+): Promise<Response> {
   const key = process.env.STRIPE_SECRET_KEY;
   if (!key) throw new Error('Stripe is not configured.');
+  const headers: Record<string, string> = { Authorization: `Bearer ${key}`, 'Content-Type': 'application/x-www-form-urlencoded' };
+  if (init.idempotencyKey) headers['Idempotency-Key'] = init.idempotencyKey;
   return fetch(`https://api.stripe.com/v1${path}`, {
     method: init.method ?? 'GET',
-    headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/x-www-form-urlencoded' },
+    headers,
     body: init.params,
   });
 }
@@ -97,11 +102,19 @@ export async function recordIntent(pi: PaymentIntent): Promise<OrderRecord | nul
     const already = pi.metadata?.recorded;
     if (already === status || already === 'COMPLETED') return recordFromIntent(pi);
 
-    await stripe(`/payment_intents/${encodeURIComponent(pi.id)}`, {
+    // The checkout and the webhook often arrive at the same moment, and both can see the
+    // payment as not yet recorded (6 December 2026: one order emailed twice). Stripe's
+    // idempotency keys settle who goes first: the same key sent twice is either refused
+    // while the first is still running (409) or answered again with Idempotent-Replayed.
+    // Only the request that actually made the change sends the emails.
+    const res = await stripe(`/payment_intents/${encodeURIComponent(pi.id)}`, {
       method: 'POST',
       params: new URLSearchParams({ 'metadata[recorded]': status }),
+      idempotencyKey: `eriu-record-${pi.id}-${status}`,
     });
     const record = recordFromIntent(pi);
+    if (res.status === 409 || res.headers.get('idempotent-replayed') === 'true') return record;
+    if (!res.ok) console.error(`[order] Could not mark ${pi.id} as recorded (${res.status}); emailing anyway.`);
     await notifyOrder(record);
     return record;
   } catch (e) {
