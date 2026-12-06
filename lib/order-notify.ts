@@ -14,6 +14,7 @@
  *
  * Nothing here may throw into the payment flow: the customer has already paid.
  */
+import { trackingLink } from "./tracking";
 
 export interface OrderItem {
   title: string;
@@ -125,7 +126,7 @@ export function buildCustomerHtml(o: OrderRecord): string {
 </div></body></html>`;
 }
 
-async function sendEmail(opts: {
+export async function sendEmail(opts: {
   apiKey: string;
   from: string;
   to: string;
@@ -196,13 +197,28 @@ export async function notifyOrder(order: OrderRecord): Promise<NotifyResult> {
   }
 
   if (apiKey && shopTo) {
+    // A link that opens /orders/tracking for this order, to email the customer their tracking number.
+    let trackingLine = "";
+    if (order.customer.email) {
+      try {
+        const link = await trackingLink({
+          r: order.reference,
+          n: order.customer.name || order.shipping.name || "",
+          e: order.customer.email,
+          c: order.shipping.country || "",
+        });
+        trackingLine = `\n\nSend tracking when it ships:\n${link}`;
+      } catch {
+        /* no signing secret: the email still goes without the link */
+      }
+    }
     result.shopEmailed = await sendEmail({
       apiKey,
       from,
       to: shopTo,
       replyTo: order.customer.email || undefined,
       subject: `${order.paymentStatus === "COMPLETED" ? "New order" : "PAYMENT PENDING"} ${order.reference} — ${order.currency} ${order.total}`,
-      text: shopText,
+      text: shopText + trackingLine,
     });
   }
 
