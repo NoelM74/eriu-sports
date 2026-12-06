@@ -12,7 +12,7 @@ export const PLAYER_BIOS: Record<string, string> = {
   'dennis-bergkamp':
     'The Dutch forward joined Arsenal in 1995 and stayed 11 years, winning three league titles and four FA Cups.',
   'cristiano-ronaldo':
-    'Won three league titles and the 2008 Champions League at Manchester United before joining Real Madrid in 2009.',
+    'Came through at Sporting in Lisbon, then won three league titles and the 2008 Champions League at Manchester United before joining Real Madrid in 2009.',
   ronaldinho: "Brazil's magician. At Barcelona he won the 2006 Champions League and the 2005 Ballon d'Or.",
   'patrick-vieira': "Arsenal's midfield leader and captain, who won three league titles with the club, including the unbeaten season.",
   'freddie-ljungberg': 'The Swedish midfielder won two league titles with Arsenal, including the 2001-02 Double.',
