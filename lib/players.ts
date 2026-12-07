@@ -21,6 +21,8 @@ export const PLAYER_BIOS: Record<string, string> = {
   'ian-wright': "Arsenal's record scorer until Thierry Henry came along.",
   'cesc-fabregas': "Joined Arsenal from Barcelona's academy at 16 and went on to captain the club.",
   'robin-van-persie': 'The Dutch striker spent eight seasons at Arsenal and later won the league with Manchester United.',
+  'david-beckham':
+    "Came through United's youth team and wore 7 from 1997, winning six league titles and the 1999 Treble before joining Real Madrid in 2003.",
   'eric-cantona': 'The Frenchman who changed Manchester United, winning four league titles in five seasons.',
   'gabriel-batistuta':
     "'Batigol'. Argentina's great striker and Fiorentina's record Serie A scorer, who stayed with the club after relegation in 1993.",
