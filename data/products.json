@@ -4361,22 +4361,22 @@
   },
   {
     "id": "900000174",
-    "title": "Liverpool 2006-07 Away Shirt – Gerrard 8",
-    "slug": "liverpool-2006-07-away-shirt-gerrard-8",
-    "description": "Liverpool's white away shirt from 2006-07, with a navy panel sweeping down one side and over the sleeve, navy stripes on the other shoulder and a thin red trim round the neck. Carlsberg is across the chest in navy.\n\nLiverpool reached the Champions League final in Athens that season, losing 2-1 to AC Milan.\n\nPrinted with GERRARD 8 on the back in red. Steven Gerrard, the club captain, wore number 8. Sizes S to 2XL; the size guide has measurements.",
+    "title": "Liverpool 2006-07 Third Shirt – Gerrard 8",
+    "slug": "liverpool-2006-07-third-shirt-gerrard-8",
+    "description": "Liverpool's white third shirt from 2006-07, with a teal panel sweeping down one side and over the sleeve, teal stripes on the other shoulder and a thin red trim round the neck. Carlsberg is across the chest in teal.\n\nLiverpool reached the Champions League final in Athens that season, losing 2-1 to AC Milan.\n\nPrinted with GERRARD 8 on the back in red. Steven Gerrard, the club captain, wore number 8. Sizes S to 2XL; the size guide has measurements.",
     "price": 35,
     "images": [
-      "/images/premier-league-classics/liverpool-2006-07-away-shirt-gerrard-8-back.webp",
-      "/images/premier-league-classics/liverpool-2006-07-away-shirt-gerrard-8-front.webp"
+      "/images/premier-league-classics/liverpool-2006-07-third-shirt-gerrard-8-back.webp",
+      "/images/premier-league-classics/liverpool-2006-07-third-shirt-gerrard-8-front.webp"
     ],
     "collection": "Premier League Classics",
     "currency": "EUR",
     "details": {
       "team": "Liverpool FC",
       "season": "2006-07",
-      "kit": "Away",
+      "kit": "Third",
       "sponsor": "Carlsberg",
-      "colours": "White / Navy / Red",
+      "colours": "White / Teal / Red",
       "fit": "Regular fit, true to size",
       "condition": "New",
       "print": "Gerrard 8",
@@ -14445,6 +14445,39 @@
       "colours": "Red / White",
       "fit": "Kids sizes, ages 2 to 13. Go by height rather than age",
       "condition": "New"
+    },
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
+  },
+  {
+    "id": "900000175",
+    "title": "Liverpool 2007-08 Home Kids Kit – Gerrard 8",
+    "slug": "liverpool-2007-08-home-kids-kit-gerrard-8",
+    "description": "Liverpool's home kit from 2007-08 in kids sizes, printed GERRARD 8 on the back in white with a black edge. The red shirt has fine pinstripes, a red collar, white stripes on the shoulders and white piping curving down to the hem. Carlsberg is across the chest in white, next to the crest. The red shorts have white stripes down the side, with the crest on one leg and a white 8 on the other.\n\nFernando Torres arrived that summer and scored 24 league goals, and Liverpool reached the Champions League semi-finals, where Chelsea knocked them out. Captain Steven Gerrard wore 8. Shirt and shorts; socks aren't included.",
+    "price": 35,
+    "images": [
+      "/images/kids-kits/900000175-back.webp",
+      "/images/kids-kits/900000175-front.webp"
+    ],
+    "collection": "Kids Football Kits",
+    "currency": "EUR",
+    "details": {
+      "team": "Liverpool FC",
+      "season": "2007-08",
+      "kit": "Home",
+      "sponsor": "Carlsberg",
+      "colours": "Red / White",
+      "fit": "Kids sizes, ages 2 to 13. Go by height rather than age",
+      "condition": "New",
+      "print": "Gerrard 8",
+      "player": "Steven Gerrard"
     },
     "sizes": [
       "XXS",
