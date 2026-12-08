@@ -21,6 +21,8 @@ export const PLAYER_BIOS: Record<string, string> = {
   'ian-wright': "Arsenal's record scorer until Thierry Henry came along.",
   'cesc-fabregas': "Joined Arsenal from Barcelona's academy at 16 and went on to captain the club.",
   'robin-van-persie': 'The Dutch striker spent eight seasons at Arsenal and later won the league with Manchester United.',
+  'alan-shearer':
+    'Joined his home-town club from Blackburn for a world-record £15 million in 1996 and wore 9 for ten years, scoring a club-record 206 goals.',
   'david-beckham':
     "Came through United's youth team and wore 7 from 1997, winning six league titles and the 1999 Treble before joining Real Madrid in 2003.",
   'eric-cantona': 'The Frenchman who changed Manchester United, winning four league titles in five seasons.',

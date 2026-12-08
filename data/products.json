@@ -1404,6 +1404,37 @@
     }
   },
   {
+    "id": "900000181",
+    "title": "Newcastle United 1999-00 Home Shirt – Shearer 9",
+    "slug": "newcastle-united-1999-00-home-shirt-shearer-9",
+    "description": "Newcastle's black and white striped home shirt from 1999-2000, with a black polo collar trimmed in blue, white stripes over the shoulders and blue cuffs and hem. The Newcastle Brown Ale badge, a blue star on a yellow oval, is across the chest, with the club crest beside it.\n\nBobby Robson took over that September. In his first home game, Newcastle beat Sheffield Wednesday 8-0 and Alan Shearer scored five.\n\nPrinted with SHEARER 9 on the back in black with a white edge. Shearer wore 9 throughout his ten years at Newcastle. Sizes S to 2XL; the size guide has measurements.",
+    "price": 35,
+    "images": [
+      "/images/premier-league-classics/newcastle-united-1999-00-home-shirt-shearer-9-back.webp",
+      "/images/premier-league-classics/newcastle-united-1999-00-home-shirt-shearer-9-front.webp"
+    ],
+    "collection": "Premier League Classics",
+    "currency": "EUR",
+    "details": {
+      "team": "Newcastle United",
+      "season": "1999-00",
+      "kit": "Home",
+      "sponsor": "Newcastle Brown Ale",
+      "colours": "Black / White / Blue",
+      "fit": "Classic 90s cut, a little boxier than a modern shirt",
+      "condition": "New",
+      "print": "Shearer 9",
+      "player": "Alan Shearer"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
+  },
+  {
     "id": "nkelm9597-newcastle-united-1999-00-away-shirt-6b49",
     "title": "Newcastle United 1999-00 Away Shirt",
     "slug": "newcastle-united-1999-00-away-shirt",
