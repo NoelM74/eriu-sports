@@ -14513,6 +14513,42 @@
     ]
   },
   {
+    "id": "900000180",
+    "title": "Newcastle United 1999-00 Home Kids Kit – Shearer 9",
+    "slug": "newcastle-united-1999-00-home-kids-kit-shearer-9",
+    "description": "Newcastle's home kit from 1999-2000 in kids sizes, printed SHEARER 9 on the back in black with a white edge. The black and white striped shirt has a black polo collar with blue trim, and blue cuffs and hem. The Newcastle Brown Ale badge, a blue star over the Tyne Bridge skyline, is across the chest, with the club crest beside it. The black shorts have white mesh stripes edged in blue, a blue hem and the crest on one leg.\n\nBobby Robson took over that September. In his first home game, Newcastle beat Sheffield Wednesday 8-0 and Alan Shearer, wearing 9, scored five. Shirt and shorts; socks aren't included.",
+    "price": 35,
+    "images": [
+      "/images/kids-kits/900000180-back.webp",
+      "/images/kids-kits/900000180-front.webp",
+      "/images/kids-kits/900000180-sponsor.webp",
+      "/images/kids-kits/900000180-crest.webp",
+      "/images/kids-kits/900000180-detail.webp"
+    ],
+    "collection": "Kids Football Kits",
+    "currency": "EUR",
+    "details": {
+      "team": "Newcastle United",
+      "season": "1999-00",
+      "kit": "Home",
+      "sponsor": "Newcastle Brown Ale",
+      "colours": "Black / White / Blue",
+      "fit": "Kids sizes, ages 2 to 13. Go by height rather than age",
+      "condition": "New",
+      "print": "Shearer 9",
+      "player": "Alan Shearer"
+    },
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
+  },
+  {
     "id": "900000044",
     "title": "Liverpool 2006-08 Home Kids Kit",
     "slug": "liverpool-2006-08-home-kids-kit",
