@@ -36,6 +36,8 @@ const nextConfig: NextConfig = {
       { source: "/products/liverpool-2013-14-home-shirt", destination: "/clubs/liverpool", permanent: true },
       // Real Madrid centenary kits were listed as 2002-03; they are the 2001-02 kits.
       { source: "/products/real-madrid-2002-03-centenary-:rest", destination: "/products/real-madrid-2001-02-centenary-:rest", permanent: true },
+      // Liverpool home shirt was listed as 2006-07; it was worn 2006-08 (user, 8 December 2026).
+      { source: "/products/liverpool-2006-07-home-shirt", destination: "/products/liverpool-2006-08-home-shirt", permanent: true },
       // The Milan "1992-93" home listing showed the 1993-94 shirt.
       { source: "/products/ac-milan-1992-93-home-shirt", destination: "/products/ac-milan-1993-94-home-shirt", permanent: true },
       // AFL jerseys withdrawn (availability, user 27 November 2026): send visitors to the club page.

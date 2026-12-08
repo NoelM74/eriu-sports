@@ -4330,9 +4330,9 @@
   },
   {
     "id": "mj-651908",
-    "title": "Liverpool 2006-07 Home Shirt",
-    "slug": "liverpool-2006-07-home-shirt",
-    "description": "Liverpool's home shirt from 2006-07. Red, with white stripes over the shoulders, white piping curving down the front and Carlsberg across the chest in white.\n\nLiverpool reached the Champions League final in Athens that season, losing 2-1 to AC Milan. Sizes S to 2XL; the size guide has measurements.",
+    "title": "Liverpool 2006-08 Home Shirt",
+    "slug": "liverpool-2006-08-home-shirt",
+    "description": "Liverpool's home shirt from 2006-08. Red, with white stripes over the shoulders, white piping curving down the front and Carlsberg across the chest in white.\n\nLiverpool reached the 2007 Champions League final in Athens in this shirt's first season, losing 2-1 to AC Milan. Sizes S to 2XL; the size guide has measurements.",
     "price": 25,
     "images": [
       "/images/premier-league-classics/liverpool-2006-07-home-shirt-1.webp",
@@ -4344,7 +4344,7 @@
     "currency": "EUR",
     "details": {
       "team": "Liverpool FC",
-      "season": "2006-07",
+      "season": "2006-08",
       "kit": "Home",
       "sponsor": "Carlsberg",
       "colours": "Red / White",
@@ -14524,7 +14524,7 @@
     "id": "900000045",
     "title": "Liverpool 2006-07 Third Kids Kit",
     "slug": "liverpool-2006-07-third-kids-kit",
-    "description": "Liverpool's 2006-07 third kit in kids sizes: white with a sweeping green panel down one side and sleeve, green shoulder stripes, Carlsberg in green, with white and green shorts. It's the kit Craig Bellamy wore for his golf-swing celebration at the Nou Camp in February 2007, on the way to the Champions League final. Shirt and shorts; socks aren't included.",
+    "description": "Liverpool's 2006-07 third kit in kids sizes: white with a sweeping teal panel down one side and sleeve, teal shoulder stripes, Carlsberg in teal, with white and teal shorts. It's the kit Craig Bellamy wore for his golf-swing celebration at the Nou Camp in February 2007, on the way to the Champions League final. Shirt and shorts; socks aren't included.",
     "price": 30,
     "images": [
       "/images/kids-kits/900000045-1.webp"
@@ -14536,7 +14536,7 @@
       "season": "2006-07",
       "kit": "Third",
       "sponsor": "Carlsberg",
-      "colours": "White / Green",
+      "colours": "White / Teal",
       "fit": "Kids sizes, ages 2 to 13. Go by height rather than age",
       "condition": "New"
     },
