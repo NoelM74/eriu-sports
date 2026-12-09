@@ -1,6 +1,10 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
 import { OG_IMAGES } from '@/lib/seo';
+import HolidayDeliveryNote from '@/components/HolidayDeliveryNote';
+import { showHolidayDelivery } from '@/lib/christmas';
+
+const BUILT_HOLIDAY = showHolidayDelivery(Date.now());
 
 const EMAIL = 'noel@eriusports.com';
 
@@ -34,6 +38,8 @@ export default function ShippingReturnsPage() {
           <h1 className="text-4xl font-extrabold text-[#0F2131] uppercase tracking-tight mb-3">Delivery &amp; Returns</h1>
           <p className="text-lg text-gray-600">One flat delivery price worldwide, and easy returns.</p>
         </div>
+
+        <HolidayDeliveryNote built={BUILT_HOLIDAY} className="mb-12" />
 
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-[#0F2131] mb-5">Delivery</h2>

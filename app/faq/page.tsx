@@ -1,4 +1,6 @@
 import { Metadata } from 'next';
+import HolidayDeliveryNote from '@/components/HolidayDeliveryNote';
+import { showHolidayDelivery } from '@/lib/christmas';
 import { CARE_SUMMARY } from '@/lib/care';
 import Link from 'next/link';
 import { OG_IMAGES } from '@/lib/seo';
@@ -110,6 +112,8 @@ const FAQS: { section: string; items: { q: string; a: string }[] }[] = [
   },
 ];
 
+const BUILT_HOLIDAY = showHolidayDelivery(Date.now());
+
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'FAQPage',
@@ -131,6 +135,8 @@ export default function FAQPage() {
           <h1 className="text-4xl font-extrabold text-[#0F2131] uppercase tracking-tight mb-3">FAQ</h1>
           <p className="text-lg text-gray-600">Delivery, sizing, orders and returns.</p>
         </div>
+
+        <HolidayDeliveryNote built={BUILT_HOLIDAY} className="mb-10" />
 
         <div className="space-y-10">
           {FAQS.map((s) => (

@@ -18,3 +18,12 @@ export function christmasPhase(now: number): ChristmasPhase {
   if (now < HIDE_AFTER) return 'too-late';
   return 'off';
 }
+
+// Holiday delivery note on Shipping & Returns and the FAQ (user, 9 December 2026: "yes add it",
+// removed on 4 January). An Post makes no deliveries 25 to 29 December 2026 or 1 to 3 January 2027
+// (anpost.com Christmas delivery and collection dates).
+const HOLIDAY_NOTE_END = Date.parse('2027-01-04T00:00:00Z');
+
+export function showHolidayDelivery(now: number): boolean {
+  return now < HOLIDAY_NOTE_END;
+}
