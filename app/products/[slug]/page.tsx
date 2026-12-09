@@ -6,6 +6,10 @@ import { getProductBySlug, getRelatedProducts, toCard, getPlayerBySlug, getClubB
 import { getCollectionBySlug, DELIVERY, FREE_DELIVERY_OVER, MARKET_COUNTRIES, SHIPPING_FEE } from '@/lib/collections';
 import ProductCard from '@/components/catalog/ProductCard';
 import AddToCartForm from './AddToCartForm';
+import { christmasPhase } from '@/lib/christmas';
+
+// Christmas phase at render time, for the cut-off note next to Add to bag (the browser updates it).
+const BUILT_CHRISTMAS = christmasPhase(Date.now());
 import PriceDisplay from './PriceDisplay';
 import ImageGallery from './ImageGallery';
 import { ldJson } from '@/lib/jsonld';
@@ -271,7 +275,7 @@ export default async function ProductDetail({ params }: ProductPageProps) {
               </Link>
             )}
 
-            <AddToCartForm product={product} sizes={product.sizes} />
+            <AddToCartForm product={product} sizes={product.sizes} christmas={BUILT_CHRISTMAS} />
 
             <section aria-labelledby="buyer-says" className="mt-6 border border-gray-200 p-5">
               <h2 id="buyer-says" className="text-xs font-bold uppercase tracking-widest text-gray-500 mb-4">

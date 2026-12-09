@@ -3,6 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useCart } from "@/lib/cart-context";
+import ChristmasNotice from "@/components/ChristmasNotice";
 import { useCurrency } from "@/lib/currency-context";
 import { calculateShipping } from "@/lib/shipping";
 import { sizeLabel } from "@/lib/size-chart";
@@ -144,6 +145,8 @@ export default function CartPage() {
               <dd className="text-base font-bold text-[#0F2131]">{formatPrice(convertedTotal)}</dd>
             </div>
           </dl>
+
+          <ChristmasNotice className="mt-6" />
 
           <div className="mt-6">
             <Link

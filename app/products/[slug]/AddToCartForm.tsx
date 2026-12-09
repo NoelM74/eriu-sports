@@ -7,13 +7,17 @@ import { useCurrency } from '@/lib/currency-context';
 import { Product } from '@/lib/products';
 import SizeChart from '@/components/SizeChart';
 import { CHARTS, ageFor, chartFor } from '@/lib/size-chart';
+import ChristmasNotice from '@/components/ChristmasNotice';
+import type { ChristmasPhase } from '@/lib/christmas';
 
 interface AddToCartFormProps {
     product: Product;
     sizes: string[];
+    /** Christmas phase when the page was rendered, so the cut-off note matches the cached HTML. */
+    christmas: ChristmasPhase;
 }
 
-export default function AddToCartForm({ product, sizes }: AddToCartFormProps) {
+export default function AddToCartForm({ product, sizes, christmas }: AddToCartFormProps) {
     const { addItem } = useCart();
     const { convertPrice, formatPrice } = useCurrency();
     const [selectedSize, setSelectedSize] = useState<string>('');
@@ -180,6 +184,8 @@ export default function AddToCartForm({ product, sizes }: AddToCartFormProps) {
                         </button>
                     </div>
                 </div>
+
+                <ChristmasNotice built={christmas} className="mt-8" />
 
                 {/* Add to Cart CTA */}
                 <div className="mt-8 flex border-t border-gray-200 pt-8 gap-x-4">

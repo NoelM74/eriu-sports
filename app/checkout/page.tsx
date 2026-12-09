@@ -13,6 +13,7 @@ import { REGION_REQUIRED } from "@/lib/regions";
 import { CARD_PAYMENTS_ENABLED } from "@/lib/payments";
 import { CHECKOUT_REVIEW } from "@/lib/reviews";
 import ReviewQuote from "@/components/reviews/ReviewQuote";
+import ChristmasNotice from "@/components/ChristmasNotice";
 
 interface FormFields {
   email: string;
@@ -522,6 +523,8 @@ export default function CheckoutPage() {
                   </div>
                 </div>
 
+                {!formReady && <ChristmasNotice className="mt-8" />}
+
                 {!formReady && (
                   <button
                     onClick={handleContinueToPayment}
@@ -555,6 +558,8 @@ export default function CheckoutPage() {
                   <h2 className="text-xl font-bold text-[#0F2131] uppercase tracking-wide mb-6">
                     Payment Method
                   </h2>
+
+                  <ChristmasNotice className="mb-6" />
 
                   {CARD_PAYMENTS_ENABLED && (
                   <div className="flex flex-col sm:flex-row gap-4 mb-8">

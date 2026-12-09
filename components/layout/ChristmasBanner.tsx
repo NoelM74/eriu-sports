@@ -24,10 +24,10 @@ export default function ChristmasBanner({ built }: { built: ChristmasPhase }) {
     >
       {late ? (
         <>
-          <span className="sm:hidden">Christmas cut-off has passed. New orders may arrive after Christmas.</span>
+          <span className="sm:hidden">Christmas cut-off has passed. New orders will not arrive by Christmas Day.</span>
           <span className="hidden sm:inline">
-            The cut-off for Christmas delivery to Ireland and the UK has passed. Orders placed now may arrive after
-            Christmas.
+            The cut-off for Christmas delivery to Ireland and the UK has passed. Orders placed now will not arrive by
+            Christmas Day.
           </span>
         </>
       ) : (
