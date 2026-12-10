@@ -26,7 +26,7 @@ export const PLAYER_BIOS: Record<string, string> = {
   'david-beckham':
     "Came through United's youth team and wore 7 from 1997, winning six league titles and the 1999 Treble before joining Real Madrid in 2003.",
   'eric-cantona': 'The Frenchman who changed Manchester United, winning four league titles in five seasons.',
-  'roberto-carlos': 'The Brazilian left-back spent eleven seasons at Real Madrid and won the 2002 World Cup with Brazil, wearing 6.',
+  'roberto-carlos': 'The Brazilian left-back wore 3 for eleven seasons at Real Madrid, and 6 when Brazil won the 2002 World Cup.',
   'zlatan-ibrahimovic':
     'The Swedish striker played for Ajax, Juventus, Inter and Barcelona before joining AC Milan in 2010, where he won the Scudetto in his first season.',
   'gabriel-batistuta':
