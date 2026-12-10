@@ -18316,6 +18316,72 @@
     ]
   },
   {
+    "id": "900000193",
+    "title": "France 1998 World Cup Home Kids Kit – Zidane 10",
+    "slug": "france-1998-world-cup-home-kids-kit-zidane-10",
+    "description": "France's blue home kit from the 1998 World Cup in kids sizes, printed ZIDANE 10 on the back in white, edged in red with a blue shadow. The shirt has a red band across the chest and three white hoops below it, a white collar tipped in red and blue, and red and white stripes on the sleeves. 'Bresil France 12-07-98' is stitched in gold under the rooster crest, with a white 10 on the chest. The white shorts have blue and red stripes down the sides, a red waistband and red piping at the hem, with a blue 10 and the crest on one leg.\n\nZinedine Zidane headed two goals in that final as France beat Brazil 3-0 at the Stade de France. Shirt and shorts; socks aren't included.",
+    "price": 35,
+    "images": [
+      "/images/kids-kits/900000193-back.webp",
+      "/images/kids-kits/900000193-front.webp",
+      "/images/kids-kits/900000193-print.webp"
+    ],
+    "collection": "Kids Football Kits",
+    "currency": "EUR",
+    "details": {
+      "team": "France",
+      "season": "1998",
+      "kit": "Home",
+      "colours": "Blue / White / Red",
+      "fit": "Kids sizes, ages 2 to 13. Go by height rather than age",
+      "condition": "New",
+      "print": "Zidane 10",
+      "player": "Zinedine Zidane"
+    },
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
+  },
+  {
+    "id": "900000194",
+    "title": "France 1998 World Cup Away Kids Kit – Zidane 10",
+    "slug": "france-1998-world-cup-away-kids-kit-zidane-10",
+    "description": "France's white away kit from the 1998 World Cup in kids sizes, printed ZIDANE 10 on the back in blue, edged in red. The shirt has a blue band across the chest and three thin red hoops below it, a white collar tipped in red and blue, and red and blue stripes on the sleeves. 'Bresil France 12-07-98' is stitched in gold under the rooster crest, with a blue 10 on the chest. The white shorts have blue and red stripes down the sides and red piping at the hem, with a blue 10 and the gold crest on one leg.\n\nFrance won that World Cup on home soil, and Zinedine Zidane headed two goals in the 3-0 final against Brazil. Shirt and shorts; socks aren't included.",
+    "price": 35,
+    "images": [
+      "/images/kids-kits/900000194-back.webp",
+      "/images/kids-kits/900000194-front.webp",
+      "/images/kids-kits/900000194-print.webp"
+    ],
+    "collection": "Kids Football Kits",
+    "currency": "EUR",
+    "details": {
+      "team": "France",
+      "season": "1998",
+      "kit": "Away",
+      "colours": "White / Blue / Red",
+      "fit": "Kids sizes, ages 2 to 13. Go by height rather than age",
+      "condition": "New",
+      "print": "Zidane 10",
+      "player": "Zinedine Zidane"
+    },
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
+  },
+  {
     "id": "900000192",
     "title": "France 2006 World Cup Final Away Kids Kit – Zidane 10",
     "slug": "france-2006-world-cup-final-away-kids-kit-zidane-10",
