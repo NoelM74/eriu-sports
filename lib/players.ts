@@ -28,7 +28,7 @@ export const PLAYER_BIOS: Record<string, string> = {
   'eric-cantona': 'The Frenchman who changed Manchester United, winning four league titles in five seasons.',
   'roberto-carlos': 'The Brazilian left-back wore 3 for eleven seasons at Real Madrid, and 6 when Brazil won the 2002 World Cup.',
   'zlatan-ibrahimovic':
-    'The Swedish striker played for Ajax, Juventus, Inter and Barcelona before joining AC Milan in 2010, where he won the Scudetto in his first season.',
+    'The Swedish striker played for Ajax, Juventus, Inter and Barcelona before joining AC Milan in 2010, where he won the Scudetto in his first season. He later wore 10 at Paris Saint-Germain.',
   'gabriel-batistuta':
     "'Batigol'. Argentina's great striker and Fiorentina's record Serie A scorer, who stayed with the club after relegation in 1993.",
   'rui-costa': 'The Portuguese playmaker wore 10 for Fiorentina for seven seasons before joining AC Milan.',
