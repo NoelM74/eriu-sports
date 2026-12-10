@@ -6213,6 +6213,37 @@
     ]
   },
   {
+    "id": "900000188",
+    "title": "France 1998 World Cup Home Shirt – Zidane 10",
+    "slug": "france-1998-world-cup-home-shirt-zidane-10",
+    "description": "France's blue home shirt from the 1998 World Cup, with a red band across the chest and three white hoops below it. The white collar is tipped in red and blue, the sleeves have red and white stripes and banded cuffs, and 'Bresil France 12-07-98' is stitched in gold under the rooster crest, after the final. An FFF patch sits near the hem, with F.F.F. at the back of the neck.\n\nZinedine Zidane headed two goals in that final as France beat Brazil 3-0 at the Stade de France.\n\nPrinted with ZIDANE 10 on the back in white, edged in red with a blue shadow, and a matching 10 on the chest. Sizes S to 2XL; the size guide has measurements.",
+    "price": 35,
+    "images": [
+      "/images/european-world-classics/france-1998-world-cup-home-shirt-zidane-10-back.webp",
+      "/images/european-world-classics/france-1998-world-cup-home-shirt-zidane-10-front.webp",
+      "/images/european-world-classics/france-1998-world-cup-home-shirt-zidane-10-detail.webp"
+    ],
+    "collection": "European & World Classics",
+    "currency": "EUR",
+    "details": {
+      "team": "France",
+      "season": "1998",
+      "kit": "Home",
+      "colours": "Blue / Red / White",
+      "fit": "Classic 90s cut, a little boxier than a modern shirt",
+      "condition": "New",
+      "print": "Zidane 10",
+      "player": "Zinedine Zidane"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
+  },
+  {
     "id": "900000177",
     "title": "England 2006 World Cup Home Shirt – Gerrard 4",
     "slug": "england-2006-world-cup-home-shirt-gerrard-4",
@@ -18178,6 +18209,39 @@
       "condition": "New",
       "print": "Ibrahimović 11",
       "player": "Zlatan Ibrahimović"
+    },
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
+  },
+  {
+    "id": "900000189",
+    "title": "Juventus 1997-98 Home Kids Kit – Zidane 21",
+    "slug": "juventus-1997-98-home-kids-kit-zidane-21",
+    "description": "Juventus's 1997-98 home kit in kids sizes, printed ZIDANE 21 on the back, with the name in black and a white 21 on a black panel. The black and white striped shirt has a black polo collar, black cuffs and the Italian champions' shield on the chest, with Sony MiniDisc across the front in blue. The black shorts have a white 21 on one leg.\n\nJuventus won Serie A and reached the Champions League final that season, and Zinedine Zidane wore 21 at the club from 1996 to 2001. Shirt and shorts; socks aren't included.",
+    "price": 35,
+    "images": [
+      "/images/kids-kits/900000189-back.webp",
+      "/images/kids-kits/900000189-front.webp"
+    ],
+    "collection": "Kids Football Kits",
+    "currency": "EUR",
+    "details": {
+      "team": "Juventus",
+      "season": "1997-98",
+      "kit": "Home",
+      "sponsor": "Sony MiniDisc",
+      "colours": "Black / White",
+      "fit": "Kids sizes, ages 2 to 13. Go by height rather than age",
+      "condition": "New",
+      "print": "Zidane 21",
+      "player": "Zinedine Zidane"
     },
     "sizes": [
       "XXS",
