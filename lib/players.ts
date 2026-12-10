@@ -26,6 +26,8 @@ export const PLAYER_BIOS: Record<string, string> = {
   'david-beckham':
     "Came through United's youth team and wore 7 from 1997, winning six league titles and the 1999 Treble before joining Real Madrid in 2003.",
   'eric-cantona': 'The Frenchman who changed Manchester United, winning four league titles in five seasons.',
+  'zlatan-ibrahimovic':
+    'The Swedish striker played for Ajax, Juventus, Inter and Barcelona before joining AC Milan in 2010, where he won the Scudetto in his first season.',
   'gabriel-batistuta':
     "'Batigol'. Argentina's great striker and Fiorentina's record Serie A scorer, who stayed with the club after relegation in 1993.",
   'rui-costa': 'The Portuguese playmaker wore 10 for Fiorentina for seven seasons before joining AC Milan.',

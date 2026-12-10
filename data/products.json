@@ -9710,6 +9710,37 @@
     ]
   },
   {
+    "id": "900000185",
+    "title": "AC Milan 2010-11 Home Shirt – Ibrahimović 11",
+    "slug": "ac-milan-2010-11-home-shirt-ibrahimovic-11",
+    "description": "Milan's red and black striped home shirt from 2010-11, with black shoulders striped in red and thin gold piping down each side. Fly Emirates is across the chest in white, a gold star sits over the crest, and an AC Milan 1899 label in the Italian colours is inside the neck.\n\nZlatan Ibrahimović joined from Barcelona that August and scored 14 league goals as Milan won their 18th Scudetto, sealed with a 0-0 draw at Roma.\n\nPrinted with IBRAHIMOVIĆ 11 on the back in white, with a small crest on each number. Ibrahimović wore 11 at Milan. Sizes S to 2XL; the size guide has measurements.",
+    "price": 35,
+    "images": [
+      "/images/european-world-classics/ac-milan-2010-11-home-shirt-ibrahimovic-11-back.webp",
+      "/images/european-world-classics/ac-milan-2010-11-home-shirt-ibrahimovic-11-front.webp"
+    ],
+    "collection": "European & World Classics",
+    "currency": "EUR",
+    "details": {
+      "team": "AC Milan",
+      "season": "2010-11",
+      "kit": "Home",
+      "sponsor": "Fly Emirates",
+      "colours": "Red / Black / Gold",
+      "fit": "Regular fit, true to size",
+      "condition": "New",
+      "print": "Ibrahimović 11",
+      "player": "Zlatan Ibrahimović"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
+  },
+  {
     "id": "mj-562585",
     "title": "Inter Milan 1992-93 Home Shirt",
     "slug": "inter-milan-1992-93-home-shirt",
@@ -18083,6 +18114,39 @@
       "condition": "New",
       "print": "Maldini 3",
       "player": "Paolo Maldini"
+    },
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
+  },
+  {
+    "id": "900000186",
+    "title": "AC Milan 2010-11 Home Kids Kit – Ibrahimović 11",
+    "slug": "ac-milan-2010-11-home-kids-kit-ibrahimovic-11",
+    "description": "Milan's 2010-11 home kit in kids sizes, printed IBRAHIMOVIĆ 11 on the back in white with a small crest on each number. The red and black striped shirt has black shoulders striped in red and thin gold piping down the sides, with Fly Emirates across the chest and a gold star over the crest. The white shorts have red and black stripes down the sides and gold piping, with the crest and star on one leg and a red 11 on the other.\n\nZlatan Ibrahimović joined from Barcelona that August and scored 14 league goals as Milan won their 18th Scudetto. Shirt and shorts; socks aren't included.",
+    "price": 35,
+    "images": [
+      "/images/kids-kits/900000186-back.webp",
+      "/images/kids-kits/900000186-front.webp"
+    ],
+    "collection": "Kids Football Kits",
+    "currency": "EUR",
+    "details": {
+      "team": "AC Milan",
+      "season": "2010-11",
+      "kit": "Home",
+      "sponsor": "Fly Emirates",
+      "colours": "Red / Black / White",
+      "fit": "Kids sizes, ages 2 to 13. Go by height rather than age",
+      "condition": "New",
+      "print": "Ibrahimović 11",
+      "player": "Zlatan Ibrahimović"
     },
     "sizes": [
       "XXS",
