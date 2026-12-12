@@ -607,6 +607,7 @@ export default function CheckoutPage() {
                   <div className="mt-6">
                     {paymentMethod === "stripe" && (
                       <StripePaymentForm
+                        debug={items.length > 0 && items.every((i) => i.product.test)}
                         amount={orderTotal}
                         lines={items.map((i) => ({ slug: i.product.slug, size: i.size, quantity: i.quantity }))}
                         onSuccess={handleSuccess}

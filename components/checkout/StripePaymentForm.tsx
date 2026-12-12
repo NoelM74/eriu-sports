@@ -30,12 +30,36 @@ async function confirmOrder(paymentIntentId: string): Promise<{ reference?: stri
   return data;
 }
 
-function CheckoutForm({ amount, onSuccess }: { amount: number; onSuccess: OnSuccess }) {
+function CheckoutForm({ amount, onSuccess, debug }: { amount: number; onSuccess: OnSuccess; debug?: boolean }) {
   const stripe = useStripe();
   const elements = useElements();
 
   const [message, setMessage] = useState<string | null>(null);
   const [isLoading, setIsLoading] = useState(false);
+
+  // Diagnostics, shown only when the hidden €1 test product is in the bag.
+  const [log, setLog] = useState<string[]>([]);
+  const note = (text: string) => {
+    if (!debug) return;
+    const t = (performance.now() / 1000).toFixed(1);
+    setLog((l) => [...l.slice(-40), `${t}s ${text}`]);
+  };
+  useEffect(() => {
+    if (!debug) return;
+    const onError = (e: ErrorEvent) => note(`page error: ${e.message} (${e.filename?.split("/").pop() ?? ""})`);
+    const onRejection = (e: PromiseRejectionEvent) => note(`unhandled: ${String(e.reason?.message ?? e.reason).slice(0, 200)}`);
+    const onCsp = (e: SecurityPolicyViolationEvent) => note(`blocked by policy: ${e.violatedDirective} ${e.blockedURI}`);
+    window.addEventListener("error", onError);
+    window.addEventListener("unhandledrejection", onRejection);
+    document.addEventListener("securitypolicyviolation", onCsp);
+    note(`browser: ${navigator.userAgent.slice(0, 120)}`);
+    return () => {
+      window.removeEventListener("error", onError);
+      window.removeEventListener("unhandledrejection", onRejection);
+      document.removeEventListener("securitypolicyviolation", onCsp);
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [debug]);
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -43,6 +67,8 @@ function CheckoutForm({ amount, onSuccess }: { amount: number; onSuccess: OnSucc
 
     setIsLoading(true);
     setMessage(null);
+    note("Pay pressed, sending to Stripe");
+    const timers = [10, 30, 60].map((sec) => setTimeout(() => note(`still waiting for Stripe after ${sec}s`), sec * 1000));
 
     const { error, paymentIntent } = await stripe.confirmPayment({
       elements,
@@ -51,6 +77,9 @@ function CheckoutForm({ amount, onSuccess }: { amount: number; onSuccess: OnSucc
       },
       redirect: "if_required",
     });
+
+    timers.forEach(clearTimeout);
+    note(error ? `Stripe answered: error ${error.type} ${error.code ?? ""} ${error.message ?? ""}` : `Stripe answered: ${paymentIntent?.status}`);
 
     if (error) {
       if (error.type === "card_error" || error.type === "validation_error") {
@@ -72,7 +101,13 @@ function CheckoutForm({ amount, onSuccess }: { amount: number; onSuccess: OnSucc
 
   return (
     <form id="payment-form" onSubmit={handleSubmit}>
-      <PaymentElement id="payment-element" options={{ layout: "tabs" }} />
+      <PaymentElement
+        id="payment-element"
+        options={{ layout: "tabs" }}
+        onReady={() => note("card form ready")}
+        onLoadError={(e) => note(`card form failed to load: ${e.error?.message ?? ""}`)}
+        onChange={(e) => note(`form: ${e.value?.type ?? ""} complete=${e.complete}`)}
+      />
       <button
         disabled={isLoading || !stripe || !elements}
         id="submit"
@@ -91,6 +126,14 @@ function CheckoutForm({ amount, onSuccess }: { amount: number; onSuccess: OnSucc
       {message && (
         <div id="payment-message" className="mt-4 text-red-500 font-medium text-sm text-center">
           {message}
+        </div>
+      )}
+      {debug && (
+        <div id="payment-debug" className="mt-6 p-3 bg-gray-100 border border-gray-300 text-xs font-mono text-gray-700 break-words">
+          <p className="font-bold mb-1">Test diagnostics (only shown for the €1 test product)</p>
+          {log.map((line, i) => (
+            <p key={i}>{line}</p>
+          ))}
         </div>
       )}
     </form>
@@ -116,6 +159,7 @@ export default function StripePaymentForm({
   lines,
   onSuccess,
   customer,
+  debug,
 }: {
   /** The total shown on the page. The server checks it matches its own price. */
   amount: number;
@@ -123,6 +167,8 @@ export default function StripePaymentForm({
   lines: { slug: string; size: string; quantity: number }[];
   onSuccess: OnSuccess;
   customer: StripeCustomerDetails;
+  /** Show the diagnostics box (only for the hidden test product). */
+  debug?: boolean;
 }) {
   const [clientSecret, setClientSecret] = useState("");
   const [fetchError, setFetchError] = useState<string | null>(null);
@@ -180,7 +226,7 @@ export default function StripePaymentForm({
     <div className="StripePayment w-full">
       {clientSecret ? (
         <Elements options={{ clientSecret, appearance }} stripe={stripePromise}>
-          <CheckoutForm amount={amount} onSuccess={onSuccess} />
+          <CheckoutForm amount={amount} onSuccess={onSuccess} debug={debug} />
         </Elements>
       ) : (
         <div className="flex justify-center p-8">
