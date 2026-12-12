@@ -18611,5 +18611,29 @@
       "XL",
       "2XL"
     ]
+  },
+  {
+    "id": "900000099",
+    "title": "Payment Test (€1)",
+    "slug": "payment-test",
+    "description": "Hidden €1 product for testing payment methods. Not for sale; any order is refunded.",
+    "price": 1,
+    "images": [
+      "/images/ireland-classics/677983042-1.webp"
+    ],
+    "collection": "Irish Classics",
+    "currency": "EUR",
+    "details": {
+      "team": "Republic of Ireland",
+      "season": "Test",
+      "kit": "Test",
+      "sponsor": "None",
+      "colours": "Green",
+      "condition": "New"
+    },
+    "sizes": [
+      "M"
+    ],
+    "test": true
   }
 ]
