@@ -86,9 +86,9 @@ export default function CheckoutPage() {
   const [orderRef, setOrderRef] = useState<string | null>(null);
   const [paymentPending, setPaymentPending] = useState(false);
   const [newsletter, setNewsletter] = useState(false);
-  const [paymentMethod, setPaymentMethod] = useState<"stripe" | "paypal">(
-    CARD_PAYMENTS_ENABLED ? "stripe" : "paypal"
-  );
+  // PayPal is selected first (user, 12 December 2026): some card payments through
+  // Stripe stall in the customer's browser, while PayPal (which also takes cards) works.
+  const [paymentMethod, setPaymentMethod] = useState<"stripe" | "paypal">("paypal");
   const [formReady, setFormReady] = useState(false);
   const [formSubmitted, setFormSubmitted] = useState(false);
 
@@ -564,6 +564,22 @@ export default function CheckoutPage() {
                   {CARD_PAYMENTS_ENABLED && (
                   <div className="flex flex-col sm:flex-row gap-4 mb-8">
                     <label
+                      className={`flex-1 border-2 p-4 flex items-center cursor-pointer rounded-md ${paymentMethod === "paypal"
+                        ? "border-[#0A7A44] bg-[#0A7A44]/5"
+                        : "border-gray-200"
+                        }`}
+                    >
+                      <input
+                        type="radio"
+                        name="payment_method"
+                        value="paypal"
+                        checked={paymentMethod === "paypal"}
+                        onChange={() => setPaymentMethod("paypal")}
+                        className="h-4 w-4 text-[#0A7A44] focus:ring-[#0A7A44] border-gray-300"
+                      />
+                      <span className="ml-3 font-medium text-[#0F2131]">PayPal or card via PayPal</span>
+                    </label>
+                    <label
                       className={`flex-1 border-2 p-4 flex items-center cursor-pointer rounded-md ${paymentMethod === "stripe"
                         ? "border-[#0A7A44] bg-[#0A7A44]/5"
                         : "border-gray-200"
@@ -580,22 +596,6 @@ export default function CheckoutPage() {
                       <span className="ml-3 font-medium text-[#0F2131]">
                         Credit / Debit Card
                       </span>
-                    </label>
-                    <label
-                      className={`flex-1 border-2 p-4 flex items-center cursor-pointer rounded-md ${paymentMethod === "paypal"
-                        ? "border-[#0A7A44] bg-[#0A7A44]/5"
-                        : "border-gray-200"
-                        }`}
-                    >
-                      <input
-                        type="radio"
-                        name="payment_method"
-                        value="paypal"
-                        checked={paymentMethod === "paypal"}
-                        onChange={() => setPaymentMethod("paypal")}
-                        className="h-4 w-4 text-[#0A7A44] focus:ring-[#0A7A44] border-gray-300"
-                      />
-                      <span className="ml-3 font-medium text-[#0F2131]">PayPal</span>
                     </label>
                   </div>
                   )}

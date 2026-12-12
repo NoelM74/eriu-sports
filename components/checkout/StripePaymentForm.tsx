@@ -1,7 +1,7 @@
 "use client";
 
-import { useEffect, useState } from "react";
-import { loadStripe } from "@stripe/stripe-js";
+import { useEffect, useRef, useState } from "react";
+import { loadStripe, type PaymentIntentResult } from "@stripe/stripe-js";
 import {
   Elements,
   PaymentElement,
@@ -30,45 +30,74 @@ async function confirmOrder(paymentIntentId: string): Promise<{ reference?: stri
   return data;
 }
 
-function CheckoutForm({ amount, onSuccess, debug }: { amount: number; onSuccess: OnSuccess; debug?: boolean }) {
+function CheckoutForm({
+  amount,
+  onSuccess,
+  debug,
+  paymentIntentId,
+}: {
+  amount: number;
+  onSuccess: OnSuccess;
+  debug?: boolean;
+  paymentIntentId: string;
+}) {
   const stripe = useStripe();
   const elements = useElements();
 
   const [message, setMessage] = useState<string | null>(null);
   const [isLoading, setIsLoading] = useState(false);
 
-  // Diagnostics, shown only when the hidden €1 test product is in the bag.
+  // A step log of the card payment. If a payment stalls, it is sent to the shop
+  // (no card details), and with the hidden test product it is shown on the page.
+  const logRef = useRef<string[]>([]);
+  const reported = useRef(false);
   const [log, setLog] = useState<string[]>([]);
   const note = (text: string) => {
-    if (!debug) return;
-    const t = (performance.now() / 1000).toFixed(1);
-    setLog((l) => [...l.slice(-40), `${t}s ${text}`]);
+    const line = `${(performance.now() / 1000).toFixed(1)}s ${text}`;
+    const last = logRef.current[logRef.current.length - 1];
+    if (last && last.slice(last.indexOf(" ") + 1) === text) return;
+    logRef.current = [...logRef.current.slice(-59), line];
+    if (debug) setLog(logRef.current);
+  };
+  const report = (reason: string) => {
+    if (reported.current) return;
+    reported.current = true;
+    fetch("/api/stripe/client-log", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ paymentIntentId, reason, log: logRef.current }),
+      keepalive: true,
+    }).catch(() => {});
   };
   useEffect(() => {
-    if (!debug) return;
     const onError = (e: ErrorEvent) => note(`page error: ${e.message} (${e.filename?.split("/").pop() ?? ""})`);
     const onRejection = (e: PromiseRejectionEvent) => note(`unhandled: ${String(e.reason?.message ?? e.reason).slice(0, 200)}`);
     const onCsp = (e: SecurityPolicyViolationEvent) => note(`blocked by policy: ${e.violatedDirective} ${e.blockedURI}`);
     window.addEventListener("error", onError);
     window.addEventListener("unhandledrejection", onRejection);
     document.addEventListener("securitypolicyviolation", onCsp);
-    note(`browser: ${navigator.userAgent.slice(0, 120)}`);
+    note(`browser: ${navigator.userAgent.slice(0, 160)}`);
     return () => {
       window.removeEventListener("error", onError);
       window.removeEventListener("unhandledrejection", onRejection);
       document.removeEventListener("securitypolicyviolation", onCsp);
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [debug]);
+  }, []);
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!stripe || !elements) return;
+    if (!stripe || !elements) {
+      note("Pay pressed before Stripe was ready");
+      return;
+    }
 
     setIsLoading(true);
     setMessage(null);
     note("Pay pressed, sending to Stripe");
     const timers = [10, 30, 60].map((sec) => setTimeout(() => note(`still waiting for Stripe after ${sec}s`), sec * 1000));
+    // Tell the shop if a payment is still stuck after 30 seconds.
+    timers.push(setTimeout(() => report("no answer from Stripe after 30 seconds"), 31000));
     // If Stripe hasn't answered after 45 seconds, stop the spinner so the customer
     // isn't stuck. We keep waiting in the background: a late answer still completes the order.
     timers.push(
@@ -80,22 +109,35 @@ function CheckoutForm({ amount, onSuccess, debug }: { amount: number; onSuccess:
       }, 45000)
     );
 
-    const { error, paymentIntent } = await stripe.confirmPayment({
-      elements,
-      confirmParams: {
-        return_url: window.location.origin + "/checkout",
-      },
-      redirect: "if_required",
-    });
+    let result: PaymentIntentResult;
+    try {
+      result = await stripe.confirmPayment({
+        elements,
+        confirmParams: {
+          return_url: window.location.origin + "/checkout",
+        },
+        redirect: "if_required",
+      });
+    } catch (err) {
+      // Stripe.js threw instead of answering: never leave the button spinning.
+      timers.forEach(clearTimeout);
+      note(`Stripe threw: ${err instanceof Error ? `${err.name} ${err.message}` : String(err)}`.slice(0, 280));
+      report("Stripe.js threw an error");
+      setMessage("Card payment couldn't start. Please try again, or choose PayPal above.");
+      setIsLoading(false);
+      return;
+    }
+    const { error, paymentIntent } = result;
 
     timers.forEach(clearTimeout);
     note(error ? `Stripe answered: error ${error.type} ${error.code ?? ""} ${error.message ?? ""}` : `Stripe answered: ${paymentIntent?.status}`);
+    if (error && error.type !== "card_error" && error.type !== "validation_error") report(`Stripe error ${error.type}`);
 
     if (error) {
       if (error.type === "card_error" || error.type === "validation_error") {
         setMessage(error.message || "An error occurred.");
       } else {
-        setMessage("An unexpected error occurred. Please try again.");
+        setMessage("An unexpected error occurred. Please try again, or choose PayPal above.");
       }
     } else if (paymentIntent) {
       try {
@@ -115,7 +157,10 @@ function CheckoutForm({ amount, onSuccess, debug }: { amount: number; onSuccess:
         id="payment-element"
         options={{ layout: "tabs" }}
         onReady={() => note("card form ready")}
-        onLoadError={(e) => note(`card form failed to load: ${e.error?.message ?? ""}`)}
+        onLoadError={(e) => {
+          note(`card form failed to load: ${e.error?.message ?? ""}`);
+          report("card form failed to load");
+        }}
         onChange={(e) => note(`form: ${e.value?.type ?? ""} complete=${e.complete}`)}
       />
       <button
@@ -236,7 +281,7 @@ export default function StripePaymentForm({
     <div className="StripePayment w-full">
       {clientSecret ? (
         <Elements options={{ clientSecret, appearance }} stripe={stripePromise}>
-          <CheckoutForm amount={amount} onSuccess={onSuccess} debug={debug} />
+          <CheckoutForm amount={amount} onSuccess={onSuccess} debug={debug} paymentIntentId={clientSecret.split("_secret_")[0]} />
         </Elements>
       ) : (
         <div className="flex justify-center p-8">
