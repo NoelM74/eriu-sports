@@ -69,6 +69,16 @@ function CheckoutForm({ amount, onSuccess, debug }: { amount: number; onSuccess:
     setMessage(null);
     note("Pay pressed, sending to Stripe");
     const timers = [10, 30, 60].map((sec) => setTimeout(() => note(`still waiting for Stripe after ${sec}s`), sec * 1000));
+    // If Stripe hasn't answered after 45 seconds, stop the spinner so the customer
+    // isn't stuck. We keep waiting in the background: a late answer still completes the order.
+    timers.push(
+      setTimeout(() => {
+        setIsLoading(false);
+        setMessage(
+          "This is taking longer than usual. If your bank asked you to approve the payment, please finish that step. Otherwise press Pay again, or choose PayPal above."
+        );
+      }, 45000)
+    );
 
     const { error, paymentIntent } = await stripe.confirmPayment({
       elements,
