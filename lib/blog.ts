@@ -1249,7 +1249,7 @@ export const POSTS: BlogPost[] = [
       "Cork City reached their first FAI Cup final in 1989 and took Derry City to a replay. The story of the white, green and red Guinness jersey.",
     category: "Irish Classics",
     datePublished: "2026-04-15",
-    dateModified: "2026-09-24",
+    dateModified: "2026-12-13",
     heroImage: "/images/blog/cork-fai-cup-finalists-1989.webp",
     heroAlt: "Cork City, 1989 FAI Cup finalists",
     heroFit: "cover",
@@ -1257,10 +1257,18 @@ export const POSTS: BlogPost[] = [
       "Cork City were only five years old in 1989. The club had been founded in 1984, gone straight into the League of Ireland, and spent most of those years finding its feet. Then came a cup run nobody on Leeside expected, and a jersey that still turns heads.",
     sections: [
       {
-        heading: "The 1988/89 season",
+        heading: "The cup run",
         paragraphs: [
-          "City finished eighth in the league, but the FAI Cup was a different story. They reached the final against Derry City, who were chasing a treble.",
-          "The first game finished 0-0. In the replay, Felix Healy scored the only goal, and Derry had their league, cup and League Cup treble. Cork went home with a place in the following season's Cup Winners' Cup, and the start of something.",
+          "City finished eighth in the league, but the FAI Cup was a different story. Noel O'Mahony's side beat Cobh Ramblers in a Cork derby to reach the last eight, then drew 2-2 with Dundalk at Oriel Park.",
+          "The weather put the replay back once, and the Turner's Cross pitch still needed a 7am inspection on the day. Patsy Freyne's goal in first-half injury time put City through.",
+          "The semi-final against Bray Wanderers finished 1-1 over two legs, so it went to a replay at the Cross. City won 4-0, and Dave Barry scored twice, the second from 30 yards.",
+        ],
+      },
+      {
+        heading: "The final",
+        paragraphs: [
+          "Derry City were waiting, chasing a treble. The first game finished 0-0, and Barry hit the post.",
+          "In the replay, Felix Healy scored the only goal, and Derry had their league, cup and League Cup treble. Cork went home with a place in the following season's Cup Winners' Cup, and the start of something.",
         ],
       },
       {
@@ -1273,6 +1281,7 @@ export const POSTS: BlogPost[] = [
       {
         heading: "What came next",
         paragraphs: [
+          "That first European tie was against Torpedo Moscow, who won 6-0 on aggregate. The Turner's Cross leg is remembered for something else. When the Torpedo officials came out onto the pitch carrying shopping bags from Michael Guineys, the Shed End started chanting the shop's name.",
           "Four years after that final, Cork City won the league in 1993. Their first FAI Cup followed in 1998. The 1989 side got there first, though, and anyone who followed City then will tell you about that run before either of those.",
         ],
       },
@@ -1286,6 +1295,8 @@ export const POSTS: BlogPost[] = [
     faqs: [
       { q: "When was Cork City founded?", a: "1984. They joined the League of Ireland that season." },
       { q: "Who won the 1989 FAI Cup final?", a: "Derry City, 1-0 in a replay against Cork City, with Felix Healy scoring. The first game ended 0-0." },
+      { q: "Who managed Cork City in 1989?", a: "Noel O'Mahony." },
+      { q: "How did Cork City reach the 1989 FAI Cup final?", a: "They beat Cobh Ramblers, then Dundalk after a replay, then Bray Wanderers 4-0 in a semi-final replay at Turner's Cross." },
     ],
     products: ["cork-city-1988-89-retro-jersey", "ireland-euro-88-home-jersey", "ireland-1990-italia-90-world"],
     cta: { label: "Shop retro Irish shirts", href: "/collections/ireland-classics" },
@@ -1355,7 +1366,7 @@ export const POSTS: BlogPost[] = [
       "Liverpool's 1995/96 away shirt: green and white quarters with Carlsberg across the chest. Fowler, McManaman, the 4-3 against Newcastle and the cream suits at Wembley, told in one shirt.",
     category: "Premier League Classics",
     datePublished: "2026-04-13",
-    dateModified: "2026-09-24",
+    dateModified: "2026-12-13",
     heroImage: "/images/blog/liverpool-95-96-carlsberg-away-kit.webp",
     heroAlt: "Liverpool 1995-96 green and white quartered away shirt",
     heroFit: "cover",
@@ -1372,14 +1383,22 @@ export const POSTS: BlogPost[] = [
       {
         heading: "The season",
         paragraphs: [
-          "Roy Evans' side finished third. Robbie Fowler scored freely, Steve McManaman ran games from wide and Stan Collymore arrived from Nottingham Forest for a British record fee.",
-          "In April 1996 they beat Newcastle 4-3 at Anfield, with Collymore scoring the winner in stoppage time. Kevin Keegan slumped over the advertising boards, and people still call it the best game the Premier League has had.",
+          "Roy Evans' side finished third. Stan Collymore arrived from Nottingham Forest for a British record £8.5 million, and Steve McManaman ran games from wide.",
+          "In April 1996 they beat Newcastle 4-3 at Anfield. Fowler scored inside two minutes, and Les Ferdinand and David Ginola had Newcastle in front by the quarter-hour. Fowler equalised, Faustino Asprilla put Newcastle ahead again, and Collymore scored twice, the winner in stoppage time.",
+          "Kevin Keegan slumped over the advertising boards, and people still call it the best game the Premier League has had.",
+        ],
+      },
+      {
+        heading: "Fowler's year",
+        paragraphs: [
+          "Robbie Fowler was 20 when the season started. He scored four in a 5-2 win over Bolton in September, then both Liverpool goals in the 2-2 at Old Trafford on 1 October, the day Eric Cantona came back from his ban.",
+          "In December he scored both again as Liverpool beat United 2-0 at Anfield. He finished with 28 league goals, second only to Alan Shearer, and 36 in all competitions.",
         ],
       },
       {
         heading: "Wembley and the suits",
         paragraphs: [
-          "They reached the FA Cup final against Manchester United and walked out at Wembley in cream Armani suits, picked by David James. Eric Cantona scored late and United won 1-0.",
+          "They beat Aston Villa 3-0 in the semi-final, reached the FA Cup final against Manchester United and walked out at Wembley in cream Armani suits, picked by David James. Eric Cantona scored late and United won 1-0.",
           "The suits stuck. Liverpool's away shirt the following season was cream, and we stock that one too.",
         ],
       },
@@ -1387,6 +1406,7 @@ export const POSTS: BlogPost[] = [
     faqs: [
       { q: "Who made Liverpool's kit in 1995/96?", a: "Adidas, with Carlsberg as the sponsor." },
       { q: "Who won the 1996 FA Cup final?", a: "Manchester United, 1-0 against Liverpool, with Eric Cantona scoring." },
+      { q: "How many goals did Robbie Fowler score in 1995/96?", a: "28 in the Premier League, second only to Alan Shearer, and 36 in all competitions." },
     ],
     products: [
       "liverpool-away-1995-96-carlsberg",
