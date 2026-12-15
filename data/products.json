@@ -15113,6 +15113,40 @@
     ]
   },
   {
+    "id": "900000199",
+    "title": "Manchester United 1990-92 Away Kids Kit",
+    "slug": "manchester-united-1990-92-away-kids-kit",
+    "description": "United's away kit from 1990 to 1992, in kids sizes. The white shirt is covered in a blue zigzag pattern, with navy and white stripes over the shoulders, red piping and a navy, white and red round neck. SHARP is across the chest in red with a black edge, and the crest, with 'Football Club' along the bottom, is on the left. The blue shorts have white and red stripes down the side and the crest on the back of the leg.\n\nUnited won the Cup Winners' Cup in 1991, with Mark Hughes scoring both goals against Barcelona in Rotterdam, and the League Cup in 1992. Shirt and shorts; socks aren't included.",
+    "price": 30,
+    "images": [
+      "/images/kids-kits/900000199-front.webp",
+      "/images/kids-kits/900000199-back.webp",
+      "/images/kids-kits/900000199-flat.webp",
+      "/images/kids-kits/900000199-sponsor.webp",
+      "/images/kids-kits/900000199-crest.webp"
+    ],
+    "collection": "Kids Football Kits",
+    "currency": "EUR",
+    "details": {
+      "team": "Manchester United",
+      "season": "1990-92",
+      "kit": "Away",
+      "sponsor": "SHARP",
+      "colours": "White / Blue / Red",
+      "fit": "Kids sizes, ages 2 to 13. Go by height rather than age",
+      "condition": "New"
+    },
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
+  },
+  {
     "id": "900000049",
     "title": "Manchester United 1998-99 Treble Home Kids Kit",
     "slug": "manchester-united-1998-99-treble-home-kids-kit",
