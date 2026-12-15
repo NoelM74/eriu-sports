@@ -15181,6 +15181,39 @@
     ]
   },
   {
+    "id": "900000200",
+    "title": "Manchester United 1997-99 Away Kids Kit",
+    "slug": "manchester-united-1997-99-away-kids-kit",
+    "description": "United's white away kit from 1997 to 1999, in kids sizes. The shirt has a black collar with red and white trim, black and red bands over the shoulders, and a black band between two red stripes across the middle. SHARP VIEWCAM is across the chest in red with a black edge, and the crest sits on a black shield on the left. The white shorts have a black and red band near the hem and the crest on the back of the leg.\n\nUnited wore white in the 1999 FA Cup semi-final replay against Arsenal at Villa Park, when Ryan Giggs scored his solo winner in extra time. Shirt and shorts; socks aren't included.",
+    "price": 30,
+    "images": [
+      "/images/kids-kits/900000200-front.webp",
+      "/images/kids-kits/900000200-back.webp",
+      "/images/kids-kits/900000200-flat.webp",
+      "/images/kids-kits/900000200-sponsor.webp"
+    ],
+    "collection": "Kids Football Kits",
+    "currency": "EUR",
+    "details": {
+      "team": "Manchester United",
+      "season": "1997-99",
+      "kit": "Away",
+      "sponsor": "SHARP VIEWCAM",
+      "colours": "White / Black / Red",
+      "fit": "Kids sizes, ages 2 to 13. Go by height rather than age",
+      "condition": "New"
+    },
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
+  },
+  {
     "id": "900000087",
     "title": "Manchester United 1999 Champions League Final Kids Kit",
     "slug": "manchester-united-1999-champions-league-final-kids-kit",
