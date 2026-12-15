@@ -541,6 +541,40 @@
     }
   },
   {
+    "id": "900000201",
+    "title": "Manchester United 1998-99 Goalkeeper Shirt – Schmeichel 1",
+    "slug": "manchester-united-1998-99-goalkeeper-shirt-schmeichel-1",
+    "description": "United's fluorescent green goalkeeper shirt from 1998-99, with long sleeves. The body has a fine ribbed texture, and the sleeves and shoulder panels are dark green with a black mesh-style pattern. Striped tape with white edges runs down each sleeve, and there is a black ribbed collar trimmed in white, a short black zip and black cuffs. SHARP is across the chest in black with a white edge, with the crest on the left.\n\nIt was Peter Schmeichel's last season at United, the year of the Treble. He captained the side in the Champions League final in Barcelona, his last game for the club, and went up for the late corner that led to Teddy Sheringham's equaliser.\n\nPrinted with SCHMEICHEL 1 on the back in black with a white edge. Schmeichel wore number 1 for United. Sizes S to 2XL; the size guide has measurements.",
+    "price": 35,
+    "images": [
+      "/images/premier-league-classics/manchester-united-1998-99-goalkeeper-shirt-schmeichel-1-back.webp",
+      "/images/premier-league-classics/manchester-united-1998-99-goalkeeper-shirt-schmeichel-1-front.webp",
+      "/images/premier-league-classics/manchester-united-1998-99-goalkeeper-shirt-schmeichel-1-flat.webp",
+      "/images/premier-league-classics/manchester-united-1998-99-goalkeeper-shirt-schmeichel-1-sponsor.webp",
+      "/images/premier-league-classics/manchester-united-1998-99-goalkeeper-shirt-schmeichel-1-crest.webp"
+    ],
+    "collection": "Premier League Classics",
+    "currency": "EUR",
+    "details": {
+      "team": "Manchester United",
+      "season": "1998-99",
+      "kit": "Goalkeeper",
+      "sponsor": "Sharp",
+      "colours": "Fluorescent Green / Black / White",
+      "fit": "Classic 90s cut, a little boxier than a modern shirt",
+      "condition": "New",
+      "print": "Schmeichel 1",
+      "player": "Peter Schmeichel"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
+  },
+  {
     "id": "652590055",
     "title": "Arsenal 1988-89 Away Shirt",
     "slug": "arsenal-88-89-away-shirt",

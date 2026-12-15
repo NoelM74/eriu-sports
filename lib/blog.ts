@@ -1100,6 +1100,7 @@ export const POSTS: BlogPost[] = [
       "manchester-united-98-99-treble-season",
       "man-utd-98-99-away",
       "manchester-united-1998-99-third-shirt",
+      "manchester-united-1998-99-goalkeeper-shirt-schmeichel-1",
       "bayern-munich-1997-99-away-shirt",
     ],
     cta: { label: "Shop Premier League classics", href: "/collections/premier-league-classics" },
