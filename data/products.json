@@ -15116,10 +15116,14 @@
     "id": "900000049",
     "title": "Manchester United 1998-99 Treble Home Kids Kit",
     "slug": "manchester-united-1998-99-treble-home-kids-kit",
-    "description": "The Treble kit, in kids sizes. Red with a white quarter-zip collar, black and white taped sleeves, SHARP across the chest and white shorts. In 1998-99 United won the league, beat Newcastle in the FA Cup final, then came from behind against Bayern Munich at the Camp Nou, with Sheringham and Solskjær scoring in injury time. Shirt and shorts; socks aren't included.",
+    "description": "The Treble kit, in kids sizes. The red shirt has a ribbed texture, a white collar with a short black zip, and red, white and black trim on the cuffs and over the shoulders. SHARP is across the chest in white with a black edge, and the crest is on the left. The white shorts have red and black tape down the sides and the crest on the leg.\n\nIn 1998-99 United won the league, beat Newcastle in the FA Cup final, then came from behind against Bayern Munich at the Camp Nou, with Sheringham and Solskjær scoring in injury time. Shirt and shorts; socks aren't included.",
     "price": 30,
     "images": [
-      "/images/kids-kits/900000049-1.webp"
+      "/images/kids-kits/900000049-front.webp",
+      "/images/kids-kits/900000049-back.webp",
+      "/images/kids-kits/900000049-detail.webp",
+      "/images/kids-kits/900000049-sponsor.webp",
+      "/images/kids-kits/900000049-crest.webp"
     ],
     "collection": "Kids Football Kits",
     "currency": "EUR",
