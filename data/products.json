@@ -575,6 +575,35 @@
     ]
   },
   {
+    "id": "900000202",
+    "title": "Manchester United 1992-93 Goalkeeper Shirt",
+    "slug": "manchester-united-1992-93-goalkeeper-shirt",
+    "description": "United's green goalkeeper shirt from 1992-93, with long sleeves. Light blue, navy and red stripes and red triangles cut across the front, with blue claw marks on the chest and one sleeve. The back is plain green apart from blue and navy stripes over one shoulder and black diamond patches on the elbows. It has a green ribbed round neck and cuffs, SHARP in white across the chest and the crest with 'Football Club' on the left.\n\nThat season United won the first Premier League, their first league title since 1967, finishing ten points clear of Aston Villa. Peter Schmeichel was in goal. Plain, with no name or number. Sizes S to 2XL; the size guide has measurements.",
+    "price": 30,
+    "images": [
+      "/images/premier-league-classics/manchester-united-1992-93-goalkeeper-shirt-front.webp",
+      "/images/premier-league-classics/manchester-united-1992-93-goalkeeper-shirt-back.webp"
+    ],
+    "collection": "Premier League Classics",
+    "currency": "EUR",
+    "details": {
+      "team": "Manchester United",
+      "season": "1992-93",
+      "kit": "Goalkeeper",
+      "sponsor": "Sharp",
+      "colours": "Green / Blue / Red / Navy",
+      "fit": "Classic 90s cut, a little boxier than a modern shirt",
+      "condition": "New"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
+  },
+  {
     "id": "652590055",
     "title": "Arsenal 1988-89 Away Shirt",
     "slug": "arsenal-88-89-away-shirt",
