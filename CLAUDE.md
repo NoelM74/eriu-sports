@@ -38,7 +38,7 @@ Read this first. It records how the site is run, how we write everything, and th
 
 **Product listings (2–4 sentences)**
 - Order: what makes it that shirt (season, kit, a visible detail) → colours and trim → sponsor → crest or print → one line of fan context.
-- Kids kits end with: "Shirt and shorts; socks aren't included." Exception: a kit the user says comes with socks (e.g. the Betis away Parrott 19 kids kit, user 25 November 2026) says so instead.
+- Kids kits end with: "Shirt and shorts; socks aren't included." Exception: a kit the user says comes with socks says so instead (the Betis away Parrott 19 kids kit did from 25 November 2026; on 16 December 2026 the user sent a new photo without socks, so it now ends with the standard line).
 - Check every listing against the full-size photo, never a thumbnail (a contact sheet caused the USA 94 away error).
 - Best sellers and pages that already get search impressions may carry two or three short paragraphs (separated by a blank line in `description`): visible details, a short fact-checked story, then fit and sizes. Reuse facts from our blog posts. Product pages link to any blog post that lists the product in its `products`.
 - GAA: player fit, "go up a size for a looser fit".
