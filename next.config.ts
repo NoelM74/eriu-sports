@@ -26,6 +26,8 @@ const nextConfig: NextConfig = {
     return [
       // Renamed collection: keep any existing search ranking and links working.
       { source: "/collections/gaa-gear", destination: "/collections/gaa-jerseys", permanent: true },
+      // Renamed 21 December 2026 (season corrected to 1986-88).
+      { source: "/products/manchester-united-1986-away-shirt", destination: "/products/manchester-united-1986-88-away-shirt", permanent: true },
       // Post-2010 shirts no longer stocked: send visitors to the club page.
       { source: "/products/manchester-united-2012-13-away-jersey", destination: "/clubs/manchester-united", permanent: true },
       { source: "/products/arsenal-2014-15-home-shirt", destination: "/clubs/arsenal", permanent: true },

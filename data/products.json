@@ -4991,9 +4991,9 @@
   },
   {
     "id": "mj-550768",
-    "title": "Manchester United 1986 Away Shirt",
-    "slug": "manchester-united-1986-away-shirt",
-    "description": "United's blue away shirt from 1986, with a tonal diagonal stripe, white stripes over the shoulders, and a red and white V-neck with matching cuffs. SHARP is across the chest in white.\n\nAlex Ferguson took over as manager in November 1986. Sizes S to 2XL; the size guide has measurements.",
+    "title": "Manchester United 1986-88 Away Shirt",
+    "slug": "manchester-united-1986-88-away-shirt",
+    "description": "United's blue away shirt from 1986 to 1988, with a tonal diagonal stripe, white stripes over the shoulders, and a red and white V-neck with matching cuffs. SHARP is across the chest in white.\n\nAlex Ferguson took over as manager in November 1986. Sizes S to 2XL; the size guide has measurements.",
     "price": 25,
     "images": [
       "/images/premier-league-classics/manchester-united-1986-away-shirt-1.webp",
@@ -5005,7 +5005,7 @@
     "currency": "EUR",
     "details": {
       "team": "Manchester United",
-      "season": "1986",
+      "season": "1986-88",
       "kit": "Away",
       "colours": "Blue / Red / White",
       "fit": "Classic 80s cut, a little boxy",
