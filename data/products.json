@@ -16479,6 +16479,38 @@
     ]
   },
   {
+    "id": "900000210",
+    "title": "West Germany 1990 World Cup Home Kids Kit",
+    "slug": "west-germany-1990-world-cup-home-kids-kit",
+    "description": "West Germany's home kit from Italia 90, in kids sizes. The white shirt has black, red and gold bands that sweep over the shoulders and meet in a zigzag across the chest, with a round white neck and black stripes on the shoulders. A shadow pattern runs through the fabric, and the DFB eagle crest is on the chest. The black shorts have white stripes down the sides.\n\nWest Germany beat Argentina 1-0 in the final in Rome on 8 July 1990, with a late Andreas Brehme penalty. Shirt and shorts; socks aren't included.",
+    "price": 30,
+    "images": [
+      "/images/kids-kits/900000210-front.webp",
+      "/images/kids-kits/900000210-back.webp",
+      "/images/kids-kits/900000210-crest.webp",
+      "/images/kids-kits/900000210-sleeve.webp"
+    ],
+    "collection": "Kids Football Kits",
+    "currency": "EUR",
+    "details": {
+      "team": "West Germany",
+      "season": "1990",
+      "kit": "Home",
+      "colours": "White / Black / Red / Gold",
+      "fit": "Kids sizes, ages 2 to 13. Go by height rather than age",
+      "condition": "New"
+    },
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
+  },
+  {
     "id": "900000074",
     "title": "Argentina 2026 Home Kids Kit",
     "slug": "argentina-2026-home-kids-kit",
