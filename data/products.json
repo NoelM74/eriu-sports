@@ -583,7 +583,7 @@
     "images": [
       "/images/premier-league-classics/manchester-united-1992-93-goalkeeper-shirt-front.webp",
       "/images/premier-league-classics/manchester-united-1992-93-goalkeeper-shirt-numbered-back.webp",
-      "/images/premier-league-classics/manchester-united-1992-93-goalkeeper-shirt-sponsor.webp"
+      "/images/premier-league-classics/manchester-united-1992-93-goalkeeper-shirt-chest-sponsor.webp"
     ],
     "collection": "Premier League Classics",
     "currency": "EUR",
@@ -4918,6 +4918,37 @@
       "colours": "White / Black / Red",
       "fit": "Regular fit, true to size",
       "condition": "New"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
+  },
+  {
+    "id": "900000213",
+    "title": "Manchester United 1985-86 Home Shirt",
+    "slug": "manchester-united-1985-86-home-shirt",
+    "description": "United's red home shirt from the 1985-86 season. White panels run over the shoulders, edged in black, and the V-neck and cuffs are trimmed in red, white and black. SHARP is across the chest in white, with the embroidered crest above it.\n\nRon Atkinson's side won their first 10 league games that season and stayed top until February, before finishing fourth. Bryan Robson was captain, and Paul McGrath, signed from St Patrick's Athletic in 1982, was at the back. Sizes S to 2XL; the size guide has measurements.",
+    "price": 25,
+    "images": [
+      "/images/premier-league-classics/manchester-united-1985-86-home-shirt-front.webp",
+      "/images/premier-league-classics/manchester-united-1985-86-home-shirt-back.webp",
+      "/images/premier-league-classics/manchester-united-1985-86-home-shirt-detail.webp",
+      "/images/premier-league-classics/manchester-united-1985-86-home-shirt-crest.webp"
+    ],
+    "collection": "Premier League Classics",
+    "currency": "EUR",
+    "details": {
+      "team": "Manchester United",
+      "season": "1985-86",
+      "kit": "Home",
+      "colours": "Red / White / Black",
+      "fit": "Regular fit, true to size",
+      "condition": "New",
+      "sponsor": "Sharp"
     },
     "sizes": [
       "S",
