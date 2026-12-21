@@ -69,6 +69,7 @@ Read this first. It records how the site is run, how we write everything, and th
 | Kids football kits (named/numbered) | €35 (user, 25 November 2026) |
 | Current-season adult shirts, named (e.g. Parrott) | €30 (user, 25 November 2026) |
 | Retro long-sleeve goalkeeper shirt (plain) | €30 (user, 15 December 2026) |
+| Retro long-sleeve goalkeeper shirt (numbered) | €35 (user, 21 December 2026: Man United 1992-93 with a 1 on the back) |
 | Kids GAA jerseys (when added) | €25 |
 
 - Supplier imports: no long sleeves, no seasons starting 2010 or later, no photos showing a person wearing the shirt. Don't duplicate existing products (plain and named versions of the same shirt are allowed).
