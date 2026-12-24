@@ -23,7 +23,6 @@ export default function AddToCartForm({ product, sizes, christmas }: AddToCartFo
     const { convertPrice, formatPrice } = useCurrency();
     const [selectedSize, setSelectedSize] = useState<string>('');
     const [quantity, setQuantity] = useState<number>(1);
-    const [showToast, setShowToast] = useState(false);
     const [addedToWishlist, setAddedToWishlist] = useState(false);
     const [showSizeChart, setShowSizeChart] = useState(false);
 
@@ -35,8 +34,6 @@ export default function AddToCartForm({ product, sizes, christmas }: AddToCartFo
             for (let i = 0; i < quantity; i++) {
                 addItem(product, selectedSize);
             }
-            setShowToast(true);
-            setTimeout(() => setShowToast(false), 3000);
         }
     };
 
@@ -52,19 +49,6 @@ export default function AddToCartForm({ product, sizes, christmas }: AddToCartFo
 
     return (
         <>
-            {/* Toast Notification */}
-            {showToast && (
-                <div className="fixed top-24 right-4 z-50 bg-[var(--color-emerald)] text-white px-6 py-4 shadow-lg rounded-md animate-fade-in">
-                    <div className="flex items-center gap-2">
-                        <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
-                        </svg>
-                        <span className="text-sm font-medium">Added to bag</span>
-                        <a href="/cart" className="underline ml-2 text-xs">View cart →</a>
-                    </div>
-                </div>
-            )}
-
             {/* Size Chart Modal */}
             {showSizeChart && (
                 <div className="fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-black/60 sm:p-4" onClick={() => setShowSizeChart(false)}>

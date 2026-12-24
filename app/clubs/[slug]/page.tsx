@@ -3,7 +3,7 @@ import Link from 'next/link';
 import AboutSection from '@/components/catalog/AboutSection';
 import { CLUB_ABOUT } from '@/lib/page-copy';
 import { notFound } from 'next/navigation';
-import ProductCard from '@/components/catalog/ProductCard';
+import ProductBrowser from '@/components/catalog/ProductBrowser';
 import { getClubs, getClubBySlug, getProductsByClub, toCard } from '@/lib/products';
 import { clubHeading, clubIntro, clubTitle, groupByDecade } from '@/lib/clubs';
 import { clipDescription, pageTitle } from '@/lib/seo';
@@ -111,35 +111,19 @@ export default async function ClubPage({ params }: Props) {
         </div>
       </section>
 
-      {groups.length > 1 && (
-        <nav aria-label="Jump to decade" className="border-b border-gray-100 bg-white">
-          <ul className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex gap-2 overflow-x-auto py-3">
-            {groups.map((g) => (
-              <li key={g.label} className="shrink-0">
-                <a href={`#${g.label}`} className="inline-block border border-gray-200 px-4 py-2 text-sm font-semibold text-[#0F2131] hover:border-[#1A533E]">
-                  {g.label} <span className="text-gray-400 font-normal">({g.items.length})</span>
-                </a>
-              </li>
-            ))}
-          </ul>
-        </nav>
-      )}
-
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-5 pb-10 md:pt-8 md:pb-14 space-y-12">
-        {groups.map((g) => (
-          <section key={g.label || 'all'} id={g.label || undefined} className="scroll-mt-32" aria-label={g.label || heading}>
-            {g.label && (
-              <h2 className="text-2xl font-bold uppercase text-[#0F2131] mb-5">
-                {club.name} shirts from the {g.label}
-              </h2>
-            )}
-            <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
-              {g.items.map((product, i) => (
-                <ProductCard key={product.id} product={toCard(product)} priority={i < 4 && g === groups[0]} />
-              ))}
-            </div>
-          </section>
-        ))}
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-5 pb-10 md:pt-8 md:pb-14">
+        <ProductBrowser
+          products={items.map(toCard)}
+          sections={groups.map((g) => ({
+            id: g.label || 'all',
+            label: g.label,
+            heading: g.label && `${club.name} shirts from the ${g.label}`,
+            slugs: g.items.map((p) => p.slug),
+          }))}
+          keepOrder
+          hideDecade
+          hideKind={club.category !== 'football'}
+        />
       </div>
 
       <AboutSection copy={CLUB_ABOUT[club.slug]} />

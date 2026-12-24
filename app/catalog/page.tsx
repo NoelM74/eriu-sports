@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { getProductsByCategory, getClubs, toCard } from '@/lib/products';
 import { CATEGORIES, COLLECTIONS, type CategoryKey } from '@/lib/collections';
 import { searchShop } from '@/lib/search';
-import ShuffledGrid from '@/components/catalog/ShuffledGrid';
+import ProductBrowser from '@/components/catalog/ProductBrowser';
 import { OG_IMAGES } from '@/lib/seo';
 import CatalogFilters from '@/components/catalog/CatalogFilters';
 
@@ -96,9 +96,9 @@ export default async function CatalogPage({ searchParams }: { searchParams: Sear
           <CatalogFilters key={query} category={key} clubs={clubs} club={club?.slug ?? ''} query={query} />
         </div>
         {!query && (
-          <ul className="mt-3 flex gap-x-5 text-sm -mx-4 px-4 overflow-x-auto sm:mx-0 sm:px-0 sm:flex-wrap">
+          <ul className="mt-3 hidden sm:flex flex-wrap gap-x-5 text-sm">
             {collections.map((c) => (
-              <li key={c.slug} className="shrink-0">
+              <li key={c.slug}>
                 <Link href={`/collections/${c.slug}`} className="inline-block py-1.5 text-[#1C7C83] hover:text-[#1A533E] underline-offset-4 hover:underline">
                   {c.h1} →
                 </Link>
@@ -109,18 +109,13 @@ export default async function CatalogPage({ searchParams }: { searchParams: Sear
       </section>
 
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4 pb-10 md:pt-6">
-        <div className="flex flex-wrap items-baseline justify-between gap-2 mb-4">
-          <p className="text-sm text-gray-500" aria-live="polite">
-            {products.length} {products.length === 1 ? 'item' : 'items'}
-            {club && <> from <strong className="text-[#0F2131]">{club.name}</strong></>}
-            {query && !closest && <> matching <strong className="text-[#0F2131]">&ldquo;{corrected ?? query}&rdquo;</strong></>}
-          </p>
-          {club && (
-            <Link href={`/clubs/${club.slug}`} className="text-sm text-[#1C7C83] hover:underline underline-offset-4">
-              All {club.name} shirts →
+        {club && (
+          <p className="mb-4 text-sm">
+            <Link href={`/clubs/${club.slug}`} className="text-[#1C7C83] hover:underline underline-offset-4">
+              Go to the {club.name} page →
             </Link>
-          )}
-        </div>
+          </p>
+        )}
         {corrected && products.length > 0 && !closest && (
           <p className="mb-4 text-sm text-gray-700">
             We couldn&apos;t find &ldquo;{query}&rdquo;, so these are for <strong>&ldquo;{corrected}&rdquo;</strong>.
@@ -151,7 +146,7 @@ export default async function CatalogPage({ searchParams }: { searchParams: Sear
             )}
           </div>
         )}
-        <ShuffledGrid key={`${key}-${club?.slug ?? ''}-${query}`} products={products.map(toCard)} priorityCount={4} pageSize={48} />
+        {products.length > 0 && <ProductBrowser key={`${key}-${club?.slug ?? ''}-${query}`} products={products.map(toCard)} />}
       </section>
     </div>
   );

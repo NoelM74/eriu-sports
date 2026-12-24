@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Lexend } from "next/font/google";
 import "./globals.css";
+import BagNotice from "@/components/BagNotice";
 import Navbar from "@/components/layout/Navbar";
 import ChristmasBanner from "@/components/layout/ChristmasBanner";
 import { christmasPhase } from "@/lib/christmas";
@@ -137,6 +138,7 @@ export default function RootLayout({
           <CartProvider>
             <ChristmasBanner built={BUILT_PHASE} />
             <Navbar />
+            <BagNotice />
             <main>{children}</main>
             <Footer />
             <CookieConsent />

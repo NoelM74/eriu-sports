@@ -28,6 +28,12 @@ export default function CatalogFilters({ category, clubs, club, query }: Props) 
     const text = (next.q ?? q).trim();
     if (c) params.set("club", c);
     if (text) params.set("q", text);
+    // Keep any size, decade or sorting already picked below.
+    const now = new URLSearchParams(window.location.search);
+    for (const key of ["size", "decade", "print", "sort"]) {
+      const v = now.get(key);
+      if (v) params.set(key, v);
+    }
     const qs = params.toString();
     router.push(qs ? `/catalog?${qs}` : "/catalog", { scroll: false });
   }

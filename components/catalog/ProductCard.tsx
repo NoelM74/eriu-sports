@@ -7,17 +7,21 @@ import { useCart } from "@/lib/cart-context";
 import { useCurrency } from "@/lib/currency-context";
 import OfferNote from "@/components/OfferNote";
 import Badge from "@/components/ui/Badge";
+import { kindOf } from "@/lib/product-filters";
 import { ageFor } from "@/lib/size-chart";
 
 interface ProductCardProps {
   product: Product;
   /** Load eagerly (use for the first row above the fold). */
   priority?: boolean;
+  /** Leave out the line saying what kind of item it is. */
+  hideKind?: boolean;
 }
 
-export default function ProductCard({ product, priority = false }: ProductCardProps): React.ReactElement {
+export default function ProductCard({ product, priority = false, hideKind = false }: ProductCardProps): React.ReactElement {
   const { addItem } = useCart();
   const soldOutAll = product.sizes.every((size) => product.soldOut.includes(size));
+  const left = product.sizes.filter((size) => !product.soldOut.includes(size));
   const { convertPrice, formatPrice } = useCurrency();
 
   const convertedPrice = convertPrice(product.price);
@@ -46,7 +50,7 @@ export default function ProductCard({ product, priority = false }: ProductCardPr
             Sold out
           </div>
         ) : (
-          <div className="absolute inset-x-0 bottom-0 translate-y-full group-hover:translate-y-0 transition-transform duration-300">
+          <div className="absolute inset-x-0 bottom-0 translate-y-full group-hover:translate-y-0 focus-within:translate-y-0 transition-transform duration-300">
             <div className="flex w-full h-full">
               {product.sizes.map((size) => {
                 const soldOut = product.soldOut.includes(size);
@@ -77,9 +81,7 @@ export default function ProductCard({ product, priority = false }: ProductCardPr
       </Link>
 
       <div className="pt-3 pb-2">
-        <p className="text-[11px] font-bold uppercase tracking-widest text-[#1C7C83] mb-0.5">
-          {product.collection}
-        </p>
+        {!hideKind && <p className="text-xs text-gray-600 mb-0.5">{kindOf(product)}</p>}
         <Link href={`/products/${product.slug}`}>
           <h3 className="text-sm font-semibold text-[#0F2131] hover:text-[#1A533E] transition-colors leading-tight">
             {product.name}
@@ -89,6 +91,11 @@ export default function ProductCard({ product, priority = false }: ProductCardPr
           {formatPrice(convertedPrice)}
           <OfferNote price={product.price} />
         </p>
+        {!soldOutAll && product.soldOut.length > 0 && (
+          <p className="mt-1 text-xs text-gray-600">
+            {left.length === 1 ? "Last size" : "Sizes left"}: {left.map((s) => ageFor(product, s) ?? s).join(", ")}
+          </p>
+        )}
       </div>
     </div>
   );

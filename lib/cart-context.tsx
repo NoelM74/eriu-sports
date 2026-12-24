@@ -2,6 +2,7 @@
 
 import {
   createContext,
+  useCallback,
   useContext,
   useReducer,
   useEffect,
@@ -107,6 +108,9 @@ interface CartContextValue {
   /** One more offer item would complete a pair. */
   oneFromPair: boolean;
   addItem: (product: Product, size: string) => void;
+  /** What was just added, for the message on screen. */
+  lastAdded: { product: Product; size: string } | null;
+  dismissAdded: () => void;
   removeItem: (productId: string, size: string) => void;
   updateQty: (productId: string, size: string, quantity: number) => void;
   clearCart: () => void;
@@ -119,6 +123,8 @@ const CART_STORAGE_KEY = "eriu_cart";
 export function CartProvider({ children }: { children: ReactNode }) {
   const [state, dispatch] = useReducer(cartReducer, { items: [] });
   const [hydrated, setHydrated] = useState(false);
+  const [lastAdded, setLastAdded] = useState<{ product: Product; size: string } | null>(null);
+  const dismissAdded = useCallback(() => setLastAdded(null), []);
 
   // Load cart from localStorage on first mount
   useEffect(() => {
@@ -187,7 +193,10 @@ export function CartProvider({ children }: { children: ReactNode }) {
           // Never add a size that has sold out.
           if (product.soldOut?.includes(size)) return;
           dispatch({ type: "ADD_ITEM", product, size });
+          setLastAdded({ product, size });
         },
+        lastAdded,
+        dismissAdded,
         removeItem: (productId, size) =>
           dispatch({ type: "REMOVE_ITEM", productId, size }),
         updateQty: (productId, size, quantity) =>

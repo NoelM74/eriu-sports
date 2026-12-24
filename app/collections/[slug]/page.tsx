@@ -3,11 +3,10 @@ import Link from 'next/link';
 import AboutSection from '@/components/catalog/AboutSection';
 import { COLLECTION_ABOUT } from '@/lib/page-copy';
 import { notFound } from 'next/navigation';
-import ShuffledGrid from '@/components/catalog/ShuffledGrid';
 import ClubPicker from '@/components/catalog/ClubPicker';
-import KidsKitsBrowser from '@/components/catalog/KidsKitsBrowser';
+import ProductBrowser from '@/components/catalog/ProductBrowser';
 import { COLLECTIONS, getCollectionBySlug, CATEGORIES } from '@/lib/collections';
-import { getProductsByCollectionSlug, groupKidsKits, toCard, type ClubSummary } from '@/lib/products';
+import { getClubs, getProductsByCollectionSlug, groupKidsKits, toCard, type ClubSummary } from '@/lib/products';
 import { inOffer } from '@/lib/offer';
 import { ldJson } from '@/lib/jsonld';
 import { pageTitle } from '@/lib/seo';
@@ -61,6 +60,9 @@ export default async function CollectionPage({ params }: Props) {
   // Kids kits are split into Premier League, international and retro sections.
   const sections = c.slug === 'kids-football-kits' ? groupKidsKits(items) : null;
   const clubs = [...clubMap.values()].sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
+
+  // The picker opens club pages, which can also hold kids kits, so it shows each page's own count.
+  const clubPages = getClubs().filter((x) => clubMap.has(x.slug));
 
   const jsonLd = [
     {
@@ -121,14 +123,20 @@ export default async function CollectionPage({ params }: Props) {
 
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-5 pb-10 md:pt-8 md:pb-14">
         {sections ? (
-          <KidsKitsBrowser sections={sections.map((s) => ({ ...s, items: s.items.map(toCard) }))} clubs={clubs} />
+          <ProductBrowser
+            products={items.map(toCard)}
+            noun="kit"
+            sections={sections.map((s) => ({ id: s.id, label: s.label, slugs: s.items.map((p) => p.slug) }))}
+            sectionLimit={12}
+            clubs={clubs}
+            hideDecade
+          />
         ) : (
           <>
             {clubs.length > 1 && (
-              <ClubPicker clubs={clubs} label={c.category === 'gaa' ? 'Shop by county' : 'Shop by club'} />
+              <ClubPicker clubs={clubPages} label={c.category === 'gaa' ? 'Shop by county' : 'Shop by club'} />
             )}
-            <p className="text-sm text-gray-500 mb-4">{items.length} {items.length === 1 ? 'item' : 'items'}</p>
-            <ShuffledGrid products={items.map(toCard)} priorityCount={4} />
+            <ProductBrowser products={items.map(toCard)} hideKind={c.category !== 'football'} />
           </>
         )}
       </section>
