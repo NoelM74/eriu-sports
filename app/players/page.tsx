@@ -23,7 +23,7 @@ export default function PlayersPage() {
     <div className="bg-white min-h-screen">
       <section className="bg-[#0F2131] text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16">
-          <p className="text-[11px] font-bold uppercase tracking-[0.3em] text-[#1C7C83] mb-3">Name &amp; number shirts</p>
+          <p className="text-[11px] font-bold uppercase tracking-[0.3em] text-[#5CC4CB] mb-3">Name &amp; number shirts</p>
           <h1 className="text-4xl md:text-5xl font-extrabold uppercase tracking-tight">Shop by Player</h1>
           <p className="mt-4 text-base md:text-lg text-white/80 max-w-2xl">
             Retro shirts printed with the names of the greats, €35 each, plus this season&apos;s Troy Parrott shirts at €30. Worldwide delivery, free over €49.

@@ -101,7 +101,7 @@ export default function Hero() {
               </noscript>
             </a>
             <div className="absolute bottom-6 left-0 bg-[#0F2131] text-white px-4 py-3 shadow-lg">
-              <p id="hero-tag" suppressHydrationWarning className="text-[10px] uppercase tracking-widest text-[#1C7C83] font-bold">{first.tag}</p>
+              <p id="hero-tag" suppressHydrationWarning className="text-[10px] uppercase tracking-widest text-[#5CC4CB] font-bold">{first.tag}</p>
               <p id="hero-name" suppressHydrationWarning className="text-sm font-bold mt-0.5">{first.name}</p>
             </div>
             <script dangerouslySetInnerHTML={{ __html: PICK_SCRIPT }} />

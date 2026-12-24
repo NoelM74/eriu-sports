@@ -30,7 +30,7 @@ export default function JoinMovement() {
   return (
     <section className="bg-[#0F2131] text-white py-20">
       <div className="max-w-3xl mx-auto px-4 sm:px-6 text-center">
-        <p className="text-[10px] font-bold uppercase tracking-[0.3em] text-[#1C7C83] mb-3">Newsletter</p>
+        <p className="text-[10px] font-bold uppercase tracking-[0.3em] text-[#5CC4CB] mb-3">Newsletter</p>
         <h2 className="text-4xl sm:text-5xl font-bold uppercase mb-4">New jerseys first</h2>
         <p className="text-white/70 text-base max-w-lg mx-auto mb-10">
           Hear about new jerseys and restocks before anyone else. We only email when there&apos;s something new.
@@ -52,7 +52,7 @@ export default function JoinMovement() {
               placeholder="your@email.com"
               required
               autoComplete="email"
-              className="flex-1 bg-[#1a3347] border border-[#1a3347] text-white placeholder-[#757575] px-4 py-3 text-sm focus:outline-none focus:border-[#1C7C83] transition-colors"
+              className="flex-1 bg-[#1a3347] border border-[#1a3347] text-white placeholder-[#757575] px-4 py-3 text-sm focus:outline-none focus:border-[#5CC4CB] transition-colors"
             />
             {/* Hidden from people; bots fill it in. */}
             <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden" />
