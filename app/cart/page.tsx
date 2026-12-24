@@ -14,10 +14,11 @@ export default function CartPage() {
   const { convertPrice, formatPrice } = useCurrency();
   const shippingInfo = calculateShipping(cartTotal, undefined, items.length > 0 && items.every((i) => i.product.test));
   const convertedSubtotal = convertPrice(cartSubtotal);
-  const convertedDiscount = convertPrice(cartDiscount);
+  // Taken from the converted totals, so the lines still add up in pounds and dollars.
+  const convertedDiscount = convertedSubtotal - convertPrice(cartTotal);
   const pairPrice = formatPrice(convertPrice(PAIR_PRICE)).replace(/\.00$/, "");
   const convertedShipping = shippingInfo.cost > 0 ? convertPrice(shippingInfo.cost) : 0;
-  const convertedTotal = convertedSubtotal - convertedDiscount + convertedShipping;
+  const convertedTotal = convertPrice(cartTotal + shippingInfo.cost);
 
   if (items.length === 0) {
     return (

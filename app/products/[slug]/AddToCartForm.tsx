@@ -27,8 +27,7 @@ export default function AddToCartForm({ product, sizes, christmas }: AddToCartFo
     const [addedToWishlist, setAddedToWishlist] = useState(false);
     const [showSizeChart, setShowSizeChart] = useState(false);
 
-    const totalPrice =
-        convertPrice(product.price) * quantity - convertPrice(pairDiscount([{ price: product.price, quantity }]));
+    const totalPrice = convertPrice(product.price * quantity - pairDiscount([{ price: product.price, quantity }]));
 
     const handleAddToCart = (e: React.FormEvent) => {
         e.preventDefault();

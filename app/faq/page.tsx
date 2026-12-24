@@ -73,7 +73,7 @@ const FAQS: { section: string; items: { q: string; a: string }[] }[] = [
     items: [
       {
         q: 'How does the 2 for €50 offer work?',
-        a: "Add any two plain football shirts, GAA training vests or AFL jerseys to your bag and they cost €50 instead of €55.90, with free delivery. Mix them however you like. It works on every pair, so four are €100, and there's no code to enter. Shirts with a player's name or number, GAA jerseys and kids kits aren't included.",
+        a: "Add any two items priced at €27.95 to your bag (plain football shirts, GAA training vests and AFL jerseys) and they cost €50 instead of €55.90, with free delivery. Mix them however you like. It works on every pair, so four are €100, and there's no code to enter. Shirts with a player's name or number, GAA jerseys and kids kits aren't included.",
       },
       {
         q: 'How do I know my order went through?',

@@ -254,9 +254,10 @@ export default function CheckoutPage() {
   const shippingInfo = calculateShipping(cartTotal, undefined, items.length > 0 && items.every((i) => i.product.test));
   const shippingCost = shippingInfo.cost;
   const convertedSubtotal = convertPrice(cartSubtotal);
-  const convertedDiscount = convertPrice(cartDiscount);
+  // Taken from the converted totals, so the lines still add up in pounds and dollars.
+  const convertedDiscount = convertedSubtotal - convertPrice(cartTotal);
   const convertedShipping = convertPrice(shippingCost);
-  const convertedTotal = convertedSubtotal - convertedDiscount + convertedShipping;
+  const convertedTotal = convertPrice(cartTotal + shippingCost);
   const orderTotal = Math.round((cartTotal + shippingCost) * 100) / 100;
 
   const handleField = (
