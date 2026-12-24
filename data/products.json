@@ -19193,30 +19193,6 @@
     ]
   },
   {
-    "id": "900000099",
-    "title": "Payment Test (€1)",
-    "slug": "payment-test",
-    "description": "Hidden €1 product for testing payment methods. Not for sale; any order is refunded.",
-    "price": 1,
-    "images": [
-      "/images/ireland-classics/677983042-1.webp"
-    ],
-    "collection": "Retro Ireland Jerseys",
-    "currency": "EUR",
-    "details": {
-      "team": "Republic of Ireland",
-      "season": "Test",
-      "kit": "Test",
-      "sponsor": "None",
-      "colours": "Green",
-      "condition": "New"
-    },
-    "sizes": [
-      "M"
-    ],
-    "test": true
-  },
-  {
     "id": "900000217",
     "title": "Aston Villa 1990-92 Home Shirt – McGrath 5",
     "slug": "aston-villa-1990-92-home-shirt-mcgrath-5",
