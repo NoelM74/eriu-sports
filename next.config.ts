@@ -41,6 +41,8 @@ const nextConfig: NextConfig = {
       // Roberto Carlos kids kit was listed as 2002-03, then 2003-04; it is the 2004-05 kit (user, 14 December 2026, going by the gold-edged print).
       { source: "/products/real-madrid-2002-03-home-kids-kit-roberto-carlos-3", destination: "/products/real-madrid-2004-05-home-kids-kit-roberto-carlos-3", permanent: true },
       { source: "/products/real-madrid-2003-04-home-kids-kit-roberto-carlos-3", destination: "/products/real-madrid-2004-05-home-kids-kit-roberto-carlos-3", permanent: true },
+      // Zidane 5 home shirt was listed as 2003-04; the polo collar is the 2002-03 shirt (user, 24 December 2026).
+      { source: "/products/real-madrid-2003-04-home-shirt-zidane-5", destination: "/products/real-madrid-2002-03-home-shirt-zidane-5", permanent: true },
       // Liverpool home shirt was listed as 2006-07; it was worn 2006-08 (user, 8 December 2026).
       { source: "/products/liverpool-2006-07-home-shirt", destination: "/products/liverpool-2006-08-home-shirt", permanent: true },
       // The Milan "1992-93" home listing showed the 1993-94 shirt.
