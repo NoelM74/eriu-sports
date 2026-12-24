@@ -19672,5 +19672,95 @@
       "XL",
       "2XL"
     ]
+  },
+  {
+    "id": "900000232",
+    "title": "Aston Villa 1996-97 Away Shirt",
+    "slug": "aston-villa-1996-97-away-shirt",
+    "description": "Villa's white away shirt from 1996-97, with 'The Villa' and the club lion woven faintly through the fabric. The polo collar and cuffs are claret with a sky blue edge. AST Computer is across the chest in black, with the claret crest on the left.\n\nVilla finished fifth in the Premier League under Brian Little. Dwight Yorke was top scorer with 20 goals, 17 of them in the league. Sizes S to 2XL; the size guide has measurements.",
+    "price": 27.95,
+    "images": [
+      "/images/premier-league-classics/aston-villa-1996-97-away-shirt-front.webp",
+      "/images/premier-league-classics/aston-villa-1996-97-away-shirt-back.webp",
+      "/images/premier-league-classics/aston-villa-1996-97-away-shirt-detail.webp"
+    ],
+    "collection": "Premier League Classics",
+    "currency": "EUR",
+    "details": {
+      "team": "Aston Villa",
+      "season": "1996-97",
+      "kit": "Away",
+      "sponsor": "AST Computer",
+      "colours": "White / Claret / Sky blue",
+      "fit": "Regular fit, true to size",
+      "condition": "New"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
+  },
+  {
+    "id": "900000233",
+    "title": "Aston Villa 1997-98 Away Shirt",
+    "slug": "aston-villa-1997-98-away-shirt",
+    "description": "Villa's away shirt from 1997-98, sky blue on top and white below, with a claret band across the middle. The white polo collar and the cuffs have claret trim. AST Computer is across the chest in white, with the claret crest on the left.\n\nVilla were 15th when Brian Little resigned in February. John Gregory took over and they climbed to seventh. They also reached the UEFA Cup quarter-final, where Atlético Madrid put them out. Sizes S to 2XL; the size guide has measurements.",
+    "price": 27.95,
+    "images": [
+      "/images/premier-league-classics/aston-villa-1997-98-away-shirt-front.webp",
+      "/images/premier-league-classics/aston-villa-1997-98-away-shirt-back.webp",
+      "/images/premier-league-classics/aston-villa-1997-98-away-shirt-detail.webp"
+    ],
+    "collection": "Premier League Classics",
+    "currency": "EUR",
+    "details": {
+      "team": "Aston Villa",
+      "season": "1997-98",
+      "kit": "Away",
+      "sponsor": "AST Computer",
+      "colours": "Sky blue / White / Claret",
+      "fit": "Regular fit, true to size",
+      "condition": "New"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
+  },
+  {
+    "id": "900000234",
+    "title": "Aston Villa 1985-87 Home Shirt",
+    "slug": "aston-villa-1985-87-home-shirt",
+    "description": "Villa's home shirt from 1985 to 1987, in claret with two sky blue bands across the chest and down the sleeves. The V-neck and cuffs are white, trimmed in claret and sky blue. Mita is across the chest in white. There's no crest on this one, just AVFC stitched in gold.\n\nVilla wore it for two hard seasons. They reached the League Cup semi-final in 1985-86, then went down in 1987, five years after winning the European Cup. Sizes S to 2XL; the size guide has measurements.",
+    "price": 27.95,
+    "images": [
+      "/images/premier-league-classics/aston-villa-1985-87-home-shirt-front.webp",
+      "/images/premier-league-classics/aston-villa-1985-87-home-shirt-back.webp",
+      "/images/premier-league-classics/aston-villa-1985-87-home-shirt-detail.webp"
+    ],
+    "collection": "Premier League Classics",
+    "currency": "EUR",
+    "details": {
+      "team": "Aston Villa",
+      "season": "1985-87",
+      "kit": "Home",
+      "sponsor": "Mita",
+      "colours": "Claret / Sky blue / White",
+      "fit": "Regular fit, true to size",
+      "condition": "New"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
   }
 ]
