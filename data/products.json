@@ -19795,5 +19795,69 @@
       "XL",
       "2XL"
     ]
+  },
+  {
+    "id": "900000236",
+    "title": "Holland Euro 88 Home Kids Kit",
+    "slug": "holland-euro-88-home-kids-kit",
+    "description": "Holland's Euro 88 home kit in kids sizes. The orange shirt has a geometric pattern front and back, a V-neck in orange and white, and orange and white stripes along the shoulders. The lion crest is on the chest in black with KNVB under it. The white shorts have orange stripes down the sides.\n\nThe Dutch wore this shirt at one tournament and won it. They beat the Soviet Union 2-0 in the final in Munich on 25 June 1988, with goals from Ruud Gullit and Marco van Basten. Shirt and shorts; socks aren't included.",
+    "price": 30,
+    "images": [
+      "/images/kids-kits/holland-euro-88-home-kids-kit-front.webp",
+      "/images/kids-kits/holland-euro-88-home-kids-kit-back.webp",
+      "/images/kids-kits/holland-euro-88-home-kids-kit-crest.webp",
+      "/images/kids-kits/holland-euro-88-home-kids-kit-sleeve.webp"
+    ],
+    "collection": "Kids Football Kits",
+    "currency": "EUR",
+    "details": {
+      "team": "Netherlands",
+      "season": "1988",
+      "kit": "Home",
+      "colours": "Orange / White",
+      "fit": "Kids sizes, ages 2 to 13. Go by height rather than age",
+      "condition": "New"
+    },
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
+  },
+  {
+    "id": "900000237",
+    "title": "Holland Euro 88 Home Kids Kit – Gullit 10",
+    "slug": "holland-euro-88-home-kids-kit-gullit-10",
+    "description": "Holland's Euro 88 home kit in kids sizes, printed GULLIT 10 on the back in black. The orange shirt has a geometric pattern, a V-neck in orange and white, and a black 10 on the front below the lion crest. The white shorts have orange stripes down the sides and a black 10 on the leg.\n\nRuud Gullit wore 10 and captained the Dutch that summer. He headed the first goal in the final, a 2-0 win over the Soviet Union in Munich. Players' names weren't on the shirts at Euro 88, so the name is a fan-style touch. Shirt and shorts; socks aren't included.",
+    "price": 35,
+    "images": [
+      "/images/kids-kits/holland-euro-88-home-kids-kit-gullit-10-back.webp",
+      "/images/kids-kits/holland-euro-88-home-kids-kit-gullit-10-front.webp"
+    ],
+    "collection": "Kids Football Kits",
+    "currency": "EUR",
+    "details": {
+      "team": "Netherlands",
+      "season": "1988",
+      "kit": "Home",
+      "colours": "Orange / White",
+      "fit": "Kids sizes, ages 2 to 13. Go by height rather than age",
+      "condition": "New",
+      "print": "Gullit 10",
+      "player": "Ruud Gullit"
+    },
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
   }
 ]

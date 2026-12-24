@@ -32,6 +32,7 @@ const ALIASES: Record<string, string> = {
   spurs: 'tottenham', gunners: 'arsenal', reds: 'liverpool', hammers: 'west-ham', bohs: 'bohemians',
   roi: 'republic-ireland', eire: 'republic-ireland', irish: 'ireland', barca: 'barcelona', juve: 'juventus',
   r9: 'nazario', cr7: 'cristiano',
+  holland: 'netherlands', dutch: 'netherlands',
   soccer: 'football', gaelic: 'gaa', hurling: 'gaa', camogie: 'gaa',
   vintage: 'retro', classic: 'retro', classics: 'retro',
   keeper: 'goalkeeper', goalie: 'goalkeeper', gk: 'goalkeeper',
