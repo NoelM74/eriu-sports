@@ -5,6 +5,8 @@
 export const PLAYER_BIOS: Record<string, string> = {
   'paul-mcgrath':
     "Ireland centre-back who went from St Patrick's Athletic to Manchester United in 1982, then to Aston Villa in 1989. He won 83 caps and was PFA Players' Player of the Year for 1992-93.",
+  'ray-houghton':
+    "Glasgow-born Ireland midfielder who scored the winner against England at Euro 88 and against Italy at USA 94. He won 73 caps.",
   'bryan-robson':
     "Captain Marvel. Manchester United's longest-serving captain, who won three FA Cups with the club.",
   'ronaldo-nazario':

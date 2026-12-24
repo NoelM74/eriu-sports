@@ -413,7 +413,7 @@ export const POSTS: BlogPost[] = [
       {
         heading: "Giants Stadium, 18 June 1994",
         paragraphs: [
-          "Ireland's first game was against Italy at Giants Stadium. After 11 minutes Ray Houghton took a ball on the edge of the box and chipped it over Gianluigi Pagliuca. It stayed 1-0.",
+          "Ireland's first game was against Italy at Giants Stadium. After 11 minutes Ray Houghton took a ball on the edge of the box and chipped it over Gianluca Pagliuca. It stayed 1-0.",
           "It was Ireland's first win in a World Cup finals match.",
         ],
       },
@@ -443,6 +443,8 @@ export const POSTS: BlogPost[] = [
     ],
     products: [
       "ireland-1994-world-cup-home",
+      "ireland-1994-world-cup-home-houghton-8",
+      "ireland-1994-world-cup-away-houghton-8",
       "ireland-1994-world-cup-home-keane-6",
       "ireland-1994-world-cup-home-mcgrath-5",
       "ireland-1994-world-cup-away-mcgrath-5",

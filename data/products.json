@@ -19607,5 +19607,68 @@
       "XL",
       "2XL"
     ]
+  },
+  {
+    "id": "900000229",
+    "title": "Ireland USA 94 World Cup Home Jersey – Houghton 8",
+    "slug": "ireland-1994-world-cup-home-houghton-8",
+    "description": "Ireland's green home jersey from USA 94, with HOUGHTON 8 on the back in white. It has a tonal pattern all over, a dark green graphic across the front with FAI lettering and a shamrock, and a green, white and orange collar. There's no sponsor on the front.\n\nRay Houghton wore 8 at that World Cup. Eleven minutes into the opening game at Giants Stadium he chipped Gianluca Pagliuca from the edge of the box, and Ireland beat Italy 1-0. Sizes S to 2XL; the size guide has measurements.",
+    "price": 35,
+    "images": [
+      "/images/ireland-classics/ireland-1994-world-cup-home-houghton-8-back.webp",
+      "/images/ireland-classics/692734038-1.webp",
+      "/images/ireland-classics/692734038-4.webp"
+    ],
+    "collection": "Irish Classics",
+    "currency": "EUR",
+    "details": {
+      "team": "Republic of Ireland",
+      "season": "1994",
+      "kit": "Home",
+      "colours": "Green / White / Orange",
+      "condition": "New",
+      "print": "Houghton 8",
+      "player": "Ray Houghton"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
+  },
+  {
+    "id": "900000230",
+    "title": "Ireland USA 94 World Cup Away Jersey – Houghton 8",
+    "slug": "ireland-1994-world-cup-away-houghton-8",
+    "description": "Ireland's white away jersey from USA 94, with HOUGHTON 8 on the back in green. Three green bands run down the front, each edged in orange and breaking up into a speckled pattern. Opel is across the front in orange, with the FAI crest on the chest and a tricolour on each sleeve.\n\nRay Houghton wore 8 at that World Cup and started all four of Ireland's games. His goal beat Italy in the first of them, six years after his header beat England at Euro 88. Sizes S to 2XL; the size guide has measurements.",
+    "price": 35,
+    "images": [
+      "/images/ireland-classics/ireland-1994-world-cup-away-houghton-8-back.webp",
+      "/images/ireland-classics/692696303-1.webp",
+      "/images/ireland-classics/692696303-5.webp",
+      "/images/ireland-classics/692696303-6.webp",
+      "/images/ireland-classics/ireland-1994-world-cup-away-flat-front.webp"
+    ],
+    "collection": "Irish Classics",
+    "currency": "EUR",
+    "details": {
+      "team": "Republic of Ireland",
+      "season": "1994",
+      "kit": "Away",
+      "sponsor": "Opel",
+      "colours": "White / Green / Orange",
+      "condition": "New",
+      "print": "Houghton 8",
+      "player": "Ray Houghton"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
   }
 ]
