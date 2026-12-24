@@ -19543,5 +19543,69 @@
       "XL",
       "2XL"
     ]
+  },
+  {
+    "id": "900000227",
+    "title": "Ireland 1992-94 Home Jersey – McGrath 5",
+    "slug": "ireland-1992-94-home-jersey-mcgrath-5",
+    "description": "Ireland's green home jersey from 1992-94, with a white 5 on the back, McGRATH underneath it and a small 5 on the front. It has a tonal stripe, bold white bars over the right shoulder and a green collar with white and orange trim. Opel's logo and name run across the chest, with the FAI crest beside them.\n\nPaul McGrath scored twice in the qualifying campaign for USA 94, against Albania at Lansdowne Road and Latvia in Riga. This is a fan-style print, using the 5 he wore at the World Cup itself. Sizes S to 2XL; the size guide has measurements.",
+    "price": 35,
+    "images": [
+      "/images/ireland-classics/ireland-1992-94-home-jersey-mcgrath-5-back.webp",
+      "/images/ireland-classics/ireland-1992-94-home-jersey-mcgrath-5-front.webp",
+      "/images/ireland-classics/677983042-4.webp",
+      "/images/ireland-classics/677983042-5.webp"
+    ],
+    "collection": "Irish Classics",
+    "currency": "EUR",
+    "details": {
+      "team": "Republic of Ireland",
+      "season": "1992-94",
+      "kit": "Home",
+      "sponsor": "Opel",
+      "colours": "Green / White",
+      "condition": "New",
+      "print": "McGrath 5",
+      "player": "Paul McGrath"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
+  },
+  {
+    "id": "900000228",
+    "title": "Ireland USA 94 World Cup Away Jersey – Keane 6",
+    "slug": "ireland-1994-world-cup-away-keane-6",
+    "description": "Ireland's white away jersey from USA 94, with KEANE 6 on the back in green. Three green bands run down the front, each edged in orange and breaking up into a speckled pattern. Opel is across the front in orange, with the FAI crest on the chest and a tricolour on each sleeve.\n\nRoy Keane wore 6 at that World Cup, aged 22. He started all four of Ireland's games and was named their best player of the tournament. Sizes S to 2XL; the size guide has measurements.",
+    "price": 35,
+    "images": [
+      "/images/ireland-classics/ireland-1994-world-cup-away-keane-6-back.webp",
+      "/images/ireland-classics/ireland-1994-world-cup-away-keane-6-front.webp",
+      "/images/ireland-classics/692696303-5.webp",
+      "/images/ireland-classics/692696303-6.webp"
+    ],
+    "collection": "Irish Classics",
+    "currency": "EUR",
+    "details": {
+      "team": "Republic of Ireland",
+      "season": "1994",
+      "kit": "Away",
+      "sponsor": "Opel",
+      "colours": "White / Green / Orange",
+      "condition": "New",
+      "print": "Keane 6",
+      "player": "Roy Keane"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
   }
 ]
