@@ -111,7 +111,7 @@ export const POSTS: BlogPost[] = [
         paragraphs: [
           "We have Villa's 1990-92 home with McGrath 5 on the back, €35. It's a fan-style print, as names weren't printed on league shirts then.",
           "His Italia 90 jerseys are here too, home and away, with the 7 he wore that summer. They're €35 each.",
-          "United's 1985-86 home comes with his 5 on the back, €35, or plain at €25. Sizes run S to 2XL.",
+          "United's 1985-86 home and away come with his 5 on the back, €35, or plain at €25. Sizes run S to 2XL.",
         ],
       },
     ],
@@ -130,6 +130,7 @@ export const POSTS: BlogPost[] = [
       "ireland-1994-world-cup-home",
       "ireland-1994-world-cup-away",
       "manchester-united-1985-86-home-shirt-mcgrath-5",
+      "manchester-united-1985-86-away-shirt-mcgrath-5",
       "manchester-united-1985-86-home-shirt",
     ],
     cta: { label: "Shop the Villa McGrath shirt", href: "/products/aston-villa-1990-92-home-shirt-mcgrath-5" },

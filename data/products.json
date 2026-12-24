@@ -19381,5 +19381,71 @@
       "XL",
       "2XL"
     ]
+  },
+  {
+    "id": "900000222",
+    "title": "Manchester United 1985-86 Away Shirt – McGrath 5",
+    "slug": "manchester-united-1985-86-away-shirt-mcgrath-5",
+    "description": "United's blue away shirt from the 1985-86 season, with a white 5 on the back. White panels run over the shoulders, edged in red, and the V-neck and cuffs are trimmed in red, white and black. SHARP is across the chest in white, with the embroidered crest above it.\n\nThe 5 is for Paul McGrath, the number he wore when United won the 1985 FA Cup final. He played 40 league games in 1985-86, when Ron Atkinson's side won their first 10. There's no name on the back, as league shirts didn't carry them then. Sizes S to 2XL; the size guide has measurements.",
+    "price": 35,
+    "images": [
+      "/images/premier-league-classics/manchester-united-1985-86-away-shirt-mcgrath-5-back.webp",
+      "/images/premier-league-classics/manchester-united-1985-86-away-shirt-front.webp",
+      "/images/premier-league-classics/manchester-united-1985-86-away-shirt-detail.webp",
+      "/images/premier-league-classics/manchester-united-1985-86-away-shirt-crest.webp"
+    ],
+    "collection": "Premier League Classics",
+    "currency": "EUR",
+    "details": {
+      "team": "Manchester United",
+      "season": "1985-86",
+      "kit": "Away",
+      "colours": "Blue / White / Red",
+      "fit": "Regular fit, true to size",
+      "condition": "New",
+      "sponsor": "Sharp",
+      "print": "5",
+      "player": "Paul McGrath"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
+  },
+  {
+    "id": "900000223",
+    "title": "Manchester United 1985-86 Away Shirt – Robson 7",
+    "slug": "manchester-united-1985-86-away-shirt-robson-7",
+    "description": "United's blue away shirt from the 1985-86 season, with a white 7 on the back. White panels run over the shoulders, edged in red, and the V-neck and cuffs are trimmed in red, white and black. SHARP is across the chest in white, with the embroidered crest above it.\n\nThe 7 is for Bryan Robson, known as Captain Marvel, the number he wore as captain when United won the 1985 FA Cup final. In 1985-86 Ron Atkinson's side won their first 10 league games, before finishing fourth. There's no name on the back, as league shirts didn't carry them then. Sizes S to 2XL; the size guide has measurements.",
+    "price": 35,
+    "images": [
+      "/images/premier-league-classics/manchester-united-1985-86-away-shirt-robson-7-back.webp",
+      "/images/premier-league-classics/manchester-united-1985-86-away-shirt-front.webp",
+      "/images/premier-league-classics/manchester-united-1985-86-away-shirt-detail.webp",
+      "/images/premier-league-classics/manchester-united-1985-86-away-shirt-crest.webp"
+    ],
+    "collection": "Premier League Classics",
+    "currency": "EUR",
+    "details": {
+      "team": "Manchester United",
+      "season": "1985-86",
+      "kit": "Away",
+      "colours": "Blue / White / Red",
+      "fit": "Regular fit, true to size",
+      "condition": "New",
+      "sponsor": "Sharp",
+      "print": "7",
+      "player": "Bryan Robson"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
   }
 ]

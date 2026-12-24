@@ -3,6 +3,10 @@
  * Keep each to one or two sentences of well-known facts.
  */
 export const PLAYER_BIOS: Record<string, string> = {
+  'paul-mcgrath':
+    "Ireland centre-back who went from St Patrick's Athletic to Manchester United in 1982, then to Aston Villa in 1989. He won 83 caps and was PFA Players' Player of the Year for 1992-93.",
+  'bryan-robson':
+    "Captain Marvel. Manchester United's longest-serving captain, who won three FA Cups with the club.",
   'ronaldo-nazario':
     'R9. Two-time World Cup winner with Brazil and three-time FIFA World Player of the Year, who starred for PSV, Barcelona, Inter, Real Madrid and AC Milan.',
   'roberto-baggio':
