@@ -19642,5 +19642,35 @@
       "XL",
       "2XL"
     ]
+  },
+  {
+    "id": "900000231",
+    "title": "Aston Villa 1999-00 Home Shirt",
+    "slug": "aston-villa-1999-00-home-shirt",
+    "description": "Villa's home shirt from the 1999-00 season, in broad claret and sky blue stripes. The V-neck and cuffs are sky blue, edged in claret. LDV Vans is across the chest in red, white and blue, with the shield crest and its gold lion above it.\n\nJohn Gregory's side finished sixth in the Premier League that season. They also reached the FA Cup final at Wembley, Villa's first since 1957, and lost 1-0 to Chelsea. Dion Dublin was top scorer with 16 goals. Sizes S to 2XL; the size guide has measurements.",
+    "price": 27.95,
+    "images": [
+      "/images/premier-league-classics/aston-villa-1999-00-home-shirt-front.webp",
+      "/images/premier-league-classics/aston-villa-1999-00-home-shirt-back.webp",
+      "/images/premier-league-classics/aston-villa-1999-00-home-shirt-detail.webp"
+    ],
+    "collection": "Premier League Classics",
+    "currency": "EUR",
+    "details": {
+      "team": "Aston Villa",
+      "season": "1999-00",
+      "kit": "Home",
+      "sponsor": "LDV Vans",
+      "colours": "Claret / Sky blue",
+      "fit": "Regular fit, true to size",
+      "condition": "New"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
   }
 ]
