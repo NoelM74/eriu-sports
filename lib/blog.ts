@@ -50,6 +50,86 @@ export interface BlogPost {
 
 export const POSTS: BlogPost[] = [
   {
+    slug: "paul-mcgrath-aston-villa-shirt",
+    title: "Paul McGrath at Aston Villa: The Years They Called Him God",
+    seoTitle: "Paul McGrath at Aston Villa: Shirts, Cups and 'God'",
+    description:
+      "From St Patrick's Athletic to Villa Park. Paul McGrath's Aston Villa years: bad knees, the 1993 Players' Player award, two League Cups and the Irish shirts he wore.",
+    category: "Irish Classics",
+    datePublished: "2026-12-24",
+    heroImage: "/images/blog/cover-paul-mcgrath-aston-villa-shirt.webp",
+    heroAlt: "Ireland USA 94 home jersey on a claret background with the years 1989 to 1996",
+    heroFit: "cover",
+    intro:
+      "Wembley, March 1994. Aston Villa beat Manchester United 3-1 in the League Cup final, and at the back was a 34-year-old Irishman United had let go five years before. His knees were in bits. Villa fans already had a name for him. God.",
+    sections: [
+      {
+        heading: "Inchicore first",
+        paragraphs: [
+          "Paul McGrath grew up in care in Dublin. He played for Pearse Rovers and Dalkey United, then signed for St Patrick's Athletic in 1981.",
+          "One season was enough. The other players in the League of Ireland voted him their player of the year, and Manchester United took him in April 1982.",
+        ],
+      },
+      {
+        heading: "Seven years at United",
+        paragraphs: [
+          "He won the 1985 FA Cup with United, beating Everton 1-0, and was man of the match.",
+          "Injuries followed, and his relationship with Alex Ferguson broke down. In August 1989 he was sold to Aston Villa for £400,000. He was 29.",
+        ],
+      },
+      {
+        heading: "Villa Park",
+        paragraphs: [
+          "Villa had only just avoided relegation the season before. In McGrath's first year they finished second to Liverpool.",
+          "He had eight knee operations over his career. He kept playing anyway, and was known for how well he read a game.",
+        ],
+      },
+      {
+        heading: "1992-93",
+        paragraphs: [
+          "In the first Premier League season Villa led with six games left. Manchester United passed them and won the title by ten points.",
+          "McGrath played all 42 league games. His fellow professionals voted him PFA Players' Player of the Year, an award very few defenders have won.",
+        ],
+      },
+      {
+        heading: "Two League Cups",
+        paragraphs: [
+          "The 1994 final was his first trophy with Villa. Dean Saunders scored twice and Dalian Atkinson once, and it stopped United winning all three domestic trophies.",
+          "He won it again in 1996, when Villa beat Leeds 3-0. He left for Derby that October, after 323 games for the club.",
+        ],
+      },
+      {
+        heading: "In green",
+        paragraphs: [
+          "For Ireland he won 83 caps and became the team's first black captain. He played at Euro 88, Italia 90 and USA 94.",
+          "Against Italy at USA 94 he had a shoulder injury. He played on, and at one point blocked a Roberto Baggio shot with his face. Ireland won 1-0.",
+          "He has written openly about the harder side of his life in his book, Back from the Brink.",
+        ],
+      },
+      {
+        heading: "The shirts",
+        paragraphs: [
+          "We don't stock a McGrath-era Villa shirt at the moment. We do have jerseys from his Ireland tournaments, and United's 1985-86 home.",
+          "They're plain replicas with no name on the back. Sizes run S to 2XL, and the size guide has measurements.",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "When did Paul McGrath play for Aston Villa?", a: "From August 1989 to October 1996. He played 323 games for the club." },
+      { q: "Why did Villa fans call Paul McGrath God?", a: "It was their nickname for him as a defender, and they sang 'Paul McGrath, my Lord' to the tune of Kumbaya." },
+      { q: "What did Paul McGrath win with Aston Villa?", a: "The League Cup in 1994 and 1996. He was also PFA Players' Player of the Year for 1992-93." },
+      { q: "Who did Paul McGrath play for in Ireland?", a: "St Patrick's Athletic, in 1981-82, before he joined Manchester United." },
+    ],
+    products: [
+      "ireland-euro-88-home-jersey",
+      "ireland-1990-italia-90-world",
+      "ireland-1994-world-cup-home",
+      "ireland-1994-world-cup-away",
+      "manchester-united-1985-86-home-shirt",
+    ],
+    cta: { label: "Shop retro Irish shirts", href: "/collections/ireland-classics" },
+  },
+  {
     slug: "beer-sponsors-football-shirts",
     title: "Beer on the Front: The Lager and Cider Shirts of the 90s",
     seoTitle: "Beer Sponsor Football Shirts: Carlsberg, Holsten, Brown Ale",
