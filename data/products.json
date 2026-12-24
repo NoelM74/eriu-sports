@@ -19762,5 +19762,38 @@
       "XL",
       "2XL"
     ]
+  },
+  {
+    "id": "900000235",
+    "title": "Aston Villa 1993-95 Home Shirt – McGrath 5",
+    "slug": "aston-villa-1993-95-home-shirt-mcgrath-5",
+    "description": "Villa's home shirt from 1993 to 1995, printed McGrath 5 on the back in white. It's claret with thin sky blue stripes down the body and sleeves, a blue polo collar and a button neck. Müller is across the chest in white on a red panel, with the lion crest on the left.\n\nSquad numbers came into the Premier League in 1993-94, and Paul McGrath's was 5. That season Villa beat Manchester United 3-1 in the League Cup final at Wembley, his first trophy with the club. Sizes S to 2XL; the size guide has measurements.",
+    "price": 35,
+    "images": [
+      "/images/premier-league-classics/aston-villa-1993-95-home-shirt-mcgrath-5-back.webp",
+      "/images/premier-league-classics/aston-villa-1993-95-home-shirt-mcgrath-5-front.webp",
+      "/images/premier-league-classics/aston-villa-1993-95-home-shirt-mcgrath-5-detail.webp",
+      "/images/premier-league-classics/aston-villa-1993-95-home-shirt-mcgrath-5-crest.webp"
+    ],
+    "collection": "Premier League Classics",
+    "currency": "EUR",
+    "details": {
+      "team": "Aston Villa",
+      "season": "1993-95",
+      "kit": "Home",
+      "sponsor": "Müller",
+      "colours": "Claret / Sky blue",
+      "fit": "Regular fit, true to size",
+      "condition": "New",
+      "print": "McGrath 5",
+      "player": "Paul McGrath"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
   }
 ]

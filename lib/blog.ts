@@ -110,6 +110,7 @@ export const POSTS: BlogPost[] = [
         heading: "The shirts",
         paragraphs: [
           "We have Villa's 1990-92 home with McGrath 5 on the back, €35. It's a fan-style print, as names weren't printed on league shirts then.",
+          "The 1993-95 home is here too, also €35. He wore 5 in both of those seasons, and the 1994 League Cup win came in the first.",
           "His Italia 90 jerseys are here too, home and away, with the 7 he wore that summer. So are his USA 94 jerseys, home and away, with the 5, and the 1992-94 home. They're €35 each.",
           "United's 1985-86 home and away come with his 5 on the back, €35, or plain at €27.95. Sizes run S to 2XL.",
         ],
@@ -123,6 +124,7 @@ export const POSTS: BlogPost[] = [
     ],
     products: [
       "aston-villa-1990-92-home-shirt-mcgrath-5",
+      "aston-villa-1993-95-home-shirt-mcgrath-5",
       "ireland-italia-90-home-jersey-mcgrath-7",
       "ireland-italia-90-away-jersey-mcgrath-7",
       "ireland-euro-88-home-jersey",
