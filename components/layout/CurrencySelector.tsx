@@ -32,7 +32,8 @@ export default function CurrencySelector() {
         <div ref={ref} className="relative">
             <button
                 onClick={() => setIsOpen(!isOpen)}
-                className="flex items-center gap-1 text-sm text-[#0F2131] hover:text-[#1C7C83] transition-colors"
+                type="button"
+                className="h-11 px-2 flex items-center gap-1 text-sm text-[#0F2131] hover:text-[#1C7C83] transition-colors"
                 aria-label="Select currency"
                 aria-expanded={isOpen}
             >

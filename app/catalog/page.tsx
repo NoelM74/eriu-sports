@@ -1,7 +1,8 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
-import { getProductsByCategory, getClubs, searchProducts, toCard } from '@/lib/products';
+import { getProductsByCategory, getClubs, toCard } from '@/lib/products';
 import { CATEGORIES, COLLECTIONS, type CategoryKey } from '@/lib/collections';
+import { searchShop } from '@/lib/search';
 import ShuffledGrid from '@/components/catalog/ShuffledGrid';
 import { OG_IMAGES } from '@/lib/seo';
 import CatalogFilters from '@/components/catalog/CatalogFilters';
@@ -46,7 +47,10 @@ export default async function CatalogPage({ searchParams }: { searchParams: Sear
   const club = clubs.find((c) => c.slug === sp.club);
   const query = (sp.q ?? '').slice(0, 80);
   const inCategory = getProductsByCategory(key);
-  const products = searchProducts(query, club ? inCategory.filter((p) => p.club?.slug === club.slug) : inCategory);
+  const { products, corrected, closest } = searchShop(
+    query,
+    club ? inCategory.filter((p) => p.club?.slug === club.slug) : inCategory
+  );
   const collections = COLLECTIONS.filter((c) => key === 'all' || c.category === key);
 
   const tabs: { key: CategoryKey | 'all'; label: string; href: string }[] = [
@@ -57,26 +61,28 @@ export default async function CatalogPage({ searchParams }: { searchParams: Sear
   return (
     <div className="bg-white min-h-screen">
       <section className="bg-[#0F2131] text-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16">
-          <h1 className="text-4xl md:text-5xl font-extrabold uppercase tracking-tight">
-            {cat ? cat.h1 : 'Shop All'}
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 md:py-9">
+          <h1 className="text-[1.7rem] md:text-5xl leading-none font-extrabold uppercase tracking-tight">
+            {query ? 'Search' : cat ? cat.h1 : 'Shop All'}
           </h1>
-          <p className="mt-4 text-base md:text-lg text-white/80 max-w-2xl">
-            {cat
-              ? cat.description
-              : `Retro football shirts, GAA jerseys, training vests and AFL jerseys. Worldwide delivery, free over €49.`}
-          </p>
+          {!query && (
+            <p className="mt-2 md:mt-3 text-sm md:text-lg text-white/80 max-w-2xl">
+              {cat
+                ? cat.description
+                : `Retro football shirts, GAA jerseys, training vests and AFL jerseys. Worldwide delivery, free over €49.`}
+            </p>
+          )}
         </div>
       </section>
 
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8">
-        <nav aria-label="Categories" className="flex flex-wrap gap-2">
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-5 md:pt-8">
+        <nav aria-label="Categories" className="flex gap-2 -mx-4 px-4 overflow-x-auto sm:mx-0 sm:px-0 sm:flex-wrap">
           {tabs.map((t) => (
             <Link
               key={t.key}
               href={t.href}
               aria-current={t.key === key ? 'page' : undefined}
-              className={`px-4 py-2.5 text-sm font-semibold uppercase tracking-wider border transition-colors ${
+              className={`shrink-0 whitespace-nowrap px-4 py-2.5 text-sm font-semibold uppercase tracking-wider border transition-colors ${
                 t.key === key
                   ? 'bg-[#1A533E] border-[#1A533E] text-white'
                   : 'bg-white border-gray-200 text-[#0F2131] hover:border-[#1A533E]'
@@ -86,26 +92,28 @@ export default async function CatalogPage({ searchParams }: { searchParams: Sear
             </Link>
           ))}
         </nav>
-        <div className="mt-6 scroll-mt-28" id="search-panel">
-          <CatalogFilters category={key} clubs={clubs} club={club?.slug ?? ''} query={query} />
+        <div className="mt-4 scroll-mt-28" id="search-panel">
+          <CatalogFilters key={query} category={key} clubs={clubs} club={club?.slug ?? ''} query={query} />
         </div>
-        <ul className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm">
-          {collections.map((c) => (
-            <li key={c.slug}>
-              <Link href={`/collections/${c.slug}`} className="text-[#1C7C83] hover:text-[#1A533E] underline-offset-4 hover:underline">
-                {c.h1} →
-              </Link>
-            </li>
-          ))}
-        </ul>
+        {!query && (
+          <ul className="mt-3 flex gap-x-5 text-sm -mx-4 px-4 overflow-x-auto sm:mx-0 sm:px-0 sm:flex-wrap">
+            {collections.map((c) => (
+              <li key={c.slug} className="shrink-0">
+                <Link href={`/collections/${c.slug}`} className="inline-block py-1.5 text-[#1C7C83] hover:text-[#1A533E] underline-offset-4 hover:underline">
+                  {c.h1} →
+                </Link>
+              </li>
+            ))}
+          </ul>
+        )}
       </section>
 
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
-        <div className="flex flex-wrap items-baseline justify-between gap-2 mb-6">
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4 pb-10 md:pt-6">
+        <div className="flex flex-wrap items-baseline justify-between gap-2 mb-4">
           <p className="text-sm text-gray-500" aria-live="polite">
             {products.length} {products.length === 1 ? 'item' : 'items'}
             {club && <> from <strong className="text-[#0F2131]">{club.name}</strong></>}
-            {query && <> matching <strong className="text-[#0F2131]">&ldquo;{query}&rdquo;</strong></>}
+            {query && !closest && <> matching <strong className="text-[#0F2131]">&ldquo;{corrected ?? query}&rdquo;</strong></>}
           </p>
           {club && (
             <Link href={`/clubs/${club.slug}`} className="text-sm text-[#1C7C83] hover:underline underline-offset-4">
@@ -113,6 +121,16 @@ export default async function CatalogPage({ searchParams }: { searchParams: Sear
             </Link>
           )}
         </div>
+        {corrected && products.length > 0 && !closest && (
+          <p className="mb-4 text-sm text-gray-700">
+            We couldn&apos;t find &ldquo;{query}&rdquo;, so these are for <strong>&ldquo;{corrected}&rdquo;</strong>.
+          </p>
+        )}
+        {closest && (
+          <p className="mb-4 text-sm text-gray-700">
+            Nothing matches all of <strong>&ldquo;{query}&rdquo;</strong>. These are the closest we have.
+          </p>
+        )}
         {products.length === 0 && (
           <div className="border border-dashed border-gray-300 p-8 text-center text-gray-600">
             <p>No shirts match that search yet.</p>
@@ -120,6 +138,17 @@ export default async function CatalogPage({ searchParams }: { searchParams: Sear
               Try a club name or season, or{' '}
               <Link href="/contact" className="text-[#1C7C83] underline underline-offset-4">ask us to find one</Link>.
             </p>
+            {clubs.length > 0 && (
+              <ul className="mt-5 flex flex-wrap justify-center gap-2">
+                {clubs.slice(0, 6).map((c) => (
+                  <li key={c.slug}>
+                    <Link href={`/clubs/${c.slug}`} className="inline-block border border-gray-200 px-4 py-2.5 text-sm font-medium text-[#0F2131] hover:border-[#1A533E]">
+                      {c.name}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            )}
           </div>
         )}
         <ShuffledGrid key={`${key}-${club?.slug ?? ''}-${query}`} products={products.map(toCard)} priorityCount={4} pageSize={48} />

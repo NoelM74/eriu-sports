@@ -8,6 +8,7 @@ import ClubPicker from '@/components/catalog/ClubPicker';
 import KidsKitsBrowser from '@/components/catalog/KidsKitsBrowser';
 import { COLLECTIONS, getCollectionBySlug, CATEGORIES } from '@/lib/collections';
 import { getProductsByCollectionSlug, groupKidsKits, toCard, type ClubSummary } from '@/lib/products';
+import { inOffer } from '@/lib/offer';
 import { ldJson } from '@/lib/jsonld';
 import { pageTitle } from '@/lib/seo';
 
@@ -49,7 +50,7 @@ export default async function CollectionPage({ params }: Props) {
   const items = getProductsByCollectionSlug(slug);
   const category = CATEGORIES.find((cat) => cat.key === c.category)!;
   const siblings = COLLECTIONS.filter((x) => x.slug !== c.slug);
-  const sizes = [...new Set(items.flatMap((p) => p.sizes))];
+  const hasOffer = items.some((p) => inOffer(p.price));
   const clubMap = new Map<string, ClubSummary>();
   for (const p of items) {
     if (!p.club) continue;
@@ -95,8 +96,8 @@ export default async function CollectionPage({ params }: Props) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: ldJson(jsonLd) }} />
 
       <section className="bg-[#0F2131] text-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-12 md:pb-16">
-          <nav aria-label="Breadcrumb" className="text-xs text-white/60 mb-8">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4 pb-5 md:pt-6 md:pb-8">
+          <nav aria-label="Breadcrumb" className="text-xs text-white/70 mb-3 md:mb-5">
             <ol className="flex flex-wrap items-center gap-2">
               <li><Link href="/" className="hover:text-white">Home</Link></li>
               <li aria-hidden>/</li>
@@ -105,21 +106,20 @@ export default async function CollectionPage({ params }: Props) {
               <li aria-current="page" className="text-white">{c.name}</li>
             </ol>
           </nav>
-          <p className="text-[11px] font-bold uppercase tracking-[0.3em] text-[#1C7C83] mb-3">{c.name}</p>
-          <h1 className="text-4xl md:text-6xl font-extrabold uppercase tracking-tight leading-[0.95] max-w-3xl">
-            {c.h1}
-          </h1>
-          <p className="mt-5 text-base md:text-lg text-white/80 max-w-2xl leading-relaxed">{c.intro}</p>
-          <ul className="mt-7 flex flex-wrap gap-2 text-xs font-semibold uppercase tracking-wider">
-            <li className="border border-white/20 px-3 py-2">From €{c.priceFrom.toFixed(c.priceFrom % 1 ? 2 : 0)}</li>
-            <li className="border border-white/20 px-3 py-2">Worldwide delivery</li>
-            <li className="border border-white/20 px-3 py-2">Free over €49</li>
-            <li className="border border-white/20 px-3 py-2">Sizes {sizes[0]}–{sizes[sizes.length - 1]}</li>
-          </ul>
+          <h1 className="text-[1.7rem] md:text-5xl font-extrabold uppercase tracking-tight leading-none">{c.h1}</h1>
+          <p className="mt-2 md:mt-3 text-sm md:text-lg text-white/80">
+            {c.lead}
+            {hasOffer && (
+              <>
+                {' '}
+                <Link href="/offers/2-for-50" className="font-semibold text-white underline underline-offset-4 whitespace-nowrap">2 for €50</Link>
+              </>
+            )}
+          </p>
         </div>
       </section>
 
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 md:py-14">
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-5 pb-10 md:pt-8 md:pb-14">
         {sections ? (
           <KidsKitsBrowser sections={sections.map((s) => ({ ...s, items: s.items.map(toCard) }))} clubs={clubs} />
         ) : (
@@ -127,13 +127,13 @@ export default async function CollectionPage({ params }: Props) {
             {clubs.length > 1 && (
               <ClubPicker clubs={clubs} label={c.category === 'gaa' ? 'Shop by county' : 'Shop by club'} />
             )}
-            <p className="text-sm text-gray-500 mb-6">{items.length} {items.length === 1 ? 'item' : 'items'}</p>
+            <p className="text-sm text-gray-500 mb-4">{items.length} {items.length === 1 ? 'item' : 'items'}</p>
             <ShuffledGrid products={items.map(toCard)} priorityCount={4} />
           </>
         )}
       </section>
 
-      <AboutSection copy={COLLECTION_ABOUT[c.slug]} />
+      <AboutSection copy={COLLECTION_ABOUT[c.slug]} intro={c.intro} heading={c.h1} />
 
       <section className="border-t border-gray-100 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">

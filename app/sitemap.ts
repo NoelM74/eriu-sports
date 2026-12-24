@@ -17,6 +17,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     page('', 1, 'daily'),
     page('/catalog', 0.8, 'daily'),
     ...COLLECTIONS.map((c) => page(`/collections/${c.slug}`, 0.9, 'weekly')),
+    page('/offers/2-for-50', 0.8, 'weekly'),
     page('/clubs', 0.8, 'weekly'),
     ...getClubs()
       .filter((c) => c.count >= 2)

@@ -32,8 +32,8 @@ export default function ClubPicker({ clubs, label, selected, onSelect }: Props) 
 
   if (onSelect) {
     return (
-      <nav aria-label={label} className="mb-8">
-        <h2 className="text-xs font-bold uppercase tracking-widest text-[#0F2131] mb-3">{label}</h2>
+      <nav aria-label={label} className="mb-4 md:mb-8">
+        <h2 className="text-xs font-bold uppercase tracking-widest text-[#0F2131] mb-3 max-sm:sr-only">{label}</h2>
         <div className="sm:hidden relative">
           <label htmlFor="club-filter" className="sr-only">{label}</label>
           <select
@@ -42,7 +42,7 @@ export default function ClubPicker({ clubs, label, selected, onSelect }: Props) 
             onChange={(e) => onSelect(e.target.value)}
             className="w-full h-12 appearance-none border border-gray-300 bg-white pl-4 pr-10 text-base font-medium text-[#0F2131] focus:outline-none focus:border-[#1A533E]"
           >
-            <option value="">All {noun}</option>
+            <option value="">{label}: all {noun}</option>
             {clubs.map((c) => (
               <option key={c.slug} value={c.slug}>
                 {c.name} ({c.count})
@@ -72,8 +72,8 @@ export default function ClubPicker({ clubs, label, selected, onSelect }: Props) 
   }
 
   return (
-    <nav aria-label={label} className="mb-8">
-      <h2 className="text-xs font-bold uppercase tracking-widest text-[#0F2131] mb-3">{label}</h2>
+    <nav aria-label={label} className="mb-4 md:mb-8">
+      <h2 className="text-xs font-bold uppercase tracking-widest text-[#0F2131] mb-3 max-sm:sr-only">{label}</h2>
 
       <div className="sm:hidden relative">
         <label htmlFor="club-picker" className="sr-only">{label}</label>
@@ -84,7 +84,7 @@ export default function ClubPicker({ clubs, label, selected, onSelect }: Props) 
           className="w-full h-12 appearance-none border border-gray-300 bg-white pl-4 pr-10 text-base font-medium text-[#0F2131] focus:outline-none focus:border-[#1A533E]"
         >
           <option value="" disabled>
-            Choose from {clubs.length} {noun}
+            {label} ({clubs.length} {noun})
           </option>
           {clubs.map((c) => (
             <option key={c.slug} value={c.slug}>

@@ -93,7 +93,7 @@ Read this first. It records how the site is run, how we write everything, and th
 
 ## 5. Naming
 
-- Collections: "Retro Irish Jerseys" (slug `ireland-classics`, name "Irish Classics", includes League of Ireland), Premier League Classics, European & World Classics, Kids Football Kits, GAA Jerseys, GAA Training Vests, AFL Jerseys.
+- Collections: "Retro Ireland Jerseys" (slug `ireland-classics`, includes League of Ireland; one name everywhere since 24 December 2026, was also "Irish Classics" and "Retro Irish Jerseys"), Premier League Classics, European & World Classics, Kids Football Kits, GAA Jerseys, GAA Training Vests, AFL Jerseys.
 - Titles: "Team Season Kit [Kids Kit]" e.g. "Arsenal 2026-27 Home Kids Kit". Named shirts add "– Player Number".
 - Team names in data: "Arsenal FC", "Chelsea FC", "Liverpool FC", "Manchester United", "Barcelona", "Republic of Ireland". Don't change them.
 - Kids kit sections (auto): Premier League, International, European & World Clubs, Retro Classics (anything before 2020; changed from 2015 on 12 November 2026 so the 2016-17 Real Madrid kit sits with the retro kits).
@@ -123,6 +123,9 @@ Read this first. It records how the site is run, how we write everything, and th
 - **Best sellers (user, 22 October 2026)**: Ireland Italia 90 home, Manchester United 1998-99 Treble home, Ireland 1992-94 home.
 - **Search Console (3 months to October 2026)**: Ireland is the core market (116 of ~207 clicks). Strong or close: AFL collection, Euro 88 jersey, GAA 2026 county jerseys (positions 5-12), the Bohemians music shirts post, Ronaldinho. Man United retro searches sit at positions 45-65, so they are not a priority. Filtered `/catalog?category=` views are noindex and out of the sitemap so they don't compete with `/collections`.
 - **About copy**: longer copy under the grid on collection, club and player pages lives in `lib/page-copy.ts` (`COLLECTION_ABOUT`, `CLUB_ABOUT`, `PLAYER_ABOUT`), with links to the blog posts the facts come from.
+- **Search** (`lib/search.ts`, 24 December 2026): jersey, shirt, kit and top mean the same; nicknames, kids and women's words, decades and adult sizes are understood; small typos are corrected (never into another real team: `REAL_NAMES`); no exact match shows the closest shirts. Test new words there after adding clubs.
+- **Page tops** (24 December 2026): collection pages show only a one-line `lead` above the shirts, and the full `intro` sits under the grid, so the first shirt is high up on a phone. Keep it that way.
+- **2 for €50 page**: `/offers/2-for-50` lists everything priced €27.95, linked from the top bar, menu, bag and product pages.
 - **Collections copy** in `lib/collections.ts` (intro, SEO title, description, keywords) should mention new clubs as they are added.
 - **Feed**: Google Merchant Center feed at `/merchant-feed.xml` (one item per size). Counterfeit-policy risk was explained to the user.
 - **Page cache**: `open-next.config.ts` uses the static assets incremental cache with cache interception, and product cards get only card fields (`toCard`). Do not remove them (Error 1102).

@@ -54,16 +54,16 @@ export default function KidsKitsBrowser({ sections, clubs }: Props) {
   return (
     <>
       {clubs.length > 1 && <ClubPicker clubs={clubs} label="Shop by club" selected={club} onSelect={setClub} />}
-      <p className="text-sm text-gray-500 mb-6" aria-live="polite">
+      <p className="text-sm text-gray-500 mb-4" aria-live="polite">
         {total} {total === 1 ? "kit" : "kits"}
       </p>
       {shown.length > 1 && (
-        <nav aria-label="Sections" className="flex flex-wrap gap-2 mb-10">
+        <nav aria-label="Sections" className="flex gap-2 mb-6 md:mb-10 -mx-4 px-4 overflow-x-auto sm:mx-0 sm:px-0 sm:flex-wrap">
           {shown.map((s) => (
             <a
               key={s.id}
               href={`#${s.id}`}
-              className="px-4 py-2.5 text-sm font-semibold uppercase tracking-wider border border-gray-200 text-[#0F2131] hover:border-[#1A533E] hover:text-[#1A533E] transition-colors"
+              className="shrink-0 whitespace-nowrap px-4 py-2.5 text-sm font-semibold uppercase tracking-wider border border-gray-200 text-[#0F2131] hover:border-[#1A533E] hover:text-[#1A533E] transition-colors"
             >
               {s.label} <span className="text-gray-400 font-normal">({s.items.length})</span>
             </a>
@@ -72,7 +72,7 @@ export default function KidsKitsBrowser({ sections, clubs }: Props) {
       )}
       {shown.map((s, i) => (
         <section key={s.id} id={s.id} aria-labelledby={`${s.id}-heading`} className="mb-14 last:mb-0 scroll-mt-28">
-          <h2 id={`${s.id}-heading`} className="text-2xl md:text-3xl font-bold uppercase tracking-tight text-[#0F2131] mb-6">
+          <h2 id={`${s.id}-heading`} className="text-xl md:text-3xl font-bold uppercase tracking-tight text-[#0F2131] mb-4 md:mb-6">
             {s.label}
           </h2>
           <ShuffledGrid key={`${s.id}-${club}`} products={s.items} priorityCount={i === 0 ? 4 : 0} />

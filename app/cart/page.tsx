@@ -160,7 +160,7 @@ export default function CartPage() {
             <p className="mt-6 border border-[#0A7A44]/30 bg-white px-3 py-2 text-sm text-gray-800">
               <strong className="text-[#0A7A44]">2 for {pairPrice}.</strong> Add one more plain football shirt, GAA
               training vest or AFL jersey to get the offer.{" "}
-              <Link href="/catalog" className="text-[#1C7C83] underline underline-offset-4">Keep shopping</Link>
+              <Link href="/offers/2-for-50" className="text-[#1C7C83] underline underline-offset-4">See what&apos;s included</Link>
             </p>
           )}
 

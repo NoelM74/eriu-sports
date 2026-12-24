@@ -224,7 +224,7 @@ export function getProductsByClub(slug: string): Product[] {
 }
 
 /** "2002-04" -> "2002 2003 2004", so a search for 2004 finds that shirt. */
-function seasonYears(season?: string): string {
+export function seasonYears(season?: string): string {
   const m = season?.match(/^(\d{4})(?:[-/](\d{2,4}))?/);
   if (!m) return '';
   const start = Number(m[1]);
@@ -235,33 +235,9 @@ function seasonYears(season?: string): string {
   return years.join(' ');
 }
 
-/** Common short forms people type. */
-const ALIASES: Record<string, string> = {
-  utd: 'united', spurs: 'tottenham', gunners: 'arsenal', reds: 'liverpool', roi: 'ireland',
-  r9: 'nazario', cr7: 'cristiano', barca: 'barcelona',
-};
-
 /** True when every listed size is sold out. */
 export function isSoldOut(p: Pick<Product, 'sizes' | 'soldOut'>): boolean {
   return p.sizes.length > 0 && p.sizes.every((s) => p.soldOut.includes(s));
-}
-
-/**
- * Simple keyword search across title, team, season, kit, sponsor and printed name.
- * Products sold out in every size are left out of search results (user, 16 November 2026),
- * even when a caller passes its own list.
- */
-export function searchProducts(query: string, list: Product[] = inStockProducts): Product[] {
-  const words = slugify(query).split('-').filter(Boolean).map((w) => ALIASES[w] ?? w);
-  if (!words.length) return list;
-  return list.filter((p) => {
-    if (isSoldOut(p)) return false;
-    const d = p.details;
-    const hay = slugify(
-      [p.title, d.team, d.season, seasonYears(d.season), d.kit, d.sponsor, d.colours, d.print, d.player, p.collection].filter(Boolean).join(' ')
-    );
-    return words.every((w) => hay.includes(w));
-  });
 }
 
 /**

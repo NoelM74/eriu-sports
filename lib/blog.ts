@@ -55,7 +55,7 @@ export const POSTS: BlogPost[] = [
     seoTitle: "Paul McGrath at Aston Villa: Shirts, Cups and 'God'",
     description:
       "From St Patrick's Athletic to Villa Park. Paul McGrath's Aston Villa years: bad knees, the 1993 Players' Player award, two League Cups and the Irish shirts he wore.",
-    category: "Irish Classics",
+    category: "Retro Ireland Jerseys",
     datePublished: "2026-12-24",
     heroImage: "/images/blog/cover-paul-mcgrath-aston-villa-shirt.webp",
     heroAlt: "Aston Villa 1990-92 claret and sky blue home shirt with the years 1989 to 1996",
@@ -387,7 +387,7 @@ export const POSTS: BlogPost[] = [
     seoTitle: "Ireland USA 94 Jersey & 1992-94 Shirts: Houghton v Italy",
     description:
       "Houghton's goal against Italy at Giants Stadium, McLoughlin's equaliser at Windsor Park and a last-16 exit. The story behind Ireland's 1992-94 and USA 94 jerseys.",
-    category: "Irish Classics",
+    category: "Retro Ireland Jerseys",
     datePublished: "2026-10-08",
     dateModified: "2026-10-22",
     heroImage: "/images/blog/cover-ireland-usa-94-world-cup-shirts.webp",
@@ -463,7 +463,7 @@ export const POSTS: BlogPost[] = [
     seoTitle: "Ireland Euro 88 Jersey: Houghton's Header v England",
     description:
       "Houghton's header against England in Stuttgart, Whelan's volley against the USSR and a late Dutch goal. The story behind Ireland's Euro 88 jersey.",
-    category: "Irish Classics",
+    category: "Retro Ireland Jerseys",
     datePublished: "2026-10-08",
     dateModified: "2026-10-22",
     heroImage: "/images/blog/cover-ireland-euro-88-shirt.webp",
@@ -709,7 +709,7 @@ export const POSTS: BlogPost[] = [
     seoTitle: "Bohemians Jerseys: Fontaines D.C., Oasis & Kneecap",
     description:
       "How a Phibsborough club ended up with Fontaines D.C., Oasis and Kneecap on its shirts. The story behind each Bohemians jersey, from Bob Marley to Guinness.",
-    category: "Irish Classics",
+    category: "Retro Ireland Jerseys",
     datePublished: "2026-09-24",
     heroImage: "/images/blog/dalymount-park-bohemians-entrance.webp",
     heroAlt: "The Bohemian Football Club entrance at Dalymount Park, Dublin",
@@ -1342,7 +1342,7 @@ export const POSTS: BlogPost[] = [
     seoTitle: "Cork City 1988/89 Jersey and the 1989 FAI Cup Final",
     description:
       "Cork City reached their first FAI Cup final in 1989 and took Derry City to a replay. The story of the white, green and red Guinness jersey.",
-    category: "Irish Classics",
+    category: "Retro Ireland Jerseys",
     datePublished: "2026-04-15",
     dateModified: "2026-12-13",
     heroImage: "/images/blog/cork-fai-cup-finalists-1989.webp",
@@ -1402,7 +1402,7 @@ export const POSTS: BlogPost[] = [
     seoTitle: "Ireland Italia 90 Jersey: The Story of the Green Shirt",
     description:
       "Sheedy's equaliser against England, Bonner's save and O'Leary's penalty against Romania, a meeting with the Pope and a quarter-final in Rome. The story of Ireland's Italia 90 jersey.",
-    category: "Irish Classics",
+    category: "Retro Ireland Jerseys",
     datePublished: "2026-04-14",
     dateModified: "2026-09-24",
     heroImage: "/images/blog/ireland-england-italia-90-goal.webp",
@@ -1712,7 +1712,7 @@ export const POSTS: BlogPost[] = [
     seoTitle: "Retro Ireland Jerseys: Italia 90 vs USA 94 vs 2002",
     description:
       "Three World Cups, three green jerseys. What each one looks like, what happened in it, and how to choose between Italia 90, USA 94 and Japan and Korea 2002.",
-    category: "Irish Classics",
+    category: "Retro Ireland Jerseys",
     datePublished: "2026-10-22",
     heroImage: "/images/blog/cover-ireland-jerseys-1990-1994-2002.webp",
     heroAlt: "Ireland USA 94 World Cup home jersey in emerald green with a black geometric pattern",

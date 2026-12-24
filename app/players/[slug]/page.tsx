@@ -150,8 +150,8 @@ export default async function PlayerPage({ params }: Props) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: ldJson(jsonLd) }} />
 
       <section className="bg-[#0F2131] text-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-12 md:pb-16">
-          <nav aria-label="Breadcrumb" className="text-xs text-white/60 mb-8">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4 pb-6 md:pt-6 md:pb-10">
+          <nav aria-label="Breadcrumb" className="text-xs text-white/70 mb-3 md:mb-5">
             <ol className="flex flex-wrap items-center gap-2">
               <li><Link href="/" className="hover:text-white">Home</Link></li>
               <li aria-hidden>/</li>
@@ -160,16 +160,15 @@ export default async function PlayerPage({ params }: Props) {
               <li aria-current="page" className="text-white">{player.name}</li>
             </ol>
           </nav>
-          <p className="text-[11px] font-bold uppercase tracking-[0.3em] text-[#1C7C83] mb-3">Name &amp; number shirts</p>
-          <h1 className="text-4xl md:text-6xl font-extrabold uppercase tracking-tight leading-[0.95] max-w-3xl">
+          <h1 className="text-[1.7rem] md:text-5xl font-extrabold uppercase tracking-tight leading-none max-w-3xl">
             {player.name} {player.kids ? 'Kids Kits' : 'Shirts'}
           </h1>
-          {bio && <p className="mt-5 text-base md:text-lg text-white/90 max-w-2xl leading-relaxed">{bio}</p>}
+          {bio && <p className="mt-2 md:mt-4 text-sm md:text-lg text-white/90 max-w-2xl leading-relaxed">{bio}</p>}
           <p className="mt-3 text-sm md:text-base text-white/70 max-w-2xl">{intro(player)}</p>
         </div>
       </section>
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 md:py-14 space-y-12">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-5 pb-10 md:pt-8 md:pb-14 space-y-12">
         {groups.map((g, gi) => (
           <section key={g.team} aria-label={g.team}>
             {groups.length > 1 && (

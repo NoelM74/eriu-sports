@@ -4,7 +4,6 @@ import AboutSection from '@/components/catalog/AboutSection';
 import { CLUB_ABOUT } from '@/lib/page-copy';
 import { notFound } from 'next/navigation';
 import ProductCard from '@/components/catalog/ProductCard';
-import { CATEGORIES } from '@/lib/collections';
 import { getClubs, getClubBySlug, getProductsByClub, toCard } from '@/lib/products';
 import { clubHeading, clubIntro, clubTitle, groupByDecade } from '@/lib/clubs';
 import { clipDescription, pageTitle } from '@/lib/seo';
@@ -51,7 +50,6 @@ export default async function ClubPage({ params }: Props) {
 
   const items = getProductsByClub(slug);
   const heading = clubHeading(club, items);
-  const category = CATEGORIES.find((c) => c.key === club.category)!;
   const groups = groupByDecade(items);
   const others = getClubs(club.category).filter((c) => c.slug !== club.slug);
   const sizes = [...new Set(items.flatMap((p) => p.sizes))];
@@ -92,8 +90,8 @@ export default async function ClubPage({ params }: Props) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: ldJson(jsonLd) }} />
 
       <section className="bg-[#0F2131] text-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-12 md:pb-16">
-          <nav aria-label="Breadcrumb" className="text-xs text-white/60 mb-8">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4 pb-6 md:pt-6 md:pb-10">
+          <nav aria-label="Breadcrumb" className="text-xs text-white/70 mb-3 md:mb-5">
             <ol className="flex flex-wrap items-center gap-2">
               <li><Link href="/" className="hover:text-white">Home</Link></li>
               <li aria-hidden>/</li>
@@ -102,10 +100,9 @@ export default async function ClubPage({ params }: Props) {
               <li aria-current="page" className="text-white">{club.name}</li>
             </ol>
           </nav>
-          <p className="text-[11px] font-bold uppercase tracking-[0.3em] text-[#1C7C83] mb-3">{category.label}</p>
-          <h1 className="text-4xl md:text-6xl font-extrabold uppercase tracking-tight leading-[0.95] max-w-3xl">{heading}</h1>
-          <p className="mt-5 text-base md:text-lg text-white/80 max-w-2xl leading-relaxed">{clubIntro(club, items)}</p>
-          <ul className="mt-7 flex flex-wrap gap-2 text-xs font-semibold uppercase tracking-wider">
+          <h1 className="text-[1.7rem] md:text-5xl font-extrabold uppercase tracking-tight leading-none max-w-3xl">{heading}</h1>
+          <p className="mt-2 md:mt-4 text-sm md:text-lg text-white/80 max-w-2xl leading-relaxed">{clubIntro(club, items)}</p>
+          <ul className="mt-5 hidden md:flex flex-wrap gap-2 text-xs font-semibold uppercase tracking-wider">
             <li className="border border-white/20 px-3 py-2">From €{minPrice % 1 ? minPrice.toFixed(2) : minPrice}</li>
             <li className="border border-white/20 px-3 py-2">Worldwide delivery</li>
             <li className="border border-white/20 px-3 py-2">Free over €49</li>
@@ -128,7 +125,7 @@ export default async function ClubPage({ params }: Props) {
         </nav>
       )}
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 md:py-14 space-y-12">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-5 pb-10 md:pt-8 md:pb-14 space-y-12">
         {groups.map((g) => (
           <section key={g.label || 'all'} id={g.label || undefined} className="scroll-mt-32" aria-label={g.label || heading}>
             {g.label && (

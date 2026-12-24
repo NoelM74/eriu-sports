@@ -10,7 +10,7 @@ export function clubHeading(club: { name: string; category: CategoryKey }, items
   if (club.category === 'afl') return `${club.name} AFL Jerseys`;
   // Irish customers search for "jerseys" (CLAUDE.md section 2), and Ireland's page runs from 1988 to 2026, so no "Retro".
   if (club.name === 'Republic of Ireland') return 'Republic of Ireland Jerseys';
-  const irish = items.length > 0 && items.every((p) => p.collection === 'Irish Classics');
+  const irish = items.length > 0 && items.every((p) => p.collection === 'Retro Ireland Jerseys');
   const retro = items.length === 0 || items.some((p) => (startYear(p.details.season) ?? 9999) < 2015);
   return `${retro ? 'Retro ' : ''}${club.name} ${irish ? 'Jerseys' : 'Shirts'}`;
 }
