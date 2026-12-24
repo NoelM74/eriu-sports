@@ -1180,8 +1180,8 @@ export const POSTS: BlogPost[] = [
       {
         heading: "The shirts",
         paragraphs: [
-          "Umbro made all three, with SHARP across the front. The home is classic United red with a quarter-zip collar. The away was white with a black collar, SHARP VIEWCAM on the chest and stripes across the middle. The white shirt we sell is a fan version of the home, with the same zip collar and shoulder tape.",
-          "The black third has red and white piping and the same quarter-zip neck. It's our favourite of the three, and it's the one you see least often.",
+          "Umbro made all three, with SHARP across the front. The home is classic United red with a quarter-zip collar. The away was white with a black collar, SHARP VIEWCAM on the chest and stripes across the middle. The third was black with lime and white trim.",
+          "Our red shirt is a replica of the home. Our white and black shirts are fan versions of it, with the same zip collar and shoulder tape. The black one has red and white trim, and it's our favourite of the three.",
         ],
       },
     ],
