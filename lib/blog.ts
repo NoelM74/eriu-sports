@@ -110,7 +110,8 @@ export const POSTS: BlogPost[] = [
         heading: "The shirts",
         paragraphs: [
           "We have Villa's 1990-92 home with McGrath 5 on the back, €35. It's a fan-style print, as names weren't printed on league shirts then.",
-          "There are jerseys from his Ireland tournaments too, and United's 1985-86 home, with no name on the back. Sizes run S to 2XL.",
+          "His Italia 90 jerseys are here too, home and away, with the 7 he wore that summer. They're €35 each.",
+          "The other Ireland jerseys and United's 1985-86 home have no name on the back. Sizes run S to 2XL.",
         ],
       },
     ],
@@ -122,6 +123,8 @@ export const POSTS: BlogPost[] = [
     ],
     products: [
       "aston-villa-1990-92-home-shirt-mcgrath-5",
+      "ireland-italia-90-home-jersey-mcgrath-7",
+      "ireland-italia-90-away-jersey-mcgrath-7",
       "ireland-euro-88-home-jersey",
       "ireland-1990-italia-90-world",
       "ireland-1994-world-cup-home",
@@ -1437,6 +1440,8 @@ export const POSTS: BlogPost[] = [
       "ireland-1990-world-cup-away",
       "ireland-euro-88-home-jersey",
       "ireland-1994-world-cup-home",
+      "ireland-italia-90-home-jersey-mcgrath-7",
+      "ireland-italia-90-away-jersey-mcgrath-7",
     ],
     cta: { label: "Shop retro Irish shirts", href: "/collections/ireland-classics" },
   },

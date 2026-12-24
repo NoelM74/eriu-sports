@@ -19250,5 +19250,70 @@
       "XL",
       "2XL"
     ]
+  },
+  {
+    "id": "900000218",
+    "title": "Ireland Italia 90 World Cup Home Jersey – McGrath 7",
+    "slug": "ireland-italia-90-home-jersey-mcgrath-7",
+    "description": "Ireland's green home jersey from Italia 90, printed McGrath 7 on the back in white. It has a tonal chevron pattern, white stripes down the shoulders and sleeves, and a white V-neck with orange trim. Opel is across the front, with the round shamrock crest above it.\n\nMcGrath wore 7 at Italia 90 and played every minute of Ireland's five games, up to the 1-0 defeat to Italy in the quarter-final. The name is a fan-style print, as World Cup shirts didn't carry names until 1994. FIFA didn't allow sponsors on match shirts either, so this Opel version is the one fans bought. Sizes S to 2XL; the size guide has measurements.",
+    "price": 35,
+    "images": [
+      "/images/ireland-classics/ireland-italia-90-home-jersey-mcgrath-7-back.webp",
+      "/images/ireland-classics/ireland-italia-90-home-jersey-mcgrath-7-front.webp",
+      "/images/ireland-classics/ireland-italia-90-home-jersey-mcgrath-7-close-front.webp",
+      "/images/ireland-classics/ireland-italia-90-home-jersey-mcgrath-7-sponsor.webp",
+      "/images/ireland-classics/ireland-italia-90-home-jersey-mcgrath-7-detail.webp"
+    ],
+    "collection": "Irish Classics",
+    "currency": "EUR",
+    "details": {
+      "team": "Republic of Ireland",
+      "season": "1990",
+      "kit": "Home",
+      "sponsor": "Opel",
+      "colours": "Green / White / Orange",
+      "condition": "New",
+      "print": "McGrath 7",
+      "player": "Paul McGrath"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
+  },
+  {
+    "id": "900000219",
+    "title": "Ireland Italia 90 World Cup Away Jersey – McGrath 7",
+    "slug": "ireland-italia-90-away-jersey-mcgrath-7",
+    "description": "Ireland's white away jersey from Italia 90, printed McGrath 7 on the back in green. Green stripes run down the shoulders and sleeves, and the V-neck has orange trim. Opel is across the front in green, with the round shamrock crest above it.\n\nMcGrath wore 7 at Italia 90 and played every minute of Ireland's five games, up to the 1-0 defeat to Italy in the quarter-final. The name is a fan-style print, as World Cup shirts didn't carry names until 1994. FIFA didn't allow sponsors on match shirts either, so this Opel version is the one fans bought. Sizes S to 2XL; the size guide has measurements.",
+    "price": 35,
+    "images": [
+      "/images/ireland-classics/ireland-italia-90-away-jersey-mcgrath-7-back.webp",
+      "/images/ireland-classics/ireland-italia-90-away-jersey-mcgrath-7-front.webp",
+      "/images/ireland-classics/ireland-italia-90-away-jersey-mcgrath-7-close-front.webp",
+      "/images/ireland-classics/ireland-italia-90-away-jersey-mcgrath-7-detail.webp"
+    ],
+    "collection": "Irish Classics",
+    "currency": "EUR",
+    "details": {
+      "team": "Republic of Ireland",
+      "season": "1990",
+      "kit": "Away",
+      "sponsor": "Opel",
+      "colours": "White / Green / Orange",
+      "condition": "New",
+      "print": "McGrath 7",
+      "player": "Paul McGrath"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
   }
 ]
