@@ -56,11 +56,11 @@ export const COLLECTIONS: CollectionDef[] = [
     category: "football",
     h1: "Retro Premier League Shirts",
     intro:
-      "Classic shirts from the 80s, 90s and 2000s: Arsenal, Liverpool, Manchester United, Chelsea, Spurs, Man City, Leeds, Newcastle and West Ham. €25, or €35 with a player name and number. Delivered worldwide.",
+      "Classic shirts from the 80s, 90s and 2000s: Arsenal, Liverpool, Manchester United, Chelsea, Spurs, Man City, Leeds, Newcastle, West Ham and Aston Villa. €25, or €35 with a player name and number. Delivered worldwide.",
     seoTitle: "Retro Premier League Shirts | 90s Classics",
     seoDescription:
       "Retro football shirts from Arsenal, Liverpool, Man United, Chelsea, Spurs, Man City and more. From €25. Worldwide delivery, free over €49.",
-    keywords: ["retro football shirts", "90s football shirts", "retro Liverpool shirt", "retro Man United shirt", "retro Arsenal shirt", "retro Chelsea shirt", "retro Spurs shirt", "retro Man City shirt", "retro Leeds shirt", "Klinsmann Spurs shirt", "Robbie Keane Spurs shirt"],
+    keywords: ["retro football shirts", "90s football shirts", "retro Liverpool shirt", "retro Man United shirt", "retro Arsenal shirt", "retro Chelsea shirt", "retro Spurs shirt", "retro Man City shirt", "retro Leeds shirt", "retro Aston Villa shirt", "Paul McGrath Villa shirt", "Klinsmann Spurs shirt", "Robbie Keane Spurs shirt"],
     priceFrom: 25,
     featured: "manchester-united-1994-96-third-shirt",
   },

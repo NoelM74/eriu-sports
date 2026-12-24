@@ -58,7 +58,7 @@ export const POSTS: BlogPost[] = [
     category: "Irish Classics",
     datePublished: "2026-12-24",
     heroImage: "/images/blog/cover-paul-mcgrath-aston-villa-shirt.webp",
-    heroAlt: "Ireland USA 94 home jersey on a claret background with the years 1989 to 1996",
+    heroAlt: "Aston Villa 1990-92 claret and sky blue home shirt with the years 1989 to 1996",
     heroFit: "cover",
     intro:
       "Wembley, March 1994. Aston Villa beat Manchester United 3-1 in the League Cup final, and at the back was a 34-year-old Irishman United had let go five years before. His knees were in bits. Villa fans already had a name for him. God.",
@@ -109,8 +109,8 @@ export const POSTS: BlogPost[] = [
       {
         heading: "The shirts",
         paragraphs: [
-          "We don't stock a McGrath-era Villa shirt at the moment. We do have jerseys from his Ireland tournaments, and United's 1985-86 home.",
-          "They're plain replicas with no name on the back. Sizes run S to 2XL, and the size guide has measurements.",
+          "We have Villa's 1990-92 home with McGrath 5 on the back, €35. It's a fan-style print, as names weren't printed on league shirts then.",
+          "There are jerseys from his Ireland tournaments too, and United's 1985-86 home, with no name on the back. Sizes run S to 2XL.",
         ],
       },
     ],
@@ -121,13 +121,14 @@ export const POSTS: BlogPost[] = [
       { q: "Who did Paul McGrath play for in Ireland?", a: "St Patrick's Athletic, in 1981-82, before he joined Manchester United." },
     ],
     products: [
+      "aston-villa-1990-92-home-shirt-mcgrath-5",
       "ireland-euro-88-home-jersey",
       "ireland-1990-italia-90-world",
       "ireland-1994-world-cup-home",
       "ireland-1994-world-cup-away",
       "manchester-united-1985-86-home-shirt",
     ],
-    cta: { label: "Shop retro Irish shirts", href: "/collections/ireland-classics" },
+    cta: { label: "Shop the Villa McGrath shirt", href: "/products/aston-villa-1990-92-home-shirt-mcgrath-5" },
   },
   {
     slug: "beer-sponsors-football-shirts",

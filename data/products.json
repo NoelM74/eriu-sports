@@ -19217,5 +19217,38 @@
       "M"
     ],
     "test": true
+  },
+  {
+    "id": "900000217",
+    "title": "Aston Villa 1990-92 Home Shirt – McGrath 5",
+    "slug": "aston-villa-1990-92-home-shirt-mcgrath-5",
+    "description": "Villa's home shirt from 1990 to 1992, printed McGrath 5 on the back. The claret body has a tonal triangle pattern, the sleeves are sky blue with a claret zigzag, and there's a claret polo collar. Mita Copiers is across the chest in white, with the round lion crest above it.\n\nPaul McGrath joined Villa in 1989 and was Ireland's player of the year in 1990 and 1991. The name and number are a fan-style print, as names weren't printed on league shirts then. Sizes S to 2XL; the size guide has measurements.",
+    "price": 35,
+    "images": [
+      "/images/premier-league-classics/aston-villa-1990-92-home-shirt-mcgrath-5-back.webp",
+      "/images/premier-league-classics/aston-villa-1990-92-home-shirt-mcgrath-5-front.webp",
+      "/images/premier-league-classics/aston-villa-1990-92-home-shirt-mcgrath-5-flat-back.webp",
+      "/images/premier-league-classics/aston-villa-1990-92-home-shirt-mcgrath-5-flat-front.webp"
+    ],
+    "collection": "Premier League Classics",
+    "currency": "EUR",
+    "details": {
+      "team": "Aston Villa",
+      "season": "1990-92",
+      "kit": "Home",
+      "colours": "Claret / Sky blue / White",
+      "fit": "Regular fit, true to size",
+      "condition": "New",
+      "sponsor": "Mita Copiers",
+      "print": "McGrath 5",
+      "player": "Paul McGrath"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
   }
 ]
