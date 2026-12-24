@@ -1149,7 +1149,7 @@ export const POSTS: BlogPost[] = [
       "League, FA Cup and Champions League in eleven days. The home, away and black third shirts from Manchester United's 1998/99 Treble season, and the two Cork men at the heart of it.",
     category: "Premier League Classics",
     datePublished: "2026-09-23",
-    dateModified: "2026-09-24",
+    dateModified: "2026-12-24",
     heroImage: "/images/blog/manchester-united-1999-champions-league-winners.webp",
     heroAlt: "Manchester United players celebrate behind a Champions League winners banner at the Camp Nou, 26 May 1999",
     heroFit: "cover",
@@ -1180,7 +1180,7 @@ export const POSTS: BlogPost[] = [
       {
         heading: "The shirts",
         paragraphs: [
-          "Umbro made all three, with SHARP across the front. The home is classic United red with a quarter-zip collar. The white away has black and red diamond taping on the shoulders.",
+          "Umbro made all three, with SHARP across the front. The home is classic United red with a quarter-zip collar. The away was white with a black collar, SHARP VIEWCAM on the chest and stripes across the middle. The white shirt we sell is a fan version of the home, with the same zip collar and shoulder tape.",
           "The black third has red and white piping and the same quarter-zip neck. It's our favourite of the three, and it's the one you see least often.",
         ],
       },
