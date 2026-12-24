@@ -55,7 +55,7 @@ function intro(player: PlayerSummary) {
   const price = player.minPrice === player.maxPrice ? `€${player.minPrice} each` : `€${player.minPrice} to €${player.maxPrice}`;
   const numbers = numberList(player);
   const from = numbers.length ? list.format(numbers) : list.format(player.teams);
-  return `${player.name} ${what(player)} with name and number: ${from}. ${player.count} in stock, ${price}. Worldwide delivery, free over €49.`;
+  return `${player.name} ${what(player)} with ${player.someNumberOnly ? 'his number on the back' : 'name and number'}: ${from}. ${player.count} in stock, ${price}. Worldwide delivery, free over €49.`;
 }
 
 /**

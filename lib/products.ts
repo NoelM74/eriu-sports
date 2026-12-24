@@ -10,7 +10,7 @@ export interface ProductDetails {
   colours?: string;
   fit?: string;
   condition?: string;
-  /** Player name and number printed on the back, e.g. "Henry 14". */
+  /** Player name and number printed on the back, e.g. "Henry 14", or the number alone, e.g. "5", when there is no name. */
   print?: string;
   /** Full name of the player on the back, e.g. "Thierry Henry". */
   player?: string;
@@ -288,6 +288,8 @@ export interface PlayerSummary extends Player {
   maxPrice: number;
   /** Numbers printed on the player's shirts, by club or country, in career order (e.g. PSG 21 and 10). */
   numbers: { team: string; numbers: string[] }[];
+  /** Some shirts have the number only, with no name (e.g. 1980s shirts). */
+  someNumberOnly: boolean;
 }
 
 function seasonStart(p: Product): number {
@@ -315,6 +317,7 @@ export function getPlayers(min = 2): PlayerSummary[] {
         kids: list.every((p) => p.collection === 'Kids Football Kits'),
         someKids: list.some((p) => p.collection === 'Kids Football Kits'),
         retro: list.every((p) => seasonStart(p) < 2020),
+        someNumberOnly: list.some((p) => /^\d+$/.test(p.details.print ?? '')),
         minPrice: Math.min(...list.map((p) => p.price)),
         maxPrice: Math.max(...list.map((p) => p.price)),
         numbers: sorted.reduce<{ team: string; numbers: string[] }[]>((acc, p) => {

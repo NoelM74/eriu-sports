@@ -19315,5 +19315,71 @@
       "XL",
       "2XL"
     ]
+  },
+  {
+    "id": "900000220",
+    "title": "Manchester United 1985-86 Home Shirt – McGrath 5",
+    "slug": "manchester-united-1985-86-home-shirt-mcgrath-5",
+    "description": "United's red home shirt from the 1985-86 season, with a white 5 on the back. White panels run over the shoulders, edged in black, and the V-neck and cuffs are trimmed in red, white and black. SHARP is across the chest in white, with the embroidered crest above it.\n\nThe 5 is for Paul McGrath, signed from St Patrick's Athletic in 1982. He wore it in the 1985 FA Cup final, when United beat Everton 1-0 and he was man of the match. There's no name on the back, as league shirts didn't carry them then. Sizes S to 2XL; the size guide has measurements.",
+    "price": 35,
+    "images": [
+      "/images/premier-league-classics/manchester-united-1985-86-home-shirt-mcgrath-5-back.webp",
+      "/images/premier-league-classics/manchester-united-1985-86-home-shirt-front.webp",
+      "/images/premier-league-classics/manchester-united-1985-86-home-shirt-detail.webp",
+      "/images/premier-league-classics/manchester-united-1985-86-home-shirt-crest.webp"
+    ],
+    "collection": "Premier League Classics",
+    "currency": "EUR",
+    "details": {
+      "team": "Manchester United",
+      "season": "1985-86",
+      "kit": "Home",
+      "colours": "Red / White / Black",
+      "fit": "Regular fit, true to size",
+      "condition": "New",
+      "sponsor": "Sharp",
+      "print": "5",
+      "player": "Paul McGrath"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
+  },
+  {
+    "id": "900000221",
+    "title": "Manchester United 1985-86 Home Shirt – Robson 7",
+    "slug": "manchester-united-1985-86-home-shirt-robson-7",
+    "description": "United's red home shirt from the 1985-86 season, with a white 7 on the back. White panels run over the shoulders, edged in black, and the V-neck and cuffs are trimmed in red, white and black. SHARP is across the chest in white, with the embroidered crest above it.\n\nThe 7 is for Bryan Robson, the captain fans called Captain Marvel. He wore it in the 1985 FA Cup final, when United beat Everton 1-0, and he is the club's longest-serving captain. There's no name on the back, as league shirts didn't carry them then. Sizes S to 2XL; the size guide has measurements.",
+    "price": 35,
+    "images": [
+      "/images/premier-league-classics/manchester-united-1985-86-home-shirt-robson-7-back.webp",
+      "/images/premier-league-classics/manchester-united-1985-86-home-shirt-front.webp",
+      "/images/premier-league-classics/manchester-united-1985-86-home-shirt-detail.webp",
+      "/images/premier-league-classics/manchester-united-1985-86-home-shirt-crest.webp"
+    ],
+    "collection": "Premier League Classics",
+    "currency": "EUR",
+    "details": {
+      "team": "Manchester United",
+      "season": "1985-86",
+      "kit": "Home",
+      "colours": "Red / White / Black",
+      "fit": "Regular fit, true to size",
+      "condition": "New",
+      "sponsor": "Sharp",
+      "print": "7",
+      "player": "Bryan Robson"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
   }
 ]

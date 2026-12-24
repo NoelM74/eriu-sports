@@ -141,7 +141,9 @@ export default async function ProductDetail({ params }: ProductPageProps) {
   const player = product.player ? getPlayerBySlug(product.player.slug) : undefined;
   const stories = getPosts().filter((post) => post.products.includes(product.slug)).slice(0, 2);
   const url = `${SITE}/products/${product.slug}`;
-  const details = DETAIL_LABELS.filter(([key]) => product.details[key]);
+  const details = DETAIL_LABELS.filter(([key]) => product.details[key])
+    // Number only, no name (e.g. a 1980s shirt).
+    .map(([key, label]): [keyof ProductDetails, string] => [key, key === 'print' && /^\d+$/.test(product.details.print ?? '') ? 'Number' : label]);
   const altBase = product.details.colours
     ? `${product.title} in ${product.details.colours.replace(/ \/ /g, ', ').toLowerCase()}`
     : product.title;
