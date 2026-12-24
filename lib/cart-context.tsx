@@ -8,6 +8,7 @@ import {
   useState,
   ReactNode,
 } from "react";
+import { offerCount, pairDiscount } from "./offer";
 import { Product } from "./products";
 
 export interface CartItem {
@@ -97,7 +98,14 @@ function cartReducer(state: CartState, action: CartAction): CartState {
 interface CartContextValue {
   items: CartItem[];
   cartCount: number;
+  /** Items at their listed prices. */
+  cartSubtotal: number;
+  /** Taken off by the 2 for €50 offer. */
+  cartDiscount: number;
+  /** What the items cost after the offer, before delivery. */
   cartTotal: number;
+  /** One more offer item would complete a pair. */
+  oneFromPair: boolean;
   addItem: (product: Product, size: string) => void;
   removeItem: (productId: string, size: string) => void;
   updateQty: (productId: string, size: string, quantity: number) => void;
@@ -157,17 +165,24 @@ export function CartProvider({ children }: { children: ReactNode }) {
 
   const cartCount = state.items.reduce((sum, i) => sum + i.quantity, 0);
   // Round to 2 decimal places to avoid floating-point drift
-  const cartTotal =
+  const cartSubtotal =
     Math.round(
       state.items.reduce((sum, i) => sum + i.product.price * i.quantity, 0) * 100
     ) / 100;
+  const offerLines = state.items.map((i) => ({ price: i.product.price, quantity: i.quantity }));
+  const cartDiscount = pairDiscount(offerLines);
+  const cartTotal = Math.round((cartSubtotal - cartDiscount) * 100) / 100;
+  const oneFromPair = offerCount(offerLines) % 2 === 1;
 
   return (
     <CartContext.Provider
       value={{
         items: state.items,
         cartCount,
+        cartSubtotal,
+        cartDiscount,
         cartTotal,
+        oneFromPair,
         addItem: (product, size) => {
           // Never add a size that has sold out.
           if (product.soldOut?.includes(size)) return;

@@ -88,6 +88,11 @@ export default function TermsOfServicePage() {
             or store your card details.
           </p>
           <p>
+            With our 2 for €50 offer, any two items priced at €27.95 cost €50 together. It applies to each pair in an order
+            and comes off automatically in your bag. If you return one item from a pair, or it turns out to be out of
+            stock, we refund €25 for it, and we don&apos;t charge you any more for the one you keep.
+          </p>
+          <p>
             If a product is listed at the wrong price by mistake, we&apos;ll contact you before sending it. You can pay the
             correct price or cancel for a full refund.
           </p>
@@ -101,7 +106,7 @@ export default function TermsOfServicePage() {
           <h3 className="text-lg font-bold text-[#0F2131] pt-2">If an item is out of stock</h3>
           <p>
             Our stock is limited, so now and then a shirt sells out after you&apos;ve ordered it. If that happens, we&apos;ll
-            email you to let you know and refund the full price of that item. We won&apos;t send a different shirt or size
+            email you to let you know and refund what you paid for that item in full. We won&apos;t send a different shirt or size
             unless you ask us to.
           </p>
           <p>

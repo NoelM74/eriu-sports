@@ -85,6 +85,7 @@ export function recordFromIntent(pi: PaymentIntent): OrderRecord {
       country: addr.country || '',
     },
     items: itemsFrom(meta),
+    discount: meta.discount,
     currency: String(pi.currency ?? 'eur').toUpperCase(),
     total: ((pi.amount_received || pi.amount || 0) / 100).toFixed(2),
   };

@@ -7,13 +7,13 @@ import { ldJson } from '@/lib/jsonld';
 const EMAIL = 'noel@eriusports.com';
 
 export const metadata: Metadata = {
-  title: 'Why Choose Us | Retro Shirts from €25',
+  title: 'Why Choose Us | Retro Shirts from €27.95',
   description:
-    'Low prices and high quality. Retro football shirts from €25, €5 delivery worldwide and free over €49, 30-day returns and bulk pricing for teams and resellers.',
+    'Low prices and high quality. Retro football shirts from €27.95, €5 delivery worldwide and free over €49, 30-day returns and bulk pricing for teams and resellers.',
   alternates: { canonical: '/why-choose-us' },
   openGraph: {
     title: 'Why Choose Ériu Sports?',
-    description: 'Retro shirts from €25, worldwide delivery free over €49, easy returns and bulk discounts.',
+    description: 'Retro shirts from €27.95, worldwide delivery free over €49, easy returns and bulk discounts.',
     url: '/why-choose-us',
     images: OG_IMAGES,
   },
@@ -27,7 +27,7 @@ const REASONS: { title: string; lead: string; body: React.ReactNode }[] = [
     lead: 'Top-quality shirts at prices that are hard to beat.',
     body: (
       <>
-        Retro shirts start at €25, or €35 with a player name and number. We cut out the middleman to bring you classic
+        Retro shirts start at €27.95, or any 2 for €50. With a player name and number they&apos;re €35. We cut out the middleman to bring you classic
         designs at a fraction of the usual cost.
       </>
     ),

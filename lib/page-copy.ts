@@ -17,7 +17,7 @@ export const COLLECTION_ABOUT: Record<string, AboutCopy> = {
       "Two years later came Italia 90, the first World Cup. Packie Bonner saved from Daniel Timofte, David O'Leary scored the last penalty against Romania, and Italy ended the run 1-0 in the quarter-final in Rome.",
       "The 1992-94 jerseys took Ireland through qualifying for USA 94, which came down to Alan McLoughlin's equaliser at Windsor Park. At Giants Stadium, Houghton chipped Pagliuca and Ireland beat Italy 1-0, their first win at a World Cup finals.",
       "We also have Northern Ireland's white away jersey from the 1986 World Cup in Mexico. Pat Jennings played his last international at that tournament, on his 41st birthday.",
-      "There are League of Ireland jerseys here too. Cork City's 1988-89 Guinness jersey is from their first FAI Cup final, and Bohemians' Fontaines D.C. jersey is in the colours of the band's album Romance. Every one is a fan replica, from €25.",
+      "There are League of Ireland jerseys here too. Cork City's 1988-89 Guinness jersey is from their first FAI Cup final, and Bohemians' Fontaines D.C. jersey is in the colours of the band's album Romance. Every one is a fan replica, from €27.95.",
     ],
     links: [
       { href: '/blog/ireland-euro-88-shirt', label: 'Ireland at Euro 88' },
@@ -32,7 +32,7 @@ export const COLLECTION_ABOUT: Record<string, AboutCopy> = {
     paragraphs: [
       'Irish footballers have been crossing to Australian rules for decades. Jim Stynes, from Dublin, won the Brownlow Medal with Melbourne in 1991. Kerry man Tadhg Kennelly won a premiership with the Sydney Swans in 2005.',
       "More recently, Laois man Zach Tuohy won the 2022 premiership with Geelong, so our Geelong Cats jersey has an Irish story of its own.",
-      'We also stock home and away jerseys from Brisbane, Carlton, Collingwood, Geelong, Gold Coast, GWS Giants, St Kilda and Sydney, and Indigenous designs from Adelaide, Brisbane, Carlton, Collingwood, Essendon, Fremantle, Gold Coast, GWS Giants, Hawthorn, Melbourne, North Melbourne, Port Adelaide, St Kilda and the Western Bulldogs, and women\'s AFLW home, Indigenous and Pride jerseys, including Sydney, St Kilda and Port Adelaide, with their own size chart. All are sleeveless, €25 each.',
+      'We also stock home and away jerseys from Brisbane, Carlton, Collingwood, Geelong, Gold Coast, GWS Giants, St Kilda and Sydney, and Indigenous designs from Adelaide, Brisbane, Carlton, Collingwood, Essendon, Fremantle, Gold Coast, GWS Giants, Hawthorn, Melbourne, North Melbourne, Port Adelaide, St Kilda and the Western Bulldogs, and women\'s AFLW home, Indigenous and Pride jerseys, including Sydney, St Kilda and Port Adelaide, with their own size chart. All are sleeveless, €27.95 each or any 2 for €50.',
     ],
   },
 };

@@ -265,7 +265,7 @@ export default async function BlogPostPage({ params }: Props) {
                 ))}
               </div>
             )}
-            <p className="mt-6 text-sm text-gray-600">From €25. Worldwide delivery, free over €49.</p>
+            <p className="mt-6 text-sm text-gray-600">From €27.95. Worldwide delivery, free over €49.</p>
           </div>
         </section>
       )}

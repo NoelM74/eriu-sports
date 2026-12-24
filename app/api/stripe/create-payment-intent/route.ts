@@ -67,6 +67,7 @@ export async function POST(req: Request) {
       "shipping[address][city]": str(address.city).slice(0, 100),
       "shipping[address][country]": country,
     });
+    if (priced.discount > 0) params.set("metadata[discount]", priced.discount.toFixed(2));
     if (str(address.line2)) params.set("shipping[address][line2]", str(address.line2).slice(0, 250));
     if (region) params.set("shipping[address][state]", region.slice(0, 100));
     if (str(address.postal_code)) params.set("shipping[address][postal_code]", str(address.postal_code).slice(0, 40));

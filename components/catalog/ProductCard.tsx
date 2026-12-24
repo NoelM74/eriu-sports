@@ -5,6 +5,7 @@ import Image from "next/image";
 import { Product } from "@/lib/products";
 import { useCart } from "@/lib/cart-context";
 import { useCurrency } from "@/lib/currency-context";
+import OfferNote from "@/components/OfferNote";
 import Badge from "@/components/ui/Badge";
 import { ageFor } from "@/lib/size-chart";
 
@@ -84,7 +85,10 @@ export default function ProductCard({ product, priority = false }: ProductCardPr
             {product.name}
           </h3>
         </Link>
-        <p className="mt-1.5 text-sm font-bold text-[#0F2131]">{formatPrice(convertedPrice)}</p>
+        <p className="mt-1.5 flex flex-wrap items-baseline gap-x-2 text-sm font-bold text-[#0F2131]">
+          {formatPrice(convertedPrice)}
+          <OfferNote price={product.price} />
+        </p>
       </div>
     </div>
   );

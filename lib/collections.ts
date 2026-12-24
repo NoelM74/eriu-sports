@@ -42,12 +42,12 @@ export const COLLECTIONS: CollectionDef[] = [
     category: "football",
     h1: "Retro Ireland Jerseys",
     intro:
-      "The Ireland jerseys everyone remembers from Euro 88, Italia 90, USA 94 and the 2002 World Cup, Northern Ireland's 1986 World Cup away jersey, and League of Ireland jerseys from Bohemians and Cork City. From €25, delivered worldwide.",
+      "The Ireland jerseys everyone remembers from Euro 88, Italia 90, USA 94 and the 2002 World Cup, Northern Ireland's 1986 World Cup away jersey, and League of Ireland jerseys from Bohemians and Cork City. From €27.95, delivered worldwide.",
     seoTitle: "Retro Ireland Jerseys | Italia 90, USA 94, Euro 88 & 2002",
     seoDescription:
-      "Retro Ireland jerseys from Euro 88, Italia 90, USA 94 and 2002, plus Northern Ireland 1986, Bohemians and Cork City. From €25. Free delivery over €49.",
+      "Retro Ireland jerseys from Euro 88, Italia 90, USA 94 and 2002, plus Northern Ireland 1986, Bohemians and Cork City. From €27.95. Free delivery over €49.",
     keywords: ["retro Ireland jersey", "Ireland retro jersey", "vintage Ireland jersey", "retro Irish jersey", "retro Irish shirts", "Italia 90 jersey", "USA 94 Ireland jersey", "Euro 88 Ireland shirt", "Republic of Ireland retro kit", "Ireland retro soccer jersey", "Ireland 2002 World Cup jersey", "Italia 90 Ireland jersey", "League of Ireland jersey", "Bohemians jersey", "Ireland 2026 jersey", "Troy Parrott Ireland jersey", "Parrott 7 jersey", "Cork City jersey", "retro Northern Ireland jersey", "Northern Ireland 1986 World Cup jersey", "Northern Ireland 1986 away shirt"],
-    priceFrom: 25,
+    priceFrom: 27.95,
     featured: "ireland-1990-italia-90-world",
   },
   {
@@ -56,12 +56,12 @@ export const COLLECTIONS: CollectionDef[] = [
     category: "football",
     h1: "Retro Premier League Shirts",
     intro:
-      "Classic shirts from the 80s, 90s and 2000s: Arsenal, Liverpool, Manchester United, Chelsea, Spurs, Man City, Leeds, Newcastle, West Ham and Aston Villa. €25, or €35 with a player name and number. Delivered worldwide.",
+      "Classic shirts from the 80s, 90s and 2000s: Arsenal, Liverpool, Manchester United, Chelsea, Spurs, Man City, Leeds, Newcastle, West Ham and Aston Villa. €27.95 or any 2 for €50, and €35 with a player name and number. Delivered worldwide.",
     seoTitle: "Retro Premier League Shirts | 90s Classics",
     seoDescription:
-      "Retro football shirts from Arsenal, Liverpool, Man United, Chelsea, Spurs, Man City and more. From €25. Worldwide delivery, free over €49.",
+      "Retro football shirts from Arsenal, Liverpool, Man United, Chelsea, Spurs, Man City and more. From €27.95. Worldwide delivery, free over €49.",
     keywords: ["retro football shirts", "90s football shirts", "retro Liverpool shirt", "retro Man United shirt", "retro Arsenal shirt", "retro Chelsea shirt", "retro Spurs shirt", "retro Man City shirt", "retro Leeds shirt", "retro Aston Villa shirt", "Paul McGrath Villa shirt", "Klinsmann Spurs shirt", "Robbie Keane Spurs shirt"],
-    priceFrom: 25,
+    priceFrom: 27.95,
     featured: "manchester-united-1994-96-third-shirt",
   },
   {
@@ -70,12 +70,12 @@ export const COLLECTIONS: CollectionDef[] = [
     category: "football",
     h1: "Retro European & World Shirts",
     intro:
-      "Great shirts from beyond the Premier League: Barcelona, Real Madrid, Celtic, Juventus, the Milan clubs, Lazio, Roma, Parma, Bayern, Ajax, PSG, Marseille, Boca Juniors and more. €25, or €35 with a player name and number. Delivered worldwide.",
+      "Great shirts from beyond the Premier League: Barcelona, Real Madrid, Celtic, Juventus, the Milan clubs, Lazio, Roma, Parma, Bayern, Ajax, PSG, Marseille, Boca Juniors and more. €27.95 or any 2 for €50, and €35 with a player name and number. Delivered worldwide.",
     seoTitle: "Retro Barcelona, Real Madrid & Serie A Shirts",
     seoDescription:
-      "Retro shirts: Barcelona, Real Madrid, Inter, AC Milan, Juventus, Brazil, France, Italy, West Germany, England and Scotland. From €25. Free delivery over €49.",
+      "Retro shirts: Barcelona, Real Madrid, Inter, AC Milan, Juventus, Brazil, France, Italy, West Germany, England and Scotland. From €27.95. Free delivery over €49.",
     keywords: ["retro Celtic shirt", "Celtic 1997-98 shirt", "Celtic 10 in a row shirt", "Celtic yellow away shirt", "Celtic CR Smith shirt", "Celtic 1989-91 home shirt", "Real Betis 2026-27 shirt", "Boca Juniors Maradona shirt", "Boca Juniors 1996-97 shirt", "retro Boca Juniors shirt", "Troy Parrott Betis shirt", "Parrott 19 Betis shirt", "retro Fiorentina shirt", "Batistuta shirt", "retro Barcelona shirt", "Ronaldinho Barcelona shirt", "Ronaldo R9 shirt", "Baggio shirt", "retro Brazil shirt", "Roberto Carlos Brazil shirt", "Brazil 2002 World Cup shirt", "retro England shirt", "England 2006 World Cup shirt", "Gerrard England shirt", "England 1998 World Cup shirt", "Shearer England shirt", "retro France shirt", "France 1998 World Cup shirt", "Zidane France shirt", "France 1998 away shirt", "Zidane Real Madrid shirt", "retro Scotland shirt", "Scotland 1996-98 home shirt", "West Germany 1990 shirt", "Germany Italia 90 shirt", "retro Germany shirt", "retro Inter Milan shirt", "retro AC Milan shirt", "Ibrahimovic Milan shirt", "AC Milan 2010-11 shirt", "AC Milan 2011-12 away shirt", "Maldini shirt", "retro Napoli shirt", "Maradona Napoli shirt", "retro Serie A shirts", "retro Juventus shirt", "Del Piero shirt", "Zidane Juventus shirt", "retro Roma shirt", "retro Lazio shirt", "retro Parma shirt", "retro Bayern Munich shirt", "retro Dortmund shirt", "retro Ajax shirt", "retro PSG shirt", "Ronaldinho PSG shirt", "Ibrahimovic PSG shirt", "PSG 2013-14 home shirt", "retro Marseille shirt", "retro Chivas shirt", "retro European football shirts"],
-    priceFrom: 25,
+    priceFrom: 27.95,
   },
   {
     slug: "kids-football-kits",
@@ -110,12 +110,12 @@ export const COLLECTIONS: CollectionDef[] = [
     category: "gaa",
     h1: "GAA Training Vests",
     intro:
-      "County training vests for the pitch, the gym or match day. Player fit. €25 each, delivered worldwide.",
+      "County training vests for the pitch, the gym or match day. Player fit. €27.95 each or any 2 for €50, delivered worldwide.",
     seoTitle: "GAA Training Vests | Dublin, Kerry & More",
     seoDescription:
-      "County GAA training vests for Dublin, Kerry, Mayo, Tyrone, Galway, Cavan, Offaly, Derry and Tipperary. €25 each. Worldwide delivery, free over €49.",
+      "County GAA training vests for Dublin, Kerry, Mayo, Tyrone, Galway, Cavan, Offaly, Derry and Tipperary. €27.95 each. Worldwide delivery, free over €49.",
     keywords: ["GAA training vest", "GAA vest", "Dublin GAA vest", "Kerry GAA vest", "county training vest"],
-    priceFrom: 25,
+    priceFrom: 27.95,
   },
   {
     slug: "afl-jerseys",
@@ -123,12 +123,12 @@ export const COLLECTIONS: CollectionDef[] = [
     category: "afl",
     h1: "AFL Jerseys",
     intro:
-      "Aussie Rules jerseys: home and away jerseys from Brisbane, Carlton, Collingwood, Geelong, Gold Coast, GWS Giants, St Kilda and Sydney, Indigenous designs from Adelaide, Brisbane, Carlton, Collingwood, Essendon, Fremantle, Gold Coast, GWS Giants, Hawthorn, Melbourne, North Melbourne, Port Adelaide, St Kilda and the Western Bulldogs, plus women's AFLW home, Indigenous and Pride jerseys from clubs including Sydney and Port Adelaide. Sleeveless, regular fit. €25 each, delivered worldwide.",
+      "Aussie Rules jerseys: home and away jerseys from Brisbane, Carlton, Collingwood, Geelong, Gold Coast, GWS Giants, St Kilda and Sydney, Indigenous designs from Adelaide, Brisbane, Carlton, Collingwood, Essendon, Fremantle, Gold Coast, GWS Giants, Hawthorn, Melbourne, North Melbourne, Port Adelaide, St Kilda and the Western Bulldogs, plus women's AFLW home, Indigenous and Pride jerseys from clubs including Sydney and Port Adelaide. Sleeveless, regular fit. €27.95 each or any 2 for €50, delivered worldwide.",
     seoTitle: "AFL Jerseys | Ireland, UK & Worldwide Delivery",
     seoDescription:
-      "AFL jerseys from Adelaide, Carlton, Collingwood, Geelong, Gold Coast, GWS Giants, St Kilda and more, with Indigenous designs. €25 each, free delivery over €49.",
+      "AFL jerseys from Adelaide, Carlton, Collingwood, Geelong, Gold Coast, GWS Giants, St Kilda and more, with Indigenous designs. €27.95 each, free delivery over €49.",
     keywords: ["AFL jersey", "AFL jerseys Ireland", "Aussie Rules jersey", "AFL Indigenous jersey", "Collingwood jersey", "Adelaide Crows jersey", "GWS Giants jersey", "St Kilda Indigenous jersey", "Carlton Indigenous jersey", "Gold Coast Suns jersey", "Brisbane Lions jersey", "Melbourne Demons jersey", "North Melbourne jersey", "Sydney Swans jersey", "Geelong Cats jersey", "Essendon jersey", "AFLW jersey", "AFLW Pride jersey", "women's AFL jersey"],
-    priceFrom: 25,
+    priceFrom: 27.95,
   },
 ];
 
@@ -138,7 +138,7 @@ export const CATEGORIES: { key: CategoryKey; label: string; h1: string; descript
     label: "Football Shirts",
     h1: "Retro Football Shirts",
     description:
-      "Retro football shirts and jerseys from Ireland, the Premier League and Europe, plus kids football kits. From €25. Worldwide delivery, free over €49.",
+      "Retro football shirts and jerseys from Ireland, the Premier League and Europe, plus kids football kits. From €27.95. Worldwide delivery, free over €49.",
   },
   {
     key: "gaa",

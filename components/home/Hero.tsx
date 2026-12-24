@@ -47,7 +47,7 @@ export default function Hero() {
             </h1>
             <p className="text-[#404040] text-base sm:text-lg max-w-md mb-8 leading-relaxed">
               Classic Ireland, Premier League and European shirts, county GAA jerseys and training
-              vests. From €25, delivered worldwide.
+              vests. From €27.95, or 2 for €50 on plain shirts and vests. Delivered worldwide.
             </p>
             <div className="flex flex-wrap gap-4 items-center">
               <Link

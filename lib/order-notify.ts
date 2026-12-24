@@ -46,6 +46,8 @@ export interface OrderRecord {
     country: string;
   };
   items: OrderItem[];
+  /** Taken off by the 2 for €50 offer, in euro, when it applied. */
+  discount?: string;
   currency: string;
   total: string;
 }
@@ -62,6 +64,11 @@ function itemLines(items: OrderItem[]): string {
   return items
     .map((i) => `  • ${i.quantity} × ${i.title} — size ${i.size}${i.unitPrice ? ` — €${i.unitPrice} each` : ""}`)
     .join("\n");
+}
+
+/** "2 for €50 offer: −€5.90", or null when the offer didn't apply. */
+function discountLine(o: OrderRecord): string | null {
+  return Number(o.discount) > 0 ? `2 for €50 offer: −€${Number(o.discount).toFixed(2)}` : null;
 }
 
 function addressBlock(o: OrderRecord): string {
@@ -83,6 +90,7 @@ export function buildShopText(o: OrderRecord): string {
     "",
     "Items:",
     itemLines(o.items),
+    ...(discountLine(o) ? [`  ${discountLine(o)}`] : []),
     "",
     "Ship to:",
     addressBlock(o),
@@ -118,6 +126,7 @@ export function buildCustomerHtml(o: OrderRecord): string {
   <h1 style="font-size:26px;margin:0 0 12px">Thanks for your order</h1>
   <p style="margin:0 0 20px;line-height:1.6">Hi ${esc(o.customer.name.split(" ")[0] || "there")}, we've got your order and we're getting it ready. Your reference is <strong>${esc(o.reference)}</strong>.</p>
   <table style="width:100%;border-collapse:collapse;margin:0 0 20px">${rows}</table>
+  ${discountLine(o) ? `<p style="margin:0 0 6px;color:#0A7A44">${esc(discountLine(o)!)}</p>` : ""}
   <p style="margin:0 0 6px"><strong>Total paid:</strong> ${esc(o.currency)} ${esc(o.total)}</p>
   <p style="margin:0 0 4px"><strong>Delivering to:</strong></p>
   <p style="margin:0 0 24px;line-height:1.6;color:#374151">${esc(addressBlock(o)).replace(/\n/g, "<br>")}</p>
@@ -229,7 +238,7 @@ export async function notifyOrder(order: OrderRecord): Promise<NotifyResult> {
       to: order.customer.email,
       replyTo: shopTo,
       subject: `Your Ériu Sports order ${order.reference}`,
-      text: `Thanks for your order.\n\nReference: ${order.reference}\nTotal: ${order.currency} ${order.total}\n\nItems:\n${itemLines(order.items)}\n\nDelivering to:\n${addressBlock(order)}\n\nOrders to Ireland and the UK usually arrive within 10–16 days. Busy times like Christmas can add a few days, and times to other countries vary.`,
+      text: `Thanks for your order.\n\nReference: ${order.reference}\nTotal: ${order.currency} ${order.total}\n\nItems:\n${itemLines(order.items)}${discountLine(order) ? `\n  ${discountLine(order)}` : ""}\n\nDelivering to:\n${addressBlock(order)}\n\nOrders to Ireland and the UK usually arrive within 10–16 days. Busy times like Christmas can add a few days, and times to other countries vary.`,
       html: buildCustomerHtml(order),
     });
   }

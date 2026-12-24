@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { Metadata } from 'next';
 import { pageTitle, clipDescription } from '@/lib/seo';
 import { getProductBySlug, getRelatedProducts, toCard, getPlayerBySlug, getClubBySlug, allProducts, type ProductDetails } from '@/lib/products';
+import OfferNote from '@/components/OfferNote';
 import { getCollectionBySlug, DELIVERY, FREE_DELIVERY_OVER, MARKET_COUNTRIES, SHIPPING_FEE } from '@/lib/collections';
 import ProductCard from '@/components/catalog/ProductCard';
 import AddToCartForm from './AddToCartForm';
@@ -235,6 +236,7 @@ export default async function ProductDetail({ params }: ProductPageProps) {
               <PriceDisplay eurPrice={product.price} />
               <span className="text-sm text-gray-500">Free delivery on orders over €49</span>
             </div>
+            <OfferNote price={product.price} long />
 
             <div className="mt-6 space-y-4 text-base text-gray-700 leading-relaxed">
               {product.description.split(/\n\n+/).map((para, i) => (

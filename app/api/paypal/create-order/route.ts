@@ -70,7 +70,11 @@ export async function POST(req: Request) {
       soft_descriptor: "ERIUSPORTS",
       amount: {
         ...eur(priced.total),
-        breakdown: { item_total: eur(priced.itemTotal), shipping: eur(priced.shipping) },
+        breakdown: {
+          item_total: eur(priced.itemTotal),
+          shipping: eur(priced.shipping),
+          ...(priced.discount > 0 && { discount: eur(priced.discount) }),
+        },
       },
       items: priced.lines.map((l) => ({
         name: l.title.slice(0, 127),

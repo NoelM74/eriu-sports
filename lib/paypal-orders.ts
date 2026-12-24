@@ -202,6 +202,7 @@ export function recordFromOrder(order: PayPalOrder, contact: { email?: string; p
       country: addr.country_code || '',
     },
     items,
+    discount: unit.amount?.breakdown?.discount?.value,
     currency: capture.currency,
     total: capture.amount,
   };

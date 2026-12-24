@@ -5,16 +5,19 @@ import Link from "next/link";
 import { useCart } from "@/lib/cart-context";
 import ChristmasNotice from "@/components/ChristmasNotice";
 import { useCurrency } from "@/lib/currency-context";
+import { PAIR_PRICE } from "@/lib/offer";
 import { calculateShipping } from "@/lib/shipping";
 import { sizeLabel } from "@/lib/size-chart";
 
 export default function CartPage() {
-  const { items, cartTotal, removeItem, updateQty } = useCart();
+  const { items, cartSubtotal, cartDiscount, cartTotal, oneFromPair, removeItem, updateQty } = useCart();
   const { convertPrice, formatPrice } = useCurrency();
   const shippingInfo = calculateShipping(cartTotal, undefined, items.length > 0 && items.every((i) => i.product.test));
-  const convertedCartTotal = convertPrice(cartTotal);
+  const convertedSubtotal = convertPrice(cartSubtotal);
+  const convertedDiscount = convertPrice(cartDiscount);
+  const pairPrice = formatPrice(convertPrice(PAIR_PRICE)).replace(/\.00$/, "");
   const convertedShipping = shippingInfo.cost > 0 ? convertPrice(shippingInfo.cost) : 0;
-  const convertedTotal = convertedCartTotal + convertedShipping;
+  const convertedTotal = convertedSubtotal - convertedDiscount + convertedShipping;
 
   if (items.length === 0) {
     return (
@@ -126,8 +129,14 @@ export default function CartPage() {
           <dl className="mt-6 space-y-4">
             <div className="flex items-center justify-between">
               <dt className="text-sm text-gray-600">Subtotal</dt>
-              <dd className="text-sm font-medium text-gray-900">{formatPrice(convertedCartTotal)}</dd>
+              <dd className="text-sm font-medium text-gray-900">{formatPrice(convertedSubtotal)}</dd>
             </div>
+            {cartDiscount > 0 && (
+              <div className="flex items-center justify-between text-sm text-[#0A7A44]">
+                <dt>2 for {pairPrice} offer</dt>
+                <dd className="font-medium">−{formatPrice(convertedDiscount)}</dd>
+              </div>
+            )}
             <div className="border-t border-gray-200 pt-4 flex items-center justify-between">
               <dt className="flex items-center text-sm text-gray-600">
                 <span>Shipping estimate</span>
@@ -145,6 +154,14 @@ export default function CartPage() {
               <dd className="text-base font-bold text-[#0F2131]">{formatPrice(convertedTotal)}</dd>
             </div>
           </dl>
+
+          {oneFromPair && (
+            <p className="mt-6 border border-[#0A7A44]/30 bg-white px-3 py-2 text-sm text-gray-800">
+              <strong className="text-[#0A7A44]">2 for {pairPrice}.</strong> Add one more plain football shirt, GAA
+              training vest or AFL jersey to get the offer.{" "}
+              <Link href="/catalog" className="text-[#1C7C83] underline underline-offset-4">Keep shopping</Link>
+            </p>
+          )}
 
           <ChristmasNotice className="mt-6" />
 

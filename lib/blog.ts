@@ -111,7 +111,7 @@ export const POSTS: BlogPost[] = [
         paragraphs: [
           "We have Villa's 1990-92 home with McGrath 5 on the back, €35. It's a fan-style print, as names weren't printed on league shirts then.",
           "His Italia 90 jerseys are here too, home and away, with the 7 he wore that summer. So are his USA 94 jerseys, home and away, with the 5, and the 1992-94 home. They're €35 each.",
-          "United's 1985-86 home and away come with his 5 on the back, €35, or plain at €25. Sizes run S to 2XL.",
+          "United's 1985-86 home and away come with his 5 on the back, €35, or plain at €27.95. Sizes run S to 2XL.",
         ],
       },
     ],
@@ -198,7 +198,7 @@ export const POSTS: BlogPost[] = [
         heading: "Where the beer went",
         paragraphs: [
           "Carlsberg is still Liverpool's official beer, with a deal running to 2034, but it hasn't been on the front of the shirt since 2010.",
-          "Every shirt here has the sponsor on the front, as in the photos. Plain shirts are €25 and named ones €35, in sizes S to 2XL.",
+          "Every shirt here has the sponsor on the front, as in the photos. Plain shirts are €27.95, or any 2 for €50, and named ones are €35, in sizes S to 2XL.",
         ],
       },
     ],
@@ -345,7 +345,7 @@ export const POSTS: BlogPost[] = [
       {
         heading: "Why people buy fan replicas",
         paragraphs: [
-          "Price, mostly. Our retro shirts are €25 plain and €35 with a name and number, while an original of a famous shirt can cost several times that.",
+          "Price, mostly. Our retro shirts are €27.95 plain and €35 with a name and number, while an original of a famous shirt can cost several times that.",
           "They're new, so you get a clean shirt in the size you want, S to 2XL. You can wash it and wear it to a match without worrying about a 30-year-old shirt.",
         ],
       },
@@ -1577,7 +1577,7 @@ export const POSTS: BlogPost[] = [
       {
         heading: "Which shirt?",
         paragraphs: [
-          "We stock the 1998-99 Nintendo home and the 1999-2000 Toyota home, plain for €25 or printed BATISTUTA 9 or RUI COSTA 10 for €35. Both wore those numbers in those seasons.",
+          "We stock the 1998-99 Nintendo home and the 1999-2000 Toyota home, plain for €27.95 or printed BATISTUTA 9 or RUI COSTA 10 for €35. Both wore those numbers in those seasons.",
           "There's also the 1992-93 home with 7UP, and two Sammontana shirts from the mid-90s. Sizes run S to 2XL.",
         ],
       },
@@ -1633,7 +1633,7 @@ export const POSTS: BlogPost[] = [
       {
         heading: "Plain or Cantona 7",
         paragraphs: [
-          "We stock the shirt plain for €25, or printed CANTONA 7, his number at United, for €35. Sizes run S to 2XL. If you want the Treble shirt from five years later, that's on the site too.",
+          "We stock the shirt plain for €27.95, or printed CANTONA 7, his number at United, for €35. Sizes run S to 2XL. If you want the Treble shirt from five years later, that's on the site too.",
           "There's a kids kit too, shirt and shorts in sizes for ages 2 to 13, for €30.",
         ],
       },
@@ -1694,7 +1694,7 @@ export const POSTS: BlogPost[] = [
       {
         heading: "Sizes",
         paragraphs: [
-          "The adult shirt is €25, in sizes S to 2XL. There's a kids kit too, shirt and shorts for €30, and the red and white 1992-94 home from the cup double season.",
+          "The adult shirt is €27.95, in sizes S to 2XL. There's a kids kit too, shirt and shorts for €30, and the red and white 1992-94 home from the cup double season.",
         ],
       },
     ],
@@ -1762,7 +1762,7 @@ export const POSTS: BlogPost[] = [
       },
       {
         heading: "Side by side",
-        paragraphs: ["All four are €25, in sizes S to 2XL."],
+        paragraphs: ["They're €27.95 each or any 2 for €50, in sizes S to 2XL."],
         bullets: [
           "Italia 90 home: deep green, white V-neck, Opel.",
           "1992-94 home: white shoulder bars, Opel, the road to America.",
@@ -1822,7 +1822,7 @@ export const POSTS: BlogPost[] = [
         heading: "The shirts",
         paragraphs: [
           "The home is sky blue with a black band across the chest, edged in white, a black and white collar and Cirio in black, with the club eagle on the band. The away is black with sky blue panels.",
-          "Alessandro Nesta was at the back, Nedvěd in midfield, Roberto Mancini in the 10 and Salas up front. We stock the home plain for €25, or printed NESTA 13, NEDVED 18, MANCINI 10 or SALAS 9 for €35. Sizes run S to 2XL.",
+          "Alessandro Nesta was at the back, Nedvěd in midfield, Roberto Mancini in the 10 and Salas up front. We stock the home plain for €27.95, or printed NESTA 13, NEDVED 18, MANCINI 10 or SALAS 9 for €35. Sizes run S to 2XL.",
         ],
       },
     ],
@@ -1894,7 +1894,7 @@ export const POSTS: BlogPost[] = [
       {
         heading: "The shirt",
         paragraphs: [
-          "Red with white side panels, Carlsberg across the chest and gold 'Istanbul 2005' final embroidery. We have it plain for €25 or printed GERRARD 8 for €35, in sizes S to 2XL.",
+          "Red with white side panels, Carlsberg across the chest and gold 'Istanbul 2005' final embroidery. We have it plain for €27.95 or printed GERRARD 8 for €35, in sizes S to 2XL.",
           "From the same season there's the yellow away, and there's the 2005-06 home, Liverpool's first shirt as European champions.",
         ],
       },

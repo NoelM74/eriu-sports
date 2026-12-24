@@ -3,6 +3,7 @@
  * stock and delivery always come from the catalogue here, never from the browser.
  */
 import { getProductBySlug } from './products';
+import { pairDiscount } from './offer';
 import { calculateShipping } from './shipping';
 import { orderSize } from './size-chart';
 
@@ -24,7 +25,10 @@ export interface PricedLine {
 
 export interface PricedOrder {
   lines: PricedLine[];
+  /** Items at their listed prices, before the offer. */
   itemTotal: number;
+  /** Taken off by the 2 for €50 offer. */
+  discount: number;
   shipping: number;
   total: number;
 }
@@ -63,9 +67,10 @@ export function priceBasket(raw: unknown): PricedOrder {
   });
 
   const itemTotal = round(lines.reduce((sum, l) => sum + l.unitPrice * l.quantity, 0));
+  const discount = pairDiscount(lines.map((l) => ({ price: l.unitPrice, quantity: l.quantity })));
   const testOnly = lines.every((l) => getProductBySlug(l.slug)?.test);
-  const shipping = calculateShipping(itemTotal, undefined, testOnly).cost;
-  return { lines, itemTotal, shipping, total: round(itemTotal + shipping) };
+  const shipping = calculateShipping(round(itemTotal - discount), undefined, testOnly).cost;
+  return { lines, itemTotal, discount, shipping, total: round(itemTotal - discount + shipping) };
 }
 
 export { REGION_REQUIRED } from './regions';

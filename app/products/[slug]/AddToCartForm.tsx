@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import { ShoppingCart, Heart, X } from 'lucide-react';
 import { useCart } from '@/lib/cart-context';
+import { pairDiscount } from '@/lib/offer';
 import { useCurrency } from '@/lib/currency-context';
 import { Product } from '@/lib/products';
 import SizeChart from '@/components/SizeChart';
@@ -26,8 +27,8 @@ export default function AddToCartForm({ product, sizes, christmas }: AddToCartFo
     const [addedToWishlist, setAddedToWishlist] = useState(false);
     const [showSizeChart, setShowSizeChart] = useState(false);
 
-    const convertedPrice = convertPrice(product.price);
-    const totalPrice = convertedPrice * quantity;
+    const totalPrice =
+        convertPrice(product.price) * quantity - convertPrice(pairDiscount([{ price: product.price, quantity }]));
 
     const handleAddToCart = (e: React.FormEvent) => {
         e.preventDefault();

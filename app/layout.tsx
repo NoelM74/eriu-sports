@@ -19,7 +19,7 @@ const lexend = Lexend({
 
 const SITE = "https://eriusports.com";
 const DESCRIPTION =
-  "Retro football shirts, county GAA jerseys, GAA training vests and AFL jerseys. From €25. €5 delivery worldwide, free over €49.";
+  "Retro football shirts, county GAA jerseys, GAA training vests and AFL jerseys. From €27.95. €5 delivery worldwide, free over €49.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),

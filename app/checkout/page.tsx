@@ -7,6 +7,7 @@ import { useCart } from "@/lib/cart-context";
 import { useCurrency } from "@/lib/currency-context";
 import StripePaymentForm from "@/components/checkout/StripePaymentForm";
 import PayPalPaymentForm from "@/components/checkout/PayPalPaymentForm";
+import { PAIR_PRICE } from "@/lib/offer";
 import { calculateShipping } from "@/lib/shipping";
 import { sizeLabel } from "@/lib/size-chart";
 import { REGION_REQUIRED } from "@/lib/regions";
@@ -79,7 +80,7 @@ function validateForm(fields: FormFields): FormErrors {
 }
 
 export default function CheckoutPage() {
-  const { items, cartTotal, clearCart } = useCart();
+  const { items, cartSubtotal, cartDiscount, cartTotal, clearCart } = useCart();
   const { convertPrice, formatPrice } = useCurrency();
 
   const [isSuccess, setIsSuccess] = useState(false);
@@ -252,9 +253,10 @@ export default function CheckoutPage() {
 
   const shippingInfo = calculateShipping(cartTotal, undefined, items.length > 0 && items.every((i) => i.product.test));
   const shippingCost = shippingInfo.cost;
-  const convertedCartTotal = convertPrice(cartTotal);
+  const convertedSubtotal = convertPrice(cartSubtotal);
+  const convertedDiscount = convertPrice(cartDiscount);
   const convertedShipping = convertPrice(shippingCost);
-  const convertedTotal = convertPrice(cartTotal + shippingCost);
+  const convertedTotal = convertedSubtotal - convertedDiscount + convertedShipping;
   const orderTotal = Math.round((cartTotal + shippingCost) * 100) / 100;
 
   const handleField = (
@@ -673,9 +675,9 @@ export default function CheckoutPage() {
                         />
                       )}
                     </div>
-                    <div className="ml-4 flex-1 flex flex-col pt-1">
-                      <div className="flex justify-between">
-                        <span className="text-sm font-bold text-[#0F2131] truncate max-w-[200px]">
+                    <div className="ml-4 min-w-0 flex-1 flex flex-col pt-1">
+                      <div className="flex justify-between gap-3">
+                        <span className="min-w-0 text-sm font-bold text-[#0F2131] truncate">
                           {item.product.title}
                         </span>
                         <span className="text-sm font-medium text-gray-900">
@@ -693,8 +695,14 @@ export default function CheckoutPage() {
               <dl className="space-y-4 text-sm text-gray-600">
                 <div className="flex justify-between">
                   <dt>Subtotal</dt>
-                  <dd className="font-medium text-gray-900">{formatPrice(convertedCartTotal)}</dd>
+                  <dd className="font-medium text-gray-900">{formatPrice(convertedSubtotal)}</dd>
                 </div>
+                {cartDiscount > 0 && (
+                  <div className="flex justify-between text-[#0A7A44]">
+                    <dt>2 for {formatPrice(convertPrice(PAIR_PRICE)).replace(/\.00$/, "")} offer</dt>
+                    <dd className="font-medium">−{formatPrice(convertedDiscount)}</dd>
+                  </div>
+                )}
                 <div className="flex justify-between">
                   <dt>Shipping</dt>
                   <dd className="font-medium text-gray-900">

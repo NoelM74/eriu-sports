@@ -60,11 +60,11 @@ Read this first. It records how the site is run, how we write everything, and th
 
 | Product | Price |
 |---|---|
-| Retro football shirt (plain) | €25 |
+| Retro football shirt (plain) | €27.95 (user, 24 December 2026; was €25) |
 | Retro football shirt (named/numbered) | €35 |
 | GAA jerseys | €29.95 |
-| GAA training vests | €25 |
-| AFL jerseys | €25 |
+| GAA training vests | €27.95 (user, 24 December 2026; was €25) |
+| AFL jerseys | €27.95 (user, 24 December 2026; was €25) |
 | Kids football kits | €30 |
 | Kids football kits (named/numbered) | €35 (user, 25 November 2026) |
 | Current-season adult shirts, named (e.g. Parrott) | €30 (user, 25 November 2026) |
@@ -72,6 +72,7 @@ Read this first. It records how the site is run, how we write everything, and th
 | Retro long-sleeve goalkeeper shirt (numbered) | €35 (user, 21 December 2026: Man United 1992-93 with a 1 on the back) |
 | Kids GAA jerseys (when added) | €25 |
 
+- **2 for €50** (user, 24 December 2026): any two items priced €27.95 (plain football shirts, GAA training vests, AFL jerseys) cost €50, on every pair, mixed. The rule lives in `lib/offer.ts`; the price itself marks an item as in the offer, so a new product at €27.95 joins it. The server works it out in `lib/order-pricing.ts`; PayPal gets it as `breakdown.discount`, Stripe as `metadata[discount]`, and it shows in the bag, checkout and order emails. A returned or out-of-stock item from a pair is refunded at €25 (Terms section 3). Never explain the price rise on the site.
 - Supplier imports: no long sleeves, no seasons starting 2010 or later, no photos showing a person wearing the shirt. Don't duplicate existing products (plain and named versions of the same shirt are allowed).
 - The user's own photos may be current-season (e.g. 2025/26, 2026/27).
 - "New Season" badge only when the title contains 2026 or 2027 (current season is 2026-27).
