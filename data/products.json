@@ -20335,5 +20335,37 @@
       "XL",
       "2XL"
     ]
+  },
+  {
+    "id": "900000253",
+    "title": "Everton 1995 FA Cup Final Home Shirt",
+    "slug": "everton-1995-fa-cup-final-home-shirt",
+    "description": "Everton's blue home shirt from the 1995 FA Cup final, with \"F.A. Cup Final 1995\" embroidered in white above the crest. The collar has thin blue and white stripes, and the neck and single-button placket are black. NEC is across the chest in white, and Everton's name is woven faintly into the fabric.\n\nEverton had started the 1994-95 season badly and spent it fighting relegation. On 20 May 1995 they beat Manchester United 1-0 at Wembley. Graham Stuart's shot came back off the crossbar and Paul Rideout headed it in. The design stayed on as the home shirt the season after, but without the NEC logo.\n\nNo name or number on the back. Sizes S to 2XL; the size guide has measurements.",
+    "price": 27.95,
+    "images": [
+      "/images/premier-league-classics/everton-1995-fa-cup-final-home-shirt-front.webp",
+      "/images/premier-league-classics/everton-1995-fa-cup-final-home-shirt-back.webp",
+      "/images/premier-league-classics/everton-1995-fa-cup-final-home-shirt-detail.webp",
+      "/images/premier-league-classics/everton-1995-fa-cup-final-home-shirt-crest.webp",
+      "/images/premier-league-classics/everton-1995-fa-cup-final-home-shirt-sponsor.webp"
+    ],
+    "collection": "Premier League Classics",
+    "currency": "EUR",
+    "details": {
+      "team": "Everton FC",
+      "season": "1994-95",
+      "kit": "Home",
+      "sponsor": "NEC",
+      "colours": "Blue / White / Black",
+      "fit": "Regular fit, true to size",
+      "condition": "New"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
   }
 ]

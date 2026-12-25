@@ -29,7 +29,7 @@ const PHRASES: [RegExp, string][] = [
 /** Short forms and other words people type. */
 const ALIASES: Record<string, string> = {
   utd: 'united', mufc: 'manchester-united', mcfc: 'manchester-city', lfc: 'liverpool', thfc: 'tottenham', nufc: 'newcastle',
-  spurs: 'tottenham', gunners: 'arsenal', reds: 'liverpool', hammers: 'west-ham', bohs: 'bohemians',
+  spurs: 'tottenham', gunners: 'arsenal', toffees: 'everton', reds: 'liverpool', hammers: 'west-ham', bohs: 'bohemians',
   roi: 'republic-ireland', eire: 'republic-ireland', irish: 'ireland', barca: 'barcelona', juve: 'juventus',
   r9: 'nazario', cr7: 'cristiano',
   holland: 'netherlands', dutch: 'netherlands',
