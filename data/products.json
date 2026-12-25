@@ -20701,5 +20701,39 @@
       "XL",
       "2XL"
     ]
+  },
+  {
+    "id": "900000264",
+    "title": "Ireland 2026 Goalkeeper Kids Kit – Kelleher 1",
+    "slug": "ireland-2026-goalkeeper-kids-kit-kelleher-1",
+    "description": "A kids version of Ireland's 2026 goalkeeper kit, printed KELLEHER 1 on the back in black. Bright yellow with a brushed tonal pattern, a black crew neck and black cuffs. Sky is across the chest in black, and there's a small black shamrock below the collar on the back. The matching yellow shorts carry the crest.\n\nCork man Caoimhín Kelleher wears 1 for Ireland. In November 2024 he saved a penalty against Finland in the Nations League. Later that month he saved one from Kylian Mbappé for Liverpool.\n\nShirt and shorts; socks aren't included.",
+    "price": 35,
+    "images": [
+      "/images/kids-kits/ireland-2026-goalkeeper-kids-kit-kelleher-1-back.webp",
+      "/images/kids-kits/ireland-2026-goalkeeper-kids-kit-kelleher-1-front.webp",
+      "/images/kids-kits/ireland-2026-goalkeeper-kids-kit-kelleher-1-print.webp"
+    ],
+    "collection": "Kids Football Kits",
+    "currency": "EUR",
+    "details": {
+      "team": "Republic of Ireland",
+      "season": "2026",
+      "kit": "Goalkeeper",
+      "sponsor": "Sky",
+      "colours": "Yellow / Black",
+      "fit": "Kids sizes, ages 2 to 13. Go by height rather than age",
+      "condition": "New",
+      "print": "Kelleher 1",
+      "player": "Caoimhín Kelleher"
+    },
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
   }
 ]
