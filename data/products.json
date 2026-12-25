@@ -20634,5 +20634,40 @@
       "XL",
       "2XL"
     ]
+  },
+  {
+    "id": "900000262",
+    "title": "Ireland 2026 Home Kids Kit – McCabe 11",
+    "slug": "ireland-2026-home-kids-kit-mccabe-11",
+    "description": "A kids version of Ireland's 2026 home kit, printed MCCABE 11 on the back in white. Deep green with a white V-neck, orange and white trim on the collar and cuffs, and a shamrock below the collar on the back. Sky is across the front. The green shorts have white side panels, the crest and a white 11.\n\nKatie McCabe captains Ireland and wears 11. She scored the only goal away to Poland in the first leg of the Women's World Cup play-off. Four days later Ireland won 2-0 in front of 50,549 at the Aviva, and they're going to Brazil in 2027.\n\nShirt and shorts; socks aren't included.",
+    "price": 35,
+    "images": [
+      "/images/kids-kits/ireland-2026-home-kids-kit-mccabe-11-back.webp",
+      "/images/kids-kits/ireland-2026-home-kids-kit-mccabe-11-front.webp",
+      "/images/kids-kits/ireland-2026-home-kids-kit-mccabe-11-print.webp",
+      "/images/kids-kits/ireland-2026-home-kids-kit-mccabe-11-shorts.webp"
+    ],
+    "collection": "Kids Football Kits",
+    "currency": "EUR",
+    "details": {
+      "team": "Republic of Ireland",
+      "season": "2026",
+      "kit": "Home",
+      "sponsor": "Sky",
+      "colours": "Green / White / Orange",
+      "fit": "Kids sizes, ages 2 to 13. Go by height rather than age",
+      "condition": "New",
+      "print": "McCabe 11",
+      "player": "Katie McCabe"
+    },
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
   }
 ]
