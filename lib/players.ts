@@ -66,5 +66,7 @@ export const PLAYER_BIOS: Record<string, string> = {
     "Top scorer at Euro 88 with five goals, including a hat-trick against England and the volley in the final. He won the Ballon d'Or in 1988, 1989 and 1992.",
   'diego-maradona':
     "Argentina's 1986 World Cup-winning captain, who led Napoli to their first two Serie A titles, in 1987 and 1990.",
+  'fernando-torres':
+    "Captained Atlético Madrid as a teenager and joined Liverpool in 2007. He scored the winner in the Euro 2008 final and won the World Cup with Spain in 2010.",
   'lionel-messi': "Barcelona's all-time top scorer, who came through the club's academy.",
 };

@@ -20566,5 +20566,73 @@
       "XL",
       "2XL"
     ]
+  },
+  {
+    "id": "900000260",
+    "title": "Spain 2010 World Cup Final Kids Kit – Iniesta 6",
+    "slug": "spain-2010-world-cup-final-kids-kit-iniesta-6",
+    "description": "Spain's navy 2010 World Cup final kit, in kids sizes, with A. INIESTA 6 on the back in yellow. The shirt has a red-trimmed V-neck, with red and yellow stripes on the shoulders and cuffs. \"Netherlands-Spain, July 11.2010, Johannesburg\" is printed under the crest, with a 6 on the other side of the chest. The navy shorts have red and yellow stripes, a 6 and a small Spanish flag.\n\nIniesta wore the 6 that night in Johannesburg. The final was still 0-0 after 115 minutes. A minute later he scored the only goal, and he was named man of the match.\n\nShirt and shorts; socks aren't included.",
+    "price": 35,
+    "images": [
+      "/images/kids-kits/spain-2010-world-cup-final-kids-kit-iniesta-6-back.webp",
+      "/images/kids-kits/spain-2010-world-cup-final-kids-kit-iniesta-6-front.webp",
+      "/images/kids-kits/spain-2010-world-cup-final-kids-kit-iniesta-6-print.webp",
+      "/images/kids-kits/spain-2010-world-cup-final-kids-kit-iniesta-6-shorts.webp"
+    ],
+    "collection": "Kids Football Kits",
+    "currency": "EUR",
+    "details": {
+      "team": "Spain",
+      "season": "2010",
+      "kit": "Away",
+      "colours": "Navy / Red / Yellow",
+      "fit": "Kids sizes, ages 2 to 13. Go by height rather than age",
+      "condition": "New",
+      "print": "Iniesta 6",
+      "player": "Andrés Iniesta"
+    },
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
+  },
+  {
+    "id": "900000261",
+    "title": "Spain 2010 World Cup Final Kids Kit – Torres 9",
+    "slug": "spain-2010-world-cup-final-kids-kit-torres-9",
+    "description": "Spain's navy 2010 World Cup final kit, in kids sizes, with TORRES 9 on the back in yellow. The shirt has a red-trimmed V-neck, with red and yellow stripes on the shoulders and cuffs. \"Netherlands-Spain, July 11.2010, Johannesburg\" is printed under the crest, with a 9 on the other side of the chest. The navy shorts have red and yellow stripes, a 9 and a small Spanish flag.\n\nFernando Torres wore the 9 and came on for David Villa in extra time, with the final still 0-0. Two years earlier he had scored the winner against Germany in the Euro 2008 final.\n\nShirt and shorts; socks aren't included.",
+    "price": 35,
+    "images": [
+      "/images/kids-kits/spain-2010-world-cup-final-kids-kit-torres-9-back.webp",
+      "/images/kids-kits/spain-2010-world-cup-final-kids-kit-torres-9-front.webp",
+      "/images/kids-kits/spain-2010-world-cup-final-kids-kit-torres-9-print.webp",
+      "/images/kids-kits/spain-2010-world-cup-final-kids-kit-torres-9-shorts.webp"
+    ],
+    "collection": "Kids Football Kits",
+    "currency": "EUR",
+    "details": {
+      "team": "Spain",
+      "season": "2010",
+      "kit": "Away",
+      "colours": "Navy / Red / Yellow",
+      "fit": "Kids sizes, ages 2 to 13. Go by height rather than age",
+      "condition": "New",
+      "print": "Torres 9",
+      "player": "Fernando Torres"
+    },
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
   }
 ]
