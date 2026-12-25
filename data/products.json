@@ -20235,5 +20235,40 @@
       "XL",
       "2XL"
     ]
+  },
+  {
+    "id": "900000250",
+    "title": "Portugal 2016 Home Kids Kit – Ronaldo 7",
+    "slug": "portugal-2016-home-kids-kit-ronaldo-7",
+    "description": "Portugal's 2016 home kit in kids sizes, with Ronaldo 7 on the back in white. The shirt is red with darker red sleeves, a V-neck and green trim, and PORTUGAL is written across the back of the collar. The red shorts have a green stripe, the crest on one leg and a 7 on the other.\n\nThis is the kit from Euro 2016, Portugal's first major trophy. Ronaldo was captain and wore 7. He went off injured in the first half of the final, and Eder scored in extra time to beat France 1-0 in Paris.\n\nShirt and shorts; socks aren't included.",
+    "price": 35,
+    "images": [
+      "/images/kids-kits/portugal-2016-home-kids-kit-ronaldo-7-back.webp",
+      "/images/kids-kits/portugal-2016-home-kids-kit-ronaldo-7-front.webp",
+      "/images/kids-kits/portugal-2016-home-kids-kit-ronaldo-7-detail.webp",
+      "/images/kids-kits/portugal-2016-home-kids-kit-ronaldo-7-collar.webp",
+      "/images/kids-kits/portugal-2016-home-kids-kit-ronaldo-7-crest.webp"
+    ],
+    "collection": "Kids Football Kits",
+    "currency": "EUR",
+    "details": {
+      "team": "Portugal",
+      "season": "2016",
+      "kit": "Home",
+      "colours": "Red, dark red and green",
+      "fit": "Kids sizes, ages 2 to 13. Go by height rather than age",
+      "condition": "New",
+      "print": "Ronaldo 7",
+      "player": "Cristiano Ronaldo"
+    },
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
   }
 ]
