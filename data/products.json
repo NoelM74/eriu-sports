@@ -20134,5 +20134,38 @@
       "XL",
       "2XL"
     ]
+  },
+  {
+    "id": "900000247",
+    "title": "Manchester United 2005-06 Home Kids Kit – Ronaldo 7",
+    "slug": "manchester-united-2005-06-home-kids-kit-ronaldo-7",
+    "description": "United's 2005-06 home kit in kids sizes, printed RONALDO 7 on the back in white with a black edge. The red shirt has a black collar, white mesh panels at the shoulders and black trim on the cuffs. The crest sits in the middle of the chest, with Vodafone across the front in white. The white shorts have the crest on one leg and a black 7 on the other.\n\nUnited wore this home shirt for two seasons, 2004-05 and 2005-06. In February 2006 a young Cristiano Ronaldo scored the third goal as they beat Wigan 4-0 to win the League Cup. Shirt and shorts; socks aren't included.",
+    "price": 35,
+    "images": [
+      "/images/kids-kits/manchester-united-2005-06-home-kids-kit-ronaldo-7-back.webp",
+      "/images/kids-kits/manchester-united-2005-06-home-kids-kit-ronaldo-7-front.webp"
+    ],
+    "collection": "Kids Football Kits",
+    "currency": "EUR",
+    "details": {
+      "team": "Manchester United",
+      "season": "2005-06",
+      "kit": "Home",
+      "sponsor": "Vodafone",
+      "colours": "Red / White / Black",
+      "fit": "Kids sizes, ages 2 to 13. Go by height rather than age",
+      "condition": "New",
+      "print": "Ronaldo 7",
+      "player": "Cristiano Ronaldo"
+    },
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
   }
 ]
