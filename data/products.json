@@ -20398,5 +20398,38 @@
       "XL",
       "2XL"
     ]
+  },
+  {
+    "id": "900000255",
+    "title": "Manchester United 2002-03 Home Kids Kit – Beckham 7",
+    "slug": "manchester-united-2002-03-home-kids-kit-beckham-7",
+    "description": "Manchester United's red home kit from 2002-03 in kids sizes, with BECKHAM 7 on the back in white with a black edge. The round collar, cuffs and side panels are black. Vodafone is across the chest in white, with the crest above it. The white shorts have black side panels, the crest on one leg and a black 7 on the other.\n\nIt was David Beckham's last season at United. They won the league, his sixth title with the club, and he joined Real Madrid that summer.\n\nShirt and shorts; socks aren't included.",
+    "price": 35,
+    "images": [
+      "/images/kids-kits/manchester-united-2002-03-home-kids-kit-beckham-7-back.webp",
+      "/images/kids-kits/manchester-united-2002-03-home-kids-kit-beckham-7-front.webp"
+    ],
+    "collection": "Kids Football Kits",
+    "currency": "EUR",
+    "details": {
+      "team": "Manchester United",
+      "season": "2002-03",
+      "kit": "Home",
+      "sponsor": "Vodafone",
+      "colours": "Red / Black / White",
+      "fit": "Kids sizes, ages 2 to 13. Go by height rather than age",
+      "condition": "New",
+      "print": "Beckham 7",
+      "player": "David Beckham"
+    },
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
   }
 ]
