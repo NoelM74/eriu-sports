@@ -16,7 +16,7 @@ export const PLAYER_BIOS: Record<string, string> = {
   'thierry-henry':
     "Arsenal's all-time top scorer. He won two league titles with the club, including the unbeaten 2003-04 season.",
   'dennis-bergkamp':
-    'The Dutch forward joined Arsenal in 1995 and stayed 11 years, winning three league titles and four FA Cups.',
+    'The Dutch forward joined Arsenal in 1995 and stayed 11 years, winning three league titles and four FA Cups. He wore 10 for Holland at the 1994 World Cup.',
   'cristiano-ronaldo':
     'Came through at Sporting in Lisbon, then won three league titles and the 2008 Champions League at Manchester United before joining Real Madrid in 2009.',
   ronaldinho: "Brazil's magician. At Barcelona he won the 2006 Champions League and the 2005 Ballon d'Or.",
