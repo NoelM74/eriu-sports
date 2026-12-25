@@ -20463,5 +20463,40 @@
       "XL",
       "2XL"
     ]
+  },
+  {
+    "id": "900000257",
+    "title": "Real Madrid 2006-07 Away Kids Kit – Beckham 23",
+    "slug": "real-madrid-2006-07-away-kids-kit-beckham-23",
+    "description": "Real Madrid's black away kit from 2006-07 in kids sizes, with BECKHAM 23 on the back in white and a small crest inside each number. White panels curve down the front and back, and white stripes run over the shoulders. BenQ Siemens is across the chest in white. The black shorts have white stripes down the sides, a white 23 and the crest.\n\nIt was David Beckham's last season in Madrid. In January Fabio Capello said Beckham had played his last game for the club. A month later he was back in the team and scoring in a 2-1 win at Real Sociedad, and Real went on to win La Liga.\n\nShirt and shorts; socks aren't included.",
+    "price": 35,
+    "images": [
+      "/images/kids-kits/real-madrid-2006-07-away-kids-kit-beckham-23-back.webp",
+      "/images/kids-kits/real-madrid-2006-07-away-kids-kit-beckham-23-front.webp",
+      "/images/kids-kits/real-madrid-2006-07-away-kids-kit-beckham-23-print.webp",
+      "/images/kids-kits/real-madrid-2006-07-away-kids-kit-beckham-23-shorts.webp"
+    ],
+    "collection": "Kids Football Kits",
+    "currency": "EUR",
+    "details": {
+      "team": "Real Madrid",
+      "season": "2006-07",
+      "kit": "Away",
+      "sponsor": "BenQ Siemens",
+      "colours": "Black / White",
+      "fit": "Kids sizes, ages 2 to 13. Go by height rather than age",
+      "condition": "New",
+      "print": "Beckham 23",
+      "player": "David Beckham"
+    },
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
   }
 ]

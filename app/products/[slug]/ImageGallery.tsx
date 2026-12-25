@@ -16,12 +16,12 @@ interface ImageGalleryProps {
  */
 /**
  * Alt text for image search: the title and colours, plus which view it is when the
- * file name says so (-front, -back, -detail, -sponsor, -crest, -sleeve, -collar, -print); otherwise "view N".
+ * file name says so (-front, -back, -detail, -sponsor, -crest, -sleeve, -collar, -shorts, -print); otherwise "view N".
  */
 function photoAlt(title: string, src: string, idx: number): string {
   if (idx === 0) return title;
-  const view = src.match(/-(front|back|detail|sponsor|crest|sleeve|collar|print)\.webp$/)?.[1];
-  const label = { front: 'front', back: 'back', detail: 'close-up of the chest', sponsor: 'close-up of the sponsor', crest: 'close-up of the crest', sleeve: 'close-up of the sleeve', collar: 'close-up of the collar', print: 'close-up of the name and number' }[view ?? ''];
+  const view = src.match(/-(front|back|detail|sponsor|crest|sleeve|collar|shorts|print)\.webp$/)?.[1];
+  const label = { front: 'front', back: 'back', detail: 'close-up of the chest', sponsor: 'close-up of the sponsor', crest: 'close-up of the crest', sleeve: 'close-up of the sleeve', collar: 'close-up of the collar', shorts: 'close-up of the shorts', print: 'close-up of the name and number' }[view ?? ''];
   return `${title}, ${label ?? `view ${idx + 1}`}`;
 }
 
