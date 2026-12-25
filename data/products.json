@@ -20367,5 +20367,36 @@
       "XL",
       "2XL"
     ]
+  },
+  {
+    "id": "900000254",
+    "title": "Everton 1985 Cup Winners' Cup Final Home Shirt",
+    "slug": "everton-1985-cup-winners-cup-final-home-shirt",
+    "description": "Everton's blue home shirt from the 1984-85 season, with \"E.C.W. Cup Final Rotterdam 1985\" embroidered on the chest. White EFC letters sit above it, with the tower and laurels in gold thread. The V-neck is filled in with white, the collar and cuffs are white with navy stripes, and faint stripes run down the fabric. There's no sponsor.\n\nEverton's run to that final started against University College Dublin. They came from behind to beat Bayern Munich in the semi-final at Goodison, then beat Rapid Vienna 3-1 in Rotterdam. Andy Gray and Trevor Steven scored, and Ireland's Kevin Sheedy got the third. It was the club's first European trophy, and they won the league that season too.\n\nNo name or number on the back. Sizes S to 2XL; the size guide has measurements.",
+    "price": 27.95,
+    "images": [
+      "/images/premier-league-classics/everton-1985-cup-winners-cup-final-home-shirt-front.webp",
+      "/images/premier-league-classics/everton-1985-cup-winners-cup-final-home-shirt-back.webp",
+      "/images/premier-league-classics/everton-1985-cup-winners-cup-final-home-shirt-crest.webp",
+      "/images/premier-league-classics/everton-1985-cup-winners-cup-final-home-shirt-detail.webp",
+      "/images/premier-league-classics/everton-1985-cup-winners-cup-final-home-shirt-sleeve.webp"
+    ],
+    "collection": "Premier League Classics",
+    "currency": "EUR",
+    "details": {
+      "team": "Everton FC",
+      "season": "1984-85",
+      "kit": "Home",
+      "colours": "Blue / White / Navy",
+      "fit": "Regular fit, true to size",
+      "condition": "New"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
   }
 ]

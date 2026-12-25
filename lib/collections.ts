@@ -64,7 +64,7 @@ export const COLLECTIONS: CollectionDef[] = [
     seoTitle: "Retro Premier League Shirts | 90s Classics",
     seoDescription:
       "Retro football shirts from Arsenal, Liverpool, Man United, Chelsea, Spurs, Man City and more. From €27.95. Worldwide delivery, free over €49.",
-    keywords: ["retro football shirts", "90s football shirts", "retro Liverpool shirt", "retro Man United shirt", "retro Arsenal shirt", "retro Chelsea shirt", "retro Spurs shirt", "retro Man City shirt", "retro Leeds shirt", "retro Aston Villa shirt", "retro Everton shirt", "Everton 1995 FA Cup final shirt", "Paul McGrath Villa shirt", "Klinsmann Spurs shirt", "Robbie Keane Spurs shirt"],
+    keywords: ["retro football shirts", "90s football shirts", "retro Liverpool shirt", "retro Man United shirt", "retro Arsenal shirt", "retro Chelsea shirt", "retro Spurs shirt", "retro Man City shirt", "retro Leeds shirt", "retro Aston Villa shirt", "retro Everton shirt", "Everton 1995 FA Cup final shirt", "Everton 1985 shirt", "Paul McGrath Villa shirt", "Klinsmann Spurs shirt", "Robbie Keane Spurs shirt"],
     priceFrom: 27.95,
     featured: "manchester-united-1994-96-third-shirt",
   },
