@@ -20669,5 +20669,37 @@
       "XL",
       "2XL"
     ]
+  },
+  {
+    "id": "900000263",
+    "title": "Ireland 2026 Home Jersey – McCabe 11",
+    "slug": "ireland-2026-home-jersey-mccabe-11",
+    "description": "Ireland's 2026 home jersey, printed MCCABE 11 on the back in white. Deep green with a white V-neck, orange piping over the shoulders and orange and white trim on the collar and cuffs. Sky is across the front in white, and there's a shamrock below the collar on the back.\n\nKatie McCabe captains Ireland and wears 11. She scored Ireland's first goal at a Women's World Cup, straight from a corner against Canada in 2023. In December 2026 Ireland beat Poland in the play-off to reach the 2027 Women's World Cup in Brazil.\n\nSizes S to 2XL; the size guide has measurements.",
+    "price": 30,
+    "images": [
+      "/images/ireland-classics/ireland-2026-home-jersey-mccabe-11-back.webp",
+      "/images/ireland-classics/ireland-2026-home-jersey-mccabe-11-front.webp",
+      "/images/ireland-classics/ireland-2026-home-jersey-mccabe-11-print.webp"
+    ],
+    "collection": "Retro Ireland Jerseys",
+    "currency": "EUR",
+    "details": {
+      "team": "Republic of Ireland",
+      "season": "2026",
+      "kit": "Home",
+      "sponsor": "Sky",
+      "colours": "Green / White / Orange",
+      "fit": "Regular fit, true to size",
+      "condition": "New",
+      "print": "McCabe 11",
+      "player": "Katie McCabe"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
   }
 ]

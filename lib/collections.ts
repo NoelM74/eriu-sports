@@ -45,11 +45,11 @@ export const COLLECTIONS: CollectionDef[] = [
     h1: "Retro Ireland Jerseys",
     lead: "Euro 88, Italia 90, USA 94 and more. From €27.95.",
     intro:
-      "The Ireland jerseys everyone remembers from Euro 88, Italia 90 and USA 94, Northern Ireland's 1986 World Cup away jersey, and League of Ireland jerseys from Bohemians and Cork City. From €27.95, delivered worldwide.",
+      "The Ireland jerseys everyone remembers from Euro 88, Italia 90 and USA 94, Northern Ireland's 1986 World Cup away jersey, and League of Ireland jerseys from Bohemians and Cork City. Ireland's 2026 home jersey is here too, with McCabe 11 or Parrott 7. From €27.95, delivered worldwide.",
     seoTitle: "Retro Ireland Jerseys | Italia 90, USA 94 & Euro 88",
     seoDescription:
       "Retro Ireland jerseys from Euro 88, Italia 90 and USA 94, plus Northern Ireland 1986, Bohemians and Cork City. From €27.95. Free delivery over €49.",
-    keywords: ["retro Ireland jersey", "Ireland retro jersey", "vintage Ireland jersey", "retro Irish jersey", "retro Irish shirts", "Italia 90 jersey", "USA 94 Ireland jersey", "Euro 88 Ireland shirt", "Republic of Ireland retro kit", "Ireland retro soccer jersey", "Italia 90 Ireland jersey", "League of Ireland jersey", "Bohemians jersey", "Ireland 2026 jersey", "Troy Parrott Ireland jersey", "Parrott 7 jersey", "Cork City jersey", "retro Northern Ireland jersey", "Northern Ireland 1986 World Cup jersey", "Northern Ireland 1986 away shirt"],
+    keywords: ["retro Ireland jersey", "Ireland retro jersey", "vintage Ireland jersey", "retro Irish jersey", "retro Irish shirts", "Italia 90 jersey", "USA 94 Ireland jersey", "Euro 88 Ireland shirt", "Republic of Ireland retro kit", "Ireland retro soccer jersey", "Italia 90 Ireland jersey", "League of Ireland jersey", "Bohemians jersey", "Ireland 2026 jersey", "Katie McCabe Ireland jersey", "McCabe 11 jersey", "Ireland women's World Cup jersey", "Troy Parrott Ireland jersey", "Parrott 7 jersey", "Cork City jersey", "retro Northern Ireland jersey", "Northern Ireland 1986 World Cup jersey", "Northern Ireland 1986 away shirt"],
     priceFrom: 27.95,
     featured: "ireland-1990-italia-90-world",
   },
