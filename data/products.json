@@ -20431,5 +20431,37 @@
       "XL",
       "2XL"
     ]
+  },
+  {
+    "id": "900000256",
+    "title": "Real Madrid 2005-06 Home Shirt – Beckham 23",
+    "slug": "real-madrid-2005-06-home-shirt-beckham-23",
+    "description": "Real Madrid's white home shirt from 2005-06, with BECKHAM 23 on the back in black with a silver edge and a small crest inside each number. It has a white collar and V-neck, with black stripes over the shoulders and down the sleeves. Siemens is across the chest in black, and 'Realmadrid' is printed at the back hem.\n\nRaúl already had the 7 when David Beckham arrived in 2003, so he took 23, the number Michael Jordan wore. In 2005-06 he shared a dressing room with Zidane, Ronaldo, Roberto Carlos and a 19-year-old Sergio Ramos. Real finished second to Barcelona, and Zidane retired that summer.\n\nSizes S to 2XL; the size guide has measurements.",
+    "price": 35,
+    "images": [
+      "/images/european-world-classics/real-madrid-2005-06-home-shirt-beckham-23-back.webp",
+      "/images/european-world-classics/real-madrid-2005-06-home-shirt-beckham-23-front.webp",
+      "/images/european-world-classics/real-madrid-2005-06-home-shirt-beckham-23-print.webp"
+    ],
+    "collection": "European & World Classics",
+    "currency": "EUR",
+    "details": {
+      "team": "Real Madrid",
+      "season": "2005-06",
+      "kit": "Home",
+      "sponsor": "Siemens",
+      "colours": "White / Black",
+      "fit": "Regular fit, true to size",
+      "condition": "New",
+      "print": "Beckham 23",
+      "player": "David Beckham"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
   }
 ]

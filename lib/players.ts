@@ -30,7 +30,7 @@ export const PLAYER_BIOS: Record<string, string> = {
   'alan-shearer':
     'Joined his home-town club from Blackburn for a world-record £15 million in 1996 and wore 9 for ten years, scoring a club-record 206 goals.',
   'david-beckham':
-    "Came through United's youth team and wore 7 from 1997, winning six league titles and the 1999 Treble before joining Real Madrid in 2003.",
+    "Came through United's youth team and wore 7 from 1997, winning six league titles and the 1999 Treble before joining Real Madrid in 2003, where he wore 23.",
   'eric-cantona': 'The Frenchman who changed Manchester United, winning four league titles in five seasons.',
   'roberto-carlos': 'The Brazilian left-back wore 3 for eleven seasons at Real Madrid, and 6 when Brazil won the 2002 World Cup.',
   'zlatan-ibrahimovic':
