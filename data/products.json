@@ -20270,5 +20270,70 @@
       "XL",
       "2XL"
     ]
+  },
+  {
+    "id": "900000251",
+    "title": "Portugal 2006 World Cup Home Shirt – C. Ronaldo 17",
+    "slug": "portugal-2006-world-cup-home-shirt-c-ronaldo-17",
+    "description": "Portugal's red home shirt from the 2006 World Cup in Germany, printed C.RONALDO 17 on the back in yellow with a smaller 17 on the front. The V-neck and the panels at the sleeve ends are green, and yellow stitching runs from the collar to the underarms. A small gold cross sits above the name, and the crest is stitched on the chest with a black edge.\n\nCristiano Ronaldo was 21 and wore 17, with captain Luís Figo in the 7. He scored against Iran, then hit the winning penalty in the shootout that put England out in the quarter-final. Portugal finished fourth.\n\nSizes S to 2XL; the size guide has measurements.",
+    "price": 35,
+    "images": [
+      "/images/european-world-classics/portugal-2006-world-cup-home-shirt-c-ronaldo-17-back.webp",
+      "/images/european-world-classics/portugal-2006-world-cup-home-shirt-c-ronaldo-17-front.webp",
+      "/images/european-world-classics/portugal-2006-world-cup-home-shirt-c-ronaldo-17-detail.webp",
+      "/images/european-world-classics/portugal-2006-world-cup-home-shirt-c-ronaldo-17-crest.webp",
+      "/images/european-world-classics/portugal-2006-world-cup-home-shirt-c-ronaldo-17-print.webp"
+    ],
+    "collection": "European & World Classics",
+    "currency": "EUR",
+    "details": {
+      "team": "Portugal",
+      "season": "2006",
+      "kit": "Home",
+      "colours": "Red / Green / Yellow",
+      "fit": "Regular fit, true to size",
+      "condition": "New",
+      "print": "C. Ronaldo 17",
+      "player": "Cristiano Ronaldo"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
+  },
+  {
+    "id": "900000252",
+    "title": "Portugal 2006 Home Kids Kit – C. Ronaldo 17",
+    "slug": "portugal-2006-home-kids-kit-c-ronaldo-17",
+    "description": "Portugal's 2006 World Cup home kit in kids sizes, with C.RONALDO 17 on the back in yellow and a smaller 17 on the front. The red shirt has a green V-neck, green panels at the sleeve ends and yellow stitching over the shoulders. The red shorts have the same stitching down the sides, the crest on one leg and a 17 on the other.\n\nCristiano Ronaldo was 21 at that World Cup and wore 17. He hit the winning penalty in the shootout against England in the quarter-final.\n\nShirt and shorts; socks aren't included.",
+    "price": 35,
+    "images": [
+      "/images/kids-kits/portugal-2006-home-kids-kit-c-ronaldo-17-back.webp",
+      "/images/kids-kits/portugal-2006-home-kids-kit-c-ronaldo-17-front.webp"
+    ],
+    "collection": "Kids Football Kits",
+    "currency": "EUR",
+    "details": {
+      "team": "Portugal",
+      "season": "2006",
+      "kit": "Home",
+      "colours": "Red / Green / Yellow",
+      "fit": "Kids sizes, ages 2 to 13. Go by height rather than age",
+      "condition": "New",
+      "print": "C. Ronaldo 17",
+      "player": "Cristiano Ronaldo"
+    },
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
   }
 ]
