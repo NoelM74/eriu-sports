@@ -20167,5 +20167,40 @@
       "XL",
       "2XL"
     ]
+  },
+  {
+    "id": "900000248",
+    "title": "Manchester United 2007-08 Away Kids Kit – Ronaldo 7",
+    "slug": "manchester-united-2007-08-away-kids-kit-ronaldo-7",
+    "description": "United's black away kit from 2007-08 in kids sizes, printed RONALDO 7 on the back in white. The shirt has a V-neck, red piping over the shoulders and red cuffs. AIG is across the chest in a white box, and a small black patch with a silver devil sits near the hem. At the back there's a red tab under the collar and a red stripe with MUFC at the hem. The white shorts have a black trim, the crest on one leg and a black 7 on the other.\n\nCristiano Ronaldo scored 42 goals that season. One of them came in the Champions League final in Moscow, where United beat Chelsea on penalties. Shirt and shorts; socks aren't included.",
+    "price": 35,
+    "images": [
+      "/images/kids-kits/manchester-united-2007-08-away-kids-kit-ronaldo-7-back.webp",
+      "/images/kids-kits/manchester-united-2007-08-away-kids-kit-ronaldo-7-front.webp",
+      "/images/kids-kits/manchester-united-2007-08-away-kids-kit-ronaldo-7-print.webp",
+      "/images/kids-kits/manchester-united-2007-08-away-kids-kit-ronaldo-7-detail.webp"
+    ],
+    "collection": "Kids Football Kits",
+    "currency": "EUR",
+    "details": {
+      "team": "Manchester United",
+      "season": "2007-08",
+      "kit": "Away",
+      "sponsor": "AIG",
+      "colours": "Black / Red / White",
+      "fit": "Kids sizes, ages 2 to 13. Go by height rather than age",
+      "condition": "New",
+      "print": "Ronaldo 7",
+      "player": "Cristiano Ronaldo"
+    },
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
   }
 ]
