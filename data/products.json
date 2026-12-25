@@ -20533,5 +20533,38 @@
       "XL",
       "2XL"
     ]
+  },
+  {
+    "id": "900000259",
+    "title": "Spain 2010 World Cup Final Kids Kit",
+    "slug": "spain-2010-world-cup-final-kids-kit",
+    "description": "Spain's navy kit from the 2010 World Cup final, in kids sizes with no name or number. The shirt has a red-trimmed V-neck, with red and yellow stripes on the shoulders and cuffs. \"Netherlands-Spain, July 11.2010, Johannesburg\" is printed under the crest. The navy shorts have red and yellow stripes and a small Spanish flag.\n\nSpain lost their first game to Switzerland, then won every match after it. The last four finished 1-0, including the final, where Andrés Iniesta scored four minutes from the end of extra time.\n\nShirt and shorts; socks aren't included.",
+    "price": 30,
+    "images": [
+      "/images/kids-kits/spain-2010-world-cup-final-kids-kit-front.webp",
+      "/images/kids-kits/spain-2010-world-cup-final-kids-kit-back.webp",
+      "/images/kids-kits/spain-2010-world-cup-final-kids-kit-crest.webp",
+      "/images/kids-kits/spain-2010-world-cup-final-kids-kit-sleeve.webp",
+      "/images/kids-kits/spain-2010-world-cup-final-kids-kit-shorts.webp"
+    ],
+    "collection": "Kids Football Kits",
+    "currency": "EUR",
+    "details": {
+      "team": "Spain",
+      "season": "2010",
+      "kit": "Away",
+      "colours": "Navy / Red / Yellow",
+      "fit": "Kids sizes, ages 2 to 13. Go by height rather than age",
+      "condition": "New"
+    },
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
   }
 ]
