@@ -20202,5 +20202,38 @@
       "XL",
       "2XL"
     ]
+  },
+  {
+    "id": "900000249",
+    "title": "Manchester United 2007-08 Home Kids Kit – Ronaldo 7",
+    "slug": "manchester-united-2007-08-home-kids-kit-ronaldo-7",
+    "description": "United's red home kit from 2007-08 in kids sizes, printed RONALDO 7 on the back in white with a black edge. The front is plain red, with AIG across the chest in a white box and a small red patch near the hem. At the back there's a white tab with a black devil under the collar, and a white stripe with MUFC at the hem. The white shorts have a black trim, the crest on one leg and a black 7 on the other.\n\nCristiano Ronaldo scored 31 league goals that season and won the Golden Boot, as United took the league and then the Champions League. Shirt and shorts; socks aren't included.",
+    "price": 35,
+    "images": [
+      "/images/kids-kits/manchester-united-2007-08-home-kids-kit-ronaldo-7-back.webp",
+      "/images/kids-kits/manchester-united-2007-08-home-kids-kit-ronaldo-7-front.webp"
+    ],
+    "collection": "Kids Football Kits",
+    "currency": "EUR",
+    "details": {
+      "team": "Manchester United",
+      "season": "2007-08",
+      "kit": "Home",
+      "sponsor": "AIG",
+      "colours": "Red / White",
+      "fit": "Kids sizes, ages 2 to 13. Go by height rather than age",
+      "condition": "New",
+      "print": "Ronaldo 7",
+      "player": "Cristiano Ronaldo"
+    },
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
   }
 ]
