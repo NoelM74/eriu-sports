@@ -93,7 +93,7 @@ Read this first. It records how the site is run, how we write everything, and th
 
 ## 5. Naming
 
-- Collections: "Retro Ireland Jerseys" (slug `ireland-classics`, includes League of Ireland; one name everywhere since 24 December 2026, was also "Irish Classics" and "Retro Irish Jerseys"), Premier League Classics, European & World Classics, Kids Football Kits, GAA Jerseys, GAA Training Vests, AFL Jerseys.
+- Collections: "Retro Ireland Jerseys" (slug `ireland-classics`, includes League of Ireland; one name everywhere since 24 December 2026, was also "Irish Classics" and "Retro Irish Jerseys"), Premier League Classics, European & World Classics (clubs only), Retro International Shirts (slug `retro-international-shirts`, adult country shirts, split out on 25 December 2026; Ireland and Northern Ireland stay in Retro Ireland Jerseys, kids country kits in Kids Football Kits), Kids Football Kits, GAA Jerseys, GAA Training Vests, AFL Jerseys.
 - Titles: "Team Season Kit [Kids Kit]" e.g. "Arsenal 2026-27 Home Kids Kit". Named shirts add "– Player Number".
 - Team names in data: "Arsenal FC", "Chelsea FC", "Liverpool FC", "Manchester United", "Barcelona", "Republic of Ireland". Don't change them.
 - Kids kit sections (auto): Premier League, International, European & World Clubs, Retro Classics (anything before 2020; changed from 2015 on 12 November 2026 so the 2016-17 Real Madrid kit sits with the retro kits).

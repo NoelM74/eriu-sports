@@ -27,6 +27,20 @@ export const COLLECTION_ABOUT: Record<string, AboutCopy> = {
       { href: '/blog/bohemians-music-shirts-fontaines-dc-oasis-kneecap', label: "Bohemians' music shirts" },
     ],
   },
+  'retro-international-shirts': {
+    heading: 'Country shirts with a story',
+    paragraphs: [
+      "Holland's Euro 88 shirts come plain or printed. Ruud Gullit and Marco van Basten scored in the final in Munich, a 2-0 win over the Soviet Union.",
+      'Our Brazil shirts follow Ronaldo through three World Cups. He had 20 on his back at USA 94, then wore 9 at France 98 and in 2002, when he scored both goals in the final against Germany.',
+      "Zinedine Zidane scored twice in the 1998 final as France beat Brazil 3-0. Roberto Baggio wore 10 for Italy at USA 94 and 18 four years later, and we have both.",
+      "Ireland's jerseys have their own page. For younger fans, our kids kits include Spain's 2010 World Cup final kit and Holland's from Euro 88.",
+    ],
+    links: [
+      { href: '/collections/ireland-classics', label: 'Retro Ireland jerseys' },
+      { href: '/collections/kids-football-kits', label: 'Kids football kits, including countries' },
+      { href: '/blog/ronaldo-r9-career-in-shirts', label: "Ronaldo R9's career in shirts" },
+    ],
+  },
   'afl-jerseys': {
     heading: 'AFL jerseys with an Irish link',
     paragraphs: [

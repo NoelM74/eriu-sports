@@ -134,7 +134,7 @@ export default async function CollectionPage({ params }: Props) {
         ) : (
           <>
             {clubs.length > 1 && (
-              <ClubPicker clubs={clubPages} label={c.category === 'gaa' ? 'Shop by county' : 'Shop by club'} />
+              <ClubPicker clubs={clubPages} label={c.category === 'gaa' ? 'Shop by county' : c.slug === 'retro-international-shirts' ? 'Shop by country' : 'Shop by club'} />
             )}
             <ProductBrowser products={items.map(toCard)} hideKind={c.category !== 'football'} />
           </>

@@ -28,7 +28,7 @@ const buttonClass = (active: boolean) =>
 /** Club links: a dropdown on phones so every club is visible, a row of buttons on larger screens. */
 export default function ClubPicker({ clubs, label, selected, onSelect }: Props) {
   const router = useRouter();
-  const noun = label.endsWith("county") ? "counties" : "clubs";
+  const noun = label.endsWith("county") ? "counties" : label.endsWith("country") ? "countries" : "clubs";
 
   if (onSelect) {
     return (

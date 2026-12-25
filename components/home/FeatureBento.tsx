@@ -17,7 +17,7 @@ export default function FeatureBento() {
       image: featured?.images[0],
     };
   });
-  // An eighth tile keeps the grid even (4 across on desktop, 2 on phones).
+  // The stories run full width under the eight collections, so the grid stays even.
   tiles.push({
     href: "/blog",
     title: "Shirt Stories",
@@ -36,17 +36,19 @@ export default function FeatureBento() {
 
         <ul className="grid grid-cols-2 lg:grid-cols-4 gap-3 md:gap-4">
           {tiles.map((t) => (
-            <li key={t.href}>
+            <li key={t.href} className={t.href === "/blog" ? "col-span-full" : undefined}>
               <Link
                 href={t.href}
-                className="group relative block aspect-[4/5] sm:aspect-[4/3] lg:aspect-[4/5] overflow-hidden bg-[#0F2131]"
+                className={`group relative block overflow-hidden bg-[#0F2131] ${
+                  t.href === "/blog" ? "aspect-[2/1] sm:aspect-[3/1] lg:aspect-[4/1]" : "aspect-[4/5] sm:aspect-[4/3] lg:aspect-[4/5]"
+                }`}
               >
                 {t.image && (
                   <Image
                     src={t.image}
                     alt={t.alt}
                     fill
-                    sizes="(max-width: 1024px) 50vw, 25vw"
+                    sizes={t.href === "/blog" ? "(max-width: 1280px) 100vw, 1280px" : "(max-width: 1024px) 50vw, 25vw"}
                     className="object-cover opacity-80 group-hover:opacity-90 group-hover:scale-105 transition-all duration-500"
                   />
                 )}

@@ -72,15 +72,30 @@ export const COLLECTIONS: CollectionDef[] = [
     slug: "european-world-classics",
     name: "European & World Classics",
     category: "football",
-    h1: "Retro European & World Shirts",
-    lead: "Barcelona, Milan, Celtic, Brazil and more. From €27.95.",
+    h1: "Retro European & World Club Shirts",
+    lead: "Barcelona, Milan, Celtic, Juventus and more. From €27.95.",
     intro:
-      "Great shirts from beyond the Premier League: Barcelona, Real Madrid, Celtic, Juventus, the Milan clubs, Lazio, Roma, Parma, Bayern, Ajax, PSG, Marseille, Boca Juniors, Holland's Euro 88 and USA 94 shirts and more. €27.95 or any 2 for €50, and €35 with a player name and number. Delivered worldwide.",
+      "Great shirts from beyond the Premier League: Barcelona, Real Madrid, Celtic, Juventus, the Milan clubs, Lazio, Roma, Parma, Bayern, Ajax, PSG, Marseille, Boca Juniors and more. €27.95 or any 2 for €50, and €35 with a player name and number. Delivered worldwide.",
     seoTitle: "Retro Barcelona, Real Madrid & Serie A Shirts",
     seoDescription:
-      "Retro shirts: Barcelona, Real Madrid, Inter, AC Milan, Juventus, Brazil, France, Italy, Holland, West Germany, England and Scotland. From €27.95. Free delivery over €49.",
-    keywords: ["retro Celtic shirt", "Beckham Real Madrid shirt", "Beckham 23 shirt", "Celtic 1997-98 shirt", "Celtic 10 in a row shirt", "Celtic yellow away shirt", "Celtic CR Smith shirt", "Celtic 1989-91 home shirt", "Real Betis 2026-27 shirt", "Boca Juniors Maradona shirt", "Boca Juniors 1996-97 shirt", "retro Boca Juniors shirt", "Troy Parrott Betis shirt", "Parrott 19 Betis shirt", "retro Fiorentina shirt", "Batistuta shirt", "retro Barcelona shirt", "Ronaldinho Barcelona shirt", "Ronaldo R9 shirt", "Baggio shirt", "retro Brazil shirt", "Roberto Carlos Brazil shirt", "Brazil 2002 World Cup shirt", "retro England shirt", "England 2006 World Cup shirt", "Portugal 2006 World Cup shirt", "Ronaldo Portugal 17 shirt", "retro Portugal shirt", "Gerrard England shirt", "England 1998 World Cup shirt", "Shearer England shirt", "retro France shirt", "France 1998 World Cup shirt", "Zidane France shirt", "France 1998 away shirt", "Zidane Real Madrid shirt", "retro Scotland shirt", "Scotland 1996-98 home shirt", "West Germany 1990 shirt", "Germany Italia 90 shirt", "retro Germany shirt", "Holland Euro 88 shirt", "Netherlands 1988 shirt", "retro Holland shirt", "Gullit Holland shirt", "Van Basten Holland shirt", "Koeman Holland shirt", "Rijkaard Holland shirt", "Cruyff 14 shirt", "Bergkamp Holland shirt", "Holland 1994 shirt", "Netherlands 1994 World Cup shirt", "Holland 1982 shirt", "Holland 1988 away shirt", "retro Inter Milan shirt", "retro AC Milan shirt", "Ibrahimovic Milan shirt", "AC Milan 2010-11 shirt", "AC Milan 2011-12 away shirt", "Maldini shirt", "retro Napoli shirt", "Maradona Napoli shirt", "retro Serie A shirts", "retro Juventus shirt", "Del Piero shirt", "Zidane Juventus shirt", "retro Roma shirt", "retro Lazio shirt", "retro Parma shirt", "retro Bayern Munich shirt", "retro Dortmund shirt", "retro Ajax shirt", "retro PSG shirt", "Ronaldinho PSG shirt", "Ibrahimovic PSG shirt", "PSG 2013-14 home shirt", "retro Marseille shirt", "retro Chivas shirt", "retro European football shirts"],
+      "Retro club shirts: Barcelona, Real Madrid, Inter, AC Milan, Juventus, Lazio, Parma, Bayern, PSG, Celtic and Boca Juniors. From €27.95. Free delivery over €49.",
+    keywords: ["retro Celtic shirt", "Beckham Real Madrid shirt", "Beckham 23 shirt", "Celtic 1997-98 shirt", "Celtic 10 in a row shirt", "Celtic yellow away shirt", "Celtic CR Smith shirt", "Celtic 1989-91 home shirt", "Real Betis 2026-27 shirt", "Boca Juniors Maradona shirt", "Boca Juniors 1996-97 shirt", "retro Boca Juniors shirt", "Troy Parrott Betis shirt", "Parrott 19 Betis shirt", "retro Fiorentina shirt", "Batistuta shirt", "retro Barcelona shirt", "Ronaldinho Barcelona shirt", "Ronaldo R9 shirt", "Baggio shirt", "Zidane Real Madrid shirt", "retro Inter Milan shirt", "retro AC Milan shirt", "Ibrahimovic Milan shirt", "AC Milan 2010-11 shirt", "AC Milan 2011-12 away shirt", "Maldini shirt", "retro Napoli shirt", "Maradona Napoli shirt", "retro Serie A shirts", "retro Juventus shirt", "Del Piero shirt", "Zidane Juventus shirt", "retro Roma shirt", "retro Lazio shirt", "retro Parma shirt", "retro Bayern Munich shirt", "retro Dortmund shirt", "retro Ajax shirt", "retro PSG shirt", "Ronaldinho PSG shirt", "Ibrahimovic PSG shirt", "PSG 2013-14 home shirt", "retro Marseille shirt", "retro Chivas shirt", "retro European football shirts"],
     priceFrom: 27.95,
+  },
+  {
+    slug: "retro-international-shirts",
+    name: "Retro International Shirts",
+    category: "football",
+    h1: "Retro International Shirts",
+    lead: "Holland, Brazil, Italy, England and more. From €27.95.",
+    intro:
+      "Country shirts from the World Cups and Euros, 1982 to 2006: Holland, Brazil, Italy, France, England, Scotland, Argentina, Portugal and West Germany. Plain shirts are €27.95 or any 2 for €50, and it's €35 with a player name and number. Delivered worldwide.",
+    seoTitle: "Retro International Football Shirts",
+    seoDescription:
+      "Retro country football shirts: Holland Euro 88, Brazil 2002, Italy, France 98, England, Scotland, Argentina and West Germany. From €27.95. Free delivery over €49.",
+    keywords: ["retro international football shirts", "retro international shirts", "retro World Cup shirts", "retro country football shirts", "retro Italy shirt", "Baggio Italy shirt", "Maldini Italy shirt", "retro Argentina shirt", "Argentina 1986 shirt", "Maradona Argentina shirt", "retro Brazil shirt", "Roberto Carlos Brazil shirt", "Brazil 2002 World Cup shirt", "retro England shirt", "England 2006 World Cup shirt", "Portugal 2006 World Cup shirt", "Ronaldo Portugal 17 shirt", "retro Portugal shirt", "Gerrard England shirt", "England 1998 World Cup shirt", "Shearer England shirt", "retro France shirt", "France 1998 World Cup shirt", "Zidane France shirt", "France 1998 away shirt", "retro Scotland shirt", "Scotland 1996-98 home shirt", "West Germany 1990 shirt", "Germany Italia 90 shirt", "retro Germany shirt", "Holland Euro 88 shirt", "Netherlands 1988 shirt", "retro Holland shirt", "Gullit Holland shirt", "Van Basten Holland shirt", "Koeman Holland shirt", "Rijkaard Holland shirt", "Cruyff 14 shirt", "Bergkamp Holland shirt", "Holland 1994 shirt", "Netherlands 1994 World Cup shirt", "Holland 1982 shirt", "Holland 1988 away shirt"],
+    priceFrom: 27.95,
+    featured: "holland-euro-88-home-shirt",
   },
   {
     slug: "kids-football-kits",
