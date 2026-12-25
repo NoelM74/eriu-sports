@@ -20072,5 +20072,67 @@
       "XL",
       "2XL"
     ]
+  },
+  {
+    "id": "900000245",
+    "title": "Holland Euro 88 Home Kids Kit – Van Basten 12",
+    "slug": "holland-euro-88-home-kids-kit-van-basten-12",
+    "description": "Holland's Euro 88 home kit in kids sizes, printed VAN BASTEN 12 on the back in black. The orange shirt has a geometric pattern, a V-neck in orange and white, and a black 12 on the front below the lion crest. The white shorts have orange stripes down the sides and a black 12 on the leg.\n\nMarco van Basten wore 12 that summer and was top scorer with five goals. The last was a volley from a tight angle in the final, a 2-0 win over the Soviet Union in Munich. Players' names weren't on the shirts at Euro 88, so the name is a fan-style touch. Shirt and shorts; socks aren't included.",
+    "price": 35,
+    "images": [
+      "/images/kids-kits/holland-euro-88-home-kids-kit-van-basten-12-back.webp",
+      "/images/kids-kits/holland-euro-88-home-kids-kit-van-basten-12-front.webp"
+    ],
+    "collection": "Kids Football Kits",
+    "currency": "EUR",
+    "details": {
+      "team": "Netherlands",
+      "season": "1988",
+      "kit": "Home",
+      "colours": "Orange / White",
+      "fit": "Kids sizes, ages 2 to 13. Go by height rather than age",
+      "condition": "New",
+      "print": "Van Basten 12",
+      "player": "Marco van Basten"
+    },
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
+  },
+  {
+    "id": "900000246",
+    "title": "Holland Euro 88 Home Shirt – Van Basten 12",
+    "slug": "holland-euro-88-home-shirt-van-basten-12",
+    "description": "Holland's Euro 88 home shirt, printed VAN BASTEN 12 on the back in black with a smaller 12 on the front. It's orange with a geometric pattern front and back, a V-neck in orange and white, and orange and white stripes from the shoulders down the sleeves. The lion crest is on the chest in black.\n\nMarco van Basten wore 12 that summer and was top scorer with five goals. He got a hat-trick in the 3-1 win over England, then volleyed the second from a tight angle in the final against the Soviet Union. Players' names weren't on the shirts at Euro 88, so the name is a fan-style touch. Sizes S to 2XL; the size guide has measurements.",
+    "price": 35,
+    "images": [
+      "/images/european-world-classics/holland-euro-88-home-shirt-van-basten-12-back.webp",
+      "/images/european-world-classics/holland-euro-88-home-shirt-van-basten-12-front.webp"
+    ],
+    "collection": "European & World Classics",
+    "currency": "EUR",
+    "details": {
+      "team": "Netherlands",
+      "season": "1988",
+      "kit": "Home",
+      "colours": "Orange / White",
+      "fit": "Regular fit, true to size",
+      "condition": "New",
+      "print": "Van Basten 12",
+      "player": "Marco van Basten"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
   }
 ]
